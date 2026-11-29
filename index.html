@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="google-site-verification" content="fEWG2dEFRZiPMvQBoY6WBvXlMLQPIrwg9SnTIx78eig" />
+<meta name="robots" content="index, follow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070B0F"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="logo.jpeg.PNG"><link rel="apple-touch-icon" href="logo.jpeg.PNG"><meta name="apple-mobile-web-app-capable" content="yes"><meta property="og:image" content="logo.jpeg.PNG">
+<meta name="description" content="ভেড়ামারা ফিশিং গ্যালারি — ভেড়ামারার নদী ও টিকিট পুকুরের ফিশিং স্পট, ৭ দিনের আবহাওয়া ও আজকের ফিশিং স্কোর এক জায়গায়।"><meta property="og:type" content="website"><meta property="og:locale" content="bn_BD"><meta property="og:title" content="ভেড়ামারা ফিশিং গ্যালারি"><meta property="og:description" content="ভেড়ামারার সেরা ফিশিং স্পট, ফোরকাস্ট ও মাছ শিকারিদের কমিউনিটি।">
+<title>ভেড়ামারা ফিশিং গ্যালারি — স্পট, ফোরকাস্ট ও কমিউনিটি</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@600;700&family=Noto+Serif+Bengali:wght@600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4"></script>
+<style>
+:root{--bg:#062A24;--bg2:#0A332B;--panel:#0C3A31;--panel2:#202F42;--gold:#D7B56D;--gold2:#F2DDAA;--cream:#F7F3EA;--muted:#B4BECA;--line:rgba(215,181,109,.25);--green:#8BC3A8;--shadow:0 22px 60px rgba(0,0,0,.38)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:radial-gradient(ellipse at 50% -15%,#1c2a3b 0%,var(--bg) 48%);color:var(--cream);font-family:'Hind Siliguri',sans-serif;line-height:1.7}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}button{cursor:pointer}.wrap{width:min(1160px,calc(100% - 36px));margin:auto}.topline{height:4px;background:linear-gradient(90deg,#765629,#D7B56D,#F2DDAA,#A47D42,#765629)}
+header{position:sticky;top:0;z-index:30;background:rgba(9,15,24,.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:15px}.brand{display:flex;align-items:center;gap:11px;min-width:0}.brand img{width:48px;height:48px;border-radius:13px;object-fit:cover;background:white}.brand b{display:block;font:800 14px Manrope,sans-serif}.brand small{display:block;color:var(--gold2);font-size:12px}.navlinks{display:flex;align-items:center;gap:19px;font-size:14px;color:#E5E0D6}.navlinks a:hover{color:var(--gold2)}.menu{display:none;background:none;border:1px solid var(--line);color:var(--gold2);padding:8px 12px;border-radius:9px}
+.btn,.nav-cta{display:inline-block;border:1px solid #F4DFAE;border-radius:30px;padding:11px 19px;background:linear-gradient(135deg,#F2DDAA 0%,#D7B56D 52%,#B88D4B 100%);color:#17130C;font-weight:700;box-shadow:0 9px 28px rgba(215,181,109,.2)}.btn:hover,.nav-cta:hover{filter:brightness(1.08);transform:translateY(-1px)}.btn-outline{display:inline-block;border:1px solid rgba(242,221,170,.65);color:#F7E9C9;padding:10px 18px;border-radius:30px;background:rgba(255,255,255,.045)}
+.hero{min-height:590px;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(5,10,17,.96),rgba(9,17,27,.76) 55%,rgba(9,17,27,.25)),var(--bg-hero)}.hero:after{content:"";position:absolute;inset:auto 0 0;height:150px;background:linear-gradient(transparent,var(--bg))}.hero-content{position:relative;z-index:2;max-width:740px;padding:85px 0 115px}.eyebrow,.kicker{color:var(--gold2);font:700 11px Manrope,sans-serif;letter-spacing:2px;text-transform:uppercase}.eyebrow:before{content:"";display:inline-block;width:28px;height:1px;background:var(--gold);vertical-align:middle;margin-right:10px}h1{font-size:clamp(38px,6vw,68px);line-height:1.15;margin:22px 0 17px;text-shadow:0 3px 18px #000}h1 span{color:var(--gold2)}.hero p{max-width:610px;color:#F5F0E7;font-size:18px;text-shadow:0 2px 9px #000;margin:0 0 27px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.hero-note{margin-top:27px;color:#D6D0C4;font-size:13px}
+section{padding:76px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:22px;margin-bottom:28px}.section-head h2{font-size:clamp(27px,4vw,41px);line-height:1.25;margin:8px 0 0}.section-head p{color:var(--muted);max-width:470px;margin:0}
+.categories{display:grid;grid-template-columns:1fr 1fr;gap:21px}.category{position:relative;min-height:340px;overflow:hidden;border-radius:22px;border:1px solid var(--line);display:flex;align-items:end;box-shadow:var(--shadow)}.category>img{position:absolute;width:100%;height:100%;object-fit:cover;transition:.5s}.category:hover>img{transform:scale(1.05)}.category:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,10,17,.97),rgba(9,17,27,.02) 85%)}.cat-content{position:relative;z-index:1;padding:27px;width:100%;text-shadow:0 2px 9px #000}.cat-tag{display:inline-block;background:rgba(17,27,41,.91);border:1px solid var(--gold);color:var(--gold2);border-radius:30px;padding:4px 11px;font-size:12px;margin-bottom:9px}.cat-content h3{font-size:29px;color:var(--gold2);margin:0 0 4px}.cat-content p{color:white;margin:0 0 15px}.cat-link{display:inline-block;background:rgba(17,27,41,.91);border:1px solid var(--gold);color:var(--gold2);border-radius:30px;padding:7px 13px;font-weight:700}
+.field label{display:block;color:#E5D9C1;font-size:13px;margin-bottom:6px}.field input,.field select,.field textarea{width:100%;background:#031A16;border:1px solid rgba(215,181,109,.25);border-radius:10px;padding:12px;color:var(--cream);outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(215,181,109,.13)}.field input::placeholder,.field textarea::placeholder{color:#8996A5}.field select option{background:#0C3A31;color:var(--cream)}
+.empty{grid-column:1/-1;text-align:center;border:1px dashed rgba(215,181,109,.42);border-radius:18px;padding:40px 20px;color:var(--muted);background:rgba(255,255,255,.025)}.empty strong{display:block;color:var(--cream);font-size:19px;margin-bottom:5px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.step{padding:24px;border:1px solid var(--line);background:linear-gradient(145deg,#0C3A31,#072A24);border-radius:17px;box-shadow:var(--shadow)}.step-num{font:800 28px Manrope;color:var(--gold)}.step h3{margin:8px 0 4px;font-size:20px}.step p{color:var(--muted);margin:0;font-size:14px}
+.submit-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:34px;align-items:start}.submit-copy{position:sticky;top:105px}.submit-copy h2{font-size:38px;line-height:1.2;margin:12px 0}.submit-copy p{color:var(--muted)}.note{border-left:3px solid var(--gold);padding:11px 14px;background:rgba(215,181,109,.09);color:#E8DFCF;border-radius:0 10px 10px 0;font-size:13px}.form-card{background:linear-gradient(145deg,#0C3A31,#072A24);border:1px solid var(--line);border-radius:21px;padding:24px;box-shadow:var(--shadow)}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field.full{grid-column:1/-1}.field textarea{min-height:110px;resize:vertical}.form-card>.btn{width:100%;margin-top:18px}.status-msg{font-size:13px;margin-top:11px;color:var(--green);white-space:pre-wrap}.upload-hint{color:var(--muted);font-size:13px;margin:8px 0 14px}
+.spots-section{background:linear-gradient(180deg,#0A332B,#0C3A31 52%,#0A332B);border-block:1px solid var(--line)}.spot-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.spot-card{overflow:hidden;border:1px solid var(--line);border-radius:17px;background:linear-gradient(145deg,#0C3A31,#072A24);box-shadow:var(--shadow)}.spot-card img{width:100%;height:190px;object-fit:cover;display:block;background:#0c1521}.spot-card-body{padding:17px}.spot-card h3{margin:0 0 6px;color:var(--gold2);font-size:21px}.spot-card p{color:var(--muted);font-size:14px;margin:7px 0;white-space:pre-wrap;overflow-wrap:anywhere}.spot-meta{display:flex;flex-wrap:wrap;gap:7px}.spot-meta span{font-size:12px;padding:4px 9px;border-radius:20px;background:rgba(215,181,109,.1);color:#F0E5D0}.spot-search{display:grid;grid-template-columns:1fr 220px;gap:12px;margin-bottom:20px}.spot-search input,.spot-search select{width:100%;background:#031A16;border:1px solid var(--line);border-radius:10px;padding:12px;color:var(--cream)}
+.weather-section{background:linear-gradient(180deg,#0A332B,#0C3A31 52%,#0A332B);border-block:1px solid var(--line)}.weather-panel{background:linear-gradient(145deg,#0C3A31,#111B29);border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:var(--shadow)}.weather-top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:18px}.weather-place{display:flex;align-items:center;gap:10px;color:var(--gold2);font-weight:700}.weather-actions{display:flex;gap:9px;flex-wrap:wrap}.weather-link,.weather-refresh{border:1px solid var(--gold);border-radius:24px;padding:8px 14px;color:var(--gold2);background:rgba(215,181,109,.08);font-weight:700;font-size:13px}.weather-refresh:disabled{opacity:.55;cursor:wait}.weather-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px}.weather-day{background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.1);border-radius:15px;padding:15px 10px;text-align:center;min-width:0}.weather-day.today{border-color:var(--gold);background:rgba(215,181,109,.11);box-shadow:inset 0 0 0 1px rgba(215,181,109,.12)}.weather-day .day-name{font-weight:700;color:var(--gold2);font-size:14px}.weather-icon{font-size:31px;line-height:1.5;margin:7px 0}.weather-desc{color:var(--muted);font-size:12px;min-height:38px}.weather-temps{display:flex;justify-content:center;gap:8px;margin:8px 0;font-weight:700;font-size:14px}.weather-rain{color:#9BC9D8;font-size:12px;margin:5px 0}.weather-wind{color:var(--muted);font-size:11px}.weather-status{color:var(--muted);font-size:13px;margin-top:14px;text-align:center}.weather-error{border:1px dashed rgba(215,181,109,.4);border-radius:14px;padding:22px;text-align:center;color:var(--muted)}
+.shop-section{background:linear-gradient(180deg,#062A24,#0C3A31 50%,#062A24);border-block:1px solid var(--line)}.shop-intro{text-align:center;max-width:700px;margin:0 auto 30px}.shop-intro h2{font-size:clamp(28px,4vw,40px);margin:9px 0}.shop-intro p{color:var(--muted)}.shop-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:19px}.shop-card{background:linear-gradient(145deg,#0C3A31,#072A24);border:1px solid var(--line);border-radius:19px;overflow:hidden;text-align:center}.shop-card img{width:100%;height:205px;object-fit:cover;display:block}.shop-card-body{padding:18px}.shop-card h3{font-size:22px;margin:0 0 5px;color:var(--gold2)}.shop-card p{color:var(--muted);font-size:14px;margin:0 0 12px}.coming{display:inline-block;background:rgba(215,181,109,.1);border:1px solid rgba(215,181,109,.45);color:var(--gold2);border-radius:30px;padding:6px 13px;font-size:12px;font-weight:700}.shop-notice{text-align:center;margin-top:22px;padding:15px;border:1px dashed rgba(215,181,109,.4);border-radius:13px;color:#E5D9C1}
+.about{background:linear-gradient(180deg,transparent,rgba(23,35,52,.5),transparent)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.about-visual{position:relative}.about-visual img{width:100%;height:360px;object-fit:cover;border-radius:22px;border:1px solid var(--line)}.about-badge{position:absolute;right:12px;bottom:18px;background:linear-gradient(135deg,#F2DDAA,#B88D4B);color:#17130C;padding:12px 16px;border-radius:12px;font-weight:700}.about-copy h2{font-size:38px;line-height:1.2;margin:10px 0}.about-copy p{color:var(--muted)}.developer{display:flex;align-items:center;gap:14px;margin-top:23px;padding-top:20px;border-top:1px solid var(--line)}.developer img{width:64px;height:64px;object-fit:cover;border-radius:50%;border:2px solid var(--gold)}.developer b{display:block}.developer small{color:var(--gold2)}
+.contact{background:linear-gradient(135deg,#0C3A31,#0A332B);border-block:1px solid var(--line)}.contact-box{display:flex;justify-content:space-between;align-items:center;gap:22px}.contact-box h2{font-size:31px;margin:7px 0}.contact-box p{color:var(--muted);margin:0}.contact-links{display:flex;gap:10px;flex-wrap:wrap}.contact-links a{border:1px solid rgba(215,181,109,.35);padding:10px 15px;border-radius:11px;color:var(--gold2);background:rgba(255,255,255,.035)}
+footer{padding:32px 0;background:#03181A;border-top:1px solid var(--line)}.footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px}.footer-brand{display:flex;align-items:center;gap:10px}.footer-brand img{width:40px;height:40px;border-radius:9px;object-fit:cover}.footer-brand b{font:700 13px Manrope}.footer-links{display:flex;gap:17px;flex-wrap:wrap;color:var(--muted);font-size:13px}.footer-links a:hover{color:var(--gold2)}.copyright{color:#8996A5;font-size:12px;margin-top:20px;padding-top:17px;border-top:1px solid rgba(215,181,109,.16);text-align:center}
+.admin-area{background:#0A332B;border:1px solid var(--line);border-radius:18px;padding:21px;margin-top:15px}.admin-area summary{cursor:pointer;color:var(--gold2);font-weight:700}.admin-actions{display:flex;gap:8px;flex-wrap:wrap}.admin-actions button{border:1px solid rgba(215,181,109,.3);border-radius:8px;background:#202F42;color:white;padding:7px 11px}.admin-actions .delete{color:#F0A79B}.admin-item{padding:13px 0;border-bottom:1px solid var(--line)}.admin-item:last-child{border:0}.admin-item b{display:block}.admin-item small{color:var(--muted)}.admin-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}.admin-tabs button{border:1px solid rgba(215,181,109,.3);background:#202F42;color:var(--gold2);padding:8px 13px;border-radius:9px}
+@media(max-width:900px){.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:#062A24;padding:18px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu{display:block}.nav-cta{display:none}.submit-layout{grid-template-columns:1fr}.submit-copy{position:static}.weather-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.spot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.wrap{width:calc(100% - 28px)}.nav{height:68px}.navlinks{top:68px}.brand img{width:42px;height:42px}.brand b{font-size:11px}.brand small{font-size:10px}.hero{min-height:535px}.hero-content{padding:70px 0 105px}.hero p{font-size:16px}section{padding:60px 0}.section-head{display:block}.section-head p{margin-top:10px}.categories,.steps,.shop-grid,.about-grid,.spot-grid{grid-template-columns:1fr}.category{min-height:290px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.form-card{padding:17px}.about-visual img{height:275px}.about-copy h2,.submit-copy h2{font-size:31px}.contact-box{align-items:flex-start;flex-direction:column}.footer-row{align-items:flex-start;flex-direction:column}.weather-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.weather-day{padding:13px 8px}.weather-top{align-items:flex-start}.spot-search{grid-template-columns:1fr}}
+
+.shop-art{height:205px;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 35%,#2a3d55,#0f1926 75%);border-bottom:1px solid var(--line)}.shop-art svg{width:100%;height:100%;transition:transform .5s}.shop-card:hover .shop-art svg{transform:scale(1.06)}
+.shop-card,.spot-card,.category,.form-card,.weather-day{transition:transform .35s,border-color .35s,box-shadow .35s}.shop-card:hover,.spot-card:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 26px 60px rgba(0,0,0,.5),0 0 0 1px rgba(215,181,109,.25)}.category:hover{border-color:var(--gold)}.weather-day:hover{transform:translateY(-4px);border-color:rgba(215,181,109,.6)}
+.section-head h2:after{content:"";display:block;width:56px;height:3px;margin-top:12px;border-radius:3px;background:linear-gradient(90deg,var(--gold),transparent)}
+h1 span{background:linear-gradient(90deg,#F2DDAA,#D7B56D,#F2DDAA);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 3px 14px rgba(0,0,0,.7))}
+::selection{background:var(--gold);color:#17130C}:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+header{box-shadow:0 8px 30px rgba(0,0,0,.35)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}.reveal.in{opacity:1;transform:none}
+#toTop{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;border:1px solid var(--gold);background:rgba(11,17,27,.92);color:var(--gold2);font-size:20px;opacity:0;pointer-events:none;transition:.3s;z-index:40}#toTop.show{opacity:1;pointer-events:auto}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}*{scroll-behavior:auto!important}}
+
+:root{--teal:#3FB6A8;--bg-hero:url(images/hero.jpg) center/cover,url(https://images.pexels.com/photos/14021577/pexels-photo-14021577.jpeg?auto=compress&cs=tinysrgb&w=1920) center/cover,url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAwIDcwMCIgcHJlc2VydmVBc3BlY3RSYXRpbz0ieE1pZFlNaWQgc2xpY2UiPjxkZWZzPjxsaW5lYXJHcmFkaWVudCBpZD0icyIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzA2MGIxNCIvPjxzdG9wIG9mZnNldD0iMC40NSIgc3RvcC1jb2xvcj0iIzFiMmY0NSIvPjxzdG9wIG9mZnNldD0iMC43NCIgc3RvcC1jb2xvcj0iI2M5OGY0YSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2YyYzc3ZCIvPjwvbGluZWFyR3JhZGllbnQ+PGxpbmVhckdyYWRpZW50IGlkPSJ3IiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjYzk4ZjRhIi8+PHN0b3Agb2Zmc2V0PSIwLjIyIiBzdG9wLWNvbG9yPSIjMmI0YTVlIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMGExNTIyIi8+PC9saW5lYXJHcmFkaWVudD48cmFkaWFsR3JhZGllbnQgaWQ9ImciPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2ZmZjJjOSIvPjxzdG9wIG9mZnNldD0iLjM1IiBzdG9wLWNvbG9yPSIjZjJjNzdkIiBzdG9wLW9wYWNpdHk9Ii41NSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI2YyYzc3ZCIgc3RvcC1vcGFjaXR5PSIwIi8+PC9yYWRpYWxHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjE2MDAiIGhlaWdodD0iNzAwIiBmaWxsPSJ1cmwoI3MpIi8+PGNpcmNsZSBjeD0iOTAwIiBjeT0iNDIwIiByPSIyNjAiIGZpbGw9InVybCgjZykiLz48Y2lyY2xlIGN4PSI5MDAiIGN5PSI0MjAiIHI9IjQ4IiBmaWxsPSIjZmZmMGM0Ii8+PHBhdGggZD0iTTAgNDMwUTIyMCAzNzAgNDQwIDQyMFQ5MDAgNDEwVDEzMDAgMzg1VDE2MDAgNDE1VjQ4MEgwWiIgZmlsbD0iIzBmMWMyYiIgb3BhY2l0eT0iLjkiLz48cmVjdCB5PSI0NTUiIHdpZHRoPSIxNjAwIiBoZWlnaHQ9IjI0NSIgZmlsbD0idXJsKCN3KSIvPjxnIHN0cm9rZT0iI2Y3ZGNhMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2Utd2lkdGg9IjMiIG9wYWNpdHk9Ii41Ij48cGF0aCBkPSJNODAwIDQ3NWgyMDBNODMwIDQ5OGgxNDBNNzgwIDUyNWgyNDBNODIwIDU1NWgxNjBNODYwIDU5MGg5MCIvPjwvZz48cGF0aCBkPSJNMTE2MCA3MDBRMTE4MCA1NjAgMTMwMCA1MjBRMTQ1MCA0OTAgMTYwMCA1MjBWNzAwWiIgZmlsbD0iIzA1MGExMiIvPjxjaXJjbGUgY3g9IjEzNTIiIGN5PSI0NTIiIHI9IjE1IiBmaWxsPSIjMDUwYTEyIi8+PHBhdGggZD0iTTEzMzAgNDc0cTIyLTEwIDQ0IDBsMTAgNThoLTY0eiIgZmlsbD0iIzA1MGExMiIvPjxwYXRoIGQ9Ik0xMzQwIDQ4MkwxMDEwIDM0MCIgc3Ryb2tlPSIjMDUwYTEyIiBzdHJva2Utd2lkdGg9IjQiIGZpbGw9Im5vbmUiLz48cGF0aCBkPSJNMTAxMCAzNDBROTUwIDQzMCA5NjIgNTQwIiBzdHJva2U9IiNmN2RjYTAiIHN0cm9rZS13aWR0aD0iMS42IiBmaWxsPSJub25lIi8+PGNpcmNsZSBjeD0iOTYyIiBjeT0iNTQzIiByPSI2IiBmaWxsPSIjZTA1NTNmIi8+PGVsbGlwc2UgY3g9Ijk2MiIgY3k9IjU1MiIgcng9IjI2IiByeT0iNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjdkY2EwIiBvcGFjaXR5PSIuNiIvPjxwYXRoIGQ9Ik0xMjMwIDY0MHExNCAtNjAuMCA4IC0xMjAiIHN0cm9rZT0iIzA1MGExMiIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIi8+PHBhdGggZD0iTTEyNjIgNjQwcS0xNCAtNjAuMCAtOCAtMTIwIiBzdHJva2U9IiMwNTBhMTIiIHN0cm9rZS13aWR0aD0iMyIgZmlsbD0ibm9uZSIvPjxwYXRoIGQ9Ik0xNTAwIDY0MHExNCAtNjAuMCA4IC0xMjAiIHN0cm9rZT0iIzA1MGExMiIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIi8+PHBhdGggZD0iTTE1NDAgNjQwcS0xNCAtNjAuMCAtOCAtMTIwIiBzdHJva2U9IiMwNTBhMTIiIHN0cm9rZS13aWR0aD0iMyIgZmlsbD0ibm9uZSIvPjxwYXRoIGQ9Ik0xNTc1IDY0MHExNCAtNjAuMCA4IC0xMjAiIHN0cm9rZT0iIzA1MGExMiIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIi8+PC9zdmc+) center/cover}
+body{background:radial-gradient(900px 520px at 88% -4%,rgba(63,182,168,.16),transparent 60%),radial-gradient(800px 520px at -5% 18%,rgba(215,181,109,.11),transparent 60%),linear-gradient(180deg,#04201C,#0B1613 50%,#04201C);background-attachment:fixed}
+h1{font-family:'Cormorant Garamond',serif;font-weight:700;letter-spacing:2px;font-size:clamp(46px,8vw,92px);line-height:1.02}
+.section-head h2,.submit-copy h2,.about-copy h2,.contact-box h2,.shop-intro h2,.cat-content h3,.spot-card h3,.shop-card h3,.step h3{font-family:'Noto Serif Bengali','Hind Siliguri',serif;font-weight:700}
+.kicker{display:inline-flex;align-items:center;gap:10px;color:var(--teal)}.kicker:before{content:"";width:26px;height:2px;background:linear-gradient(90deg,var(--teal),var(--gold))}
+.hero{min-height:660px;background:linear-gradient(90deg,rgba(5,10,17,.9),rgba(9,17,27,.5) 52%,rgba(9,17,27,.05)),var(--bg-hero)}
+.hero p{font-size:19px;line-height:1.9}.hero-note{color:var(--gold2);letter-spacing:.3px}
+.strip{position:relative;z-index:3;margin-top:-58px}.strip-row{display:grid;grid-template-columns:repeat(3,1fr);gap:0;background:rgba(16,26,40,.88);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}.strip-row>div{padding:18px 22px;border-right:1px solid var(--line)}.strip-row>div:last-child{border:0}.strip-row b{display:block;color:var(--gold2);font-size:16px}.strip-row span{color:var(--muted);font-size:13px}
+.scene{background-size:cover;background-position:center;transition:transform .6s}
+.category>.scene{position:absolute;inset:0}.category:hover>.scene{transform:scale(1.06)}
+.scene-river{background:url(images/river.jpg) center/cover,url(https://images.pexels.com/photos/32371607/pexels-photo-32371607/free-photo-of-man-fishing-by-river-in-lush-green-forest.jpeg?auto=compress&cs=tinysrgb&w=1400) center/cover,url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNTAwIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJ4TWlkWU1pZCBzbGljZSI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJzIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMTAyMDJmIi8+PHN0b3Agb2Zmc2V0PSIwLjYiIHN0b3AtY29sb3I9IiM3YTVhNDYiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNmMGI4NmIiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0idyIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI2YwYjg2YiIvPjxzdG9wIG9mZnNldD0iMC4yIiBzdG9wLWNvbG9yPSIjMzU1NjZhIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMGIxODI0Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjgwMCIgaGVpZ2h0PSI1MDAiIGZpbGw9InVybCgjcykiLz48Y2lyY2xlIGN4PSI1NjAiIGN5PSIyMzUiIHI9IjQyIiBmaWxsPSIjZmZmMGM0Ii8+PHBhdGggZD0iTTAgMjUwUTE1MCAyMDUgMzIwIDI0NVQ2MjAgMjM1VDgwMCAyNTBWMjgwSDBaIiBmaWxsPSIjMGYxYzJiIiBvcGFjaXR5PSIuODUiLz48cmVjdCB5PSIyNjIiIHdpZHRoPSI4MDAiIGhlaWdodD0iMjM4IiBmaWxsPSJ1cmwoI3cpIi8+PGcgc3Ryb2tlPSIjZjdkY2EwIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjUiPjxwYXRoIGQ9Ik01MDAgMjg1aDEyME01MjAgMzA1aDgwTTQ5MCAzMzBoMTUwTTUzMCAzNjBoNzAiLz48L2c+PHBhdGggZD0iTTE1MCAzOTBoMTkwbC0yNiAyOEgxNzZ6IiBmaWxsPSIjMDUwYTEyIi8+PGNpcmNsZSBjeD0iMjUwIiBjeT0iMzUyIiByPSIxMSIgZmlsbD0iIzA1MGExMiIvPjxwYXRoIGQ9Ik0yMzQgMzY2cTE2LTggMzIgMGw4IDI2aC00OHoiIGZpbGw9IiMwNTBhMTIiLz48cGF0aCBkPSJNMjYyIDM3Mkw0MDAgMjk2IiBzdHJva2U9IiMwNTBhMTIiIHN0cm9rZS13aWR0aD0iMyIgZmlsbD0ibm9uZSIvPjxwYXRoIGQ9Ik00MDAgMjk2UTQzMCAzNTAgNDI0IDQxMCIgc3Ryb2tlPSIjZjdkY2EwIiBzdHJva2Utd2lkdGg9IjEuNCIgZmlsbD0ibm9uZSIvPjxjaXJjbGUgY3g9IjQyNCIgY3k9IjQxMiIgcj0iNCIgZmlsbD0iI2UwNTUzZiIvPjxwYXRoIGQ9Ik0zMCA1MDBxMTQgLTcwLjAgOCAtMTQwIiBzdHJva2U9IiMwNTBhMTIiIHN0cm9rZS13aWR0aD0iMyIgZmlsbD0ibm9uZSIvPjxwYXRoIGQ9Ik01OCA1MDBxLTE0IC03MC4wIC04IC0xNDAiIHN0cm9rZT0iIzA1MGExMiIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIi8+PHBhdGggZD0iTTkwIDUwMHExNCAtNzAuMCA4IC0xNDAiIHN0cm9rZT0iIzA1MGExMiIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIi8+PHBhdGggZD0iTTc0MCA1MDBxLTE0IC03MC4wIC04IC0xNDAiIHN0cm9rZT0iIzA1MGExMiIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIi8+PHBhdGggZD0iTTc3MCA1MDBxMTQgLTcwLjAgOCAtMTQwIiBzdHJva2U9IiMwNTBhMTIiIHN0cm9rZS13aWR0aD0iMyIgZmlsbD0ibm9uZSIvPjwvc3ZnPg==) center/cover}.scene-pond{background:url(images/pond.jpg) center/cover,url(https://images.pexels.com/photos/4997361/pexels-photo-4997361.jpeg?auto=compress&cs=tinysrgb&w=1400) center/cover,url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNTAwIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJ4TWlkWU1pZCBzbGljZSI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJzIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMGMxYzJhIi8+PHN0b3Agb2Zmc2V0PSIwLjU1IiBzdG9wLWNvbG9yPSIjMmQ2YTY4Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZDljMDhhIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9InciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMzYjdmNzgiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwYTFkMjIiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjUwMCIgZmlsbD0idXJsKCNzKSIvPjxjaXJjbGUgY3g9IjY0MCIgY3k9IjE3MCIgcj0iMzQiIGZpbGw9IiNmZmYzY2YiIG9wYWNpdHk9Ii45Ii8+PHBhdGggZD0iTTcwIDMwMFE5MCAyMTAgMTIwIDEzME0xMjAgMTMwcS01MC0xMC04MCAyME0xMjAgMTMwcTQwLTMwIDg1LTEwTTEyMCAxMzBxLTEwLTQwIDIwLTYwTTEyMCAxMzBxNDAtOCA3MCAyNCIgc3Ryb2tlPSIjMDUwYTEyIiBzdHJva2Utd2lkdGg9IjUiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik02OTAgMzAwUTcwMCAyMzAgNzIwIDE3ME03MjAgMTcwcS00MC0xMC02NSAxNE03MjAgMTcwcTM1LTI2IDcwLTRNNzIwIDE3MHEtNi0zNCAxNi01MCIgc3Ryb2tlPSIjMDUwYTEyIiBzdHJva2Utd2lkdGg9IjQiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxyZWN0IHk9IjI5MCIgd2lkdGg9IjgwMCIgaGVpZ2h0PSIyMTAiIGZpbGw9InVybCgjdykiLz48ZyBmaWxsPSIjMmY4YTViIiBvcGFjaXR5PSIuOSI+PGVsbGlwc2UgY3g9IjE3MCIgY3k9IjM4MCIgcng9IjQ0IiByeT0iMTIiLz48ZWxsaXBzZSBjeD0iNjIwIiBjeT0iMzUwIiByeD0iMzgiIHJ5PSIxMCIvPjxlbGxpcHNlIGN4PSI1MjAiIGN5PSI0NDAiIHJ4PSI1NCIgcnk9IjE0Ii8+PGVsbGlwc2UgY3g9IjI2MCIgY3k9IjQ1MCIgcng9IjM2IiByeT0iOSIvPjwvZz48cGF0aCBkPSJNNTAwIDQzMnExMC0yNCAyMC00cTEwLTIyIDIwIDRxLTIwIDgtNDAgMHoiIGZpbGw9IiNmNGE5YzAiLz48cGF0aCBkPSJNMCA0MEw0MzAgMzQ1IiBzdHJva2U9IiMwNTBhMTIiIHN0cm9rZS13aWR0aD0iMy41IiBmaWxsPSJub25lIi8+PHBhdGggZD0iTTQzMCAzNDVRNDQwIDM4MCA0MzYgNDAyIiBzdHJva2U9IiNmN2RjYTAiIHN0cm9rZS13aWR0aD0iMS40IiBmaWxsPSJub25lIi8+PGVsbGlwc2UgY3g9IjQzNiIgY3k9IjM5NCIgcng9IjUiIHJ5PSI5IiBmaWxsPSIjZTA1NTNmIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjdkY2EwIiBvcGFjaXR5PSIuNiI+PGVsbGlwc2UgY3g9IjQzNiIgY3k9IjQwOCIgcng9IjIyIiByeT0iNSIvPjxlbGxpcHNlIGN4PSI0MzYiIGN5PSI0MDgiIHJ4PSI0MCIgcnk9IjkiIG9wYWNpdHk9Ii41Ii8+PC9nPjwvc3ZnPg==) center/cover}.scene-fish{background:url(images/fishing.jpg) center/cover,url(https://images.pexels.com/photos/8671734/pexels-photo-8671734.jpeg?auto=compress&cs=tinysrgb&w=1400) center/cover,url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNTAwIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJ4TWlkWU1pZCBzbGljZSI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJzIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMGExMjIwIi8+PHN0b3Agb2Zmc2V0PSIwLjU1IiBzdG9wLWNvbG9yPSIjNWIzZjRkIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZjBhOTY0Ii8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9InciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNlOWExNWYiLz48c3RvcCBvZmZzZXQ9IjAuMTgiIHN0b3AtY29sb3I9IiMyYzQzNTgiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwOTEzMWYiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjUwMCIgZmlsbD0idXJsKCNzKSIvPjxjaXJjbGUgY3g9IjU2MCIgY3k9IjI3MCIgcj0iNzAiIGZpbGw9IiNmZmUyYTgiIG9wYWNpdHk9Ii45Ii8+PHJlY3QgeT0iMjkwIiB3aWR0aD0iODAwIiBoZWlnaHQ9IjIxMCIgZmlsbD0idXJsKCN3KSIvPjxnIHN0cm9rZT0iI2ZmZDlhMCIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii40NSI+PHBhdGggZD0iTTQ3MCAzMTBoMTgwTTUwMCAzMzJoMTIwTTQ1MCAzNThoMjIwIi8+PC9nPjxwYXRoIGQ9Ik0wIDUwMFY0MDBRNjAgMzcwIDE1MCAzODVMMjMwIDUwMFoiIGZpbGw9IiMwNTBhMTIiLz48Y2lyY2xlIGN4PSIxNTAiIGN5PSIzMTgiIHI9IjE0IiBmaWxsPSIjMDUwYTEyIi8+PHBhdGggZD0iTTEyOCAzMzhxMjItMTAgNDQgMGwxMCA1MmgtNjR6IiBmaWxsPSIjMDUwYTEyIi8+PHBhdGggZD0iTTE2OCAzNDZRMzMwIDIwMCA0NzAgMTcwIiBzdHJva2U9IiMwNTBhMTIiIHN0cm9rZS13aWR0aD0iNCIgZmlsbD0ibm9uZSIvPjxwYXRoIGQ9Ik00NzAgMTcwUTUyMCAyMzAgNTIwIDI2MiIgc3Ryb2tlPSIjZmZlMmE4IiBzdHJva2Utd2lkdGg9IjEuNiIgZmlsbD0ibm9uZSIvPjxnIHRyYW5zZm9ybT0icm90YXRlKC0yOCA1MzAgMjUwKSI+PGVsbGlwc2UgY3g9IjUzMCIgY3k9IjI1MCIgcng9IjQ2IiByeT0iMTciIGZpbGw9IiNmMmM3N2QiLz48cGF0aCBkPSJNNTc0IDI1MGwzMi0xOHYzNnoiIGZpbGw9IiNmMmM3N2QiLz48Y2lyY2xlIGN4PSI1MDgiIGN5PSIyNDUiIHI9IjMiIGZpbGw9IiMwYTEyMjAiLz48L2c+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZlMmE4IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii44Ij48cGF0aCBkPSJNNDg2IDMwMHEtMTgtMjAtMzAtOE01NjIgMzAwcTE0LTIyIDI4LTEyTTUxMCAzMDZxLTQtMTYtMi0yNk01NDAgMzA2cTQtMTYgMi0yNiIgc3Ryb2tlLXdpZHRoPSIzIi8+PGVsbGlwc2UgY3g9IjUyNCIgY3k9IjMxMiIgcng9IjYwIiByeT0iOSIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9nPjwvc3ZnPg==) center/cover}
+.about-visual .scene{height:380px;border-radius:22px;border:1px solid var(--line);box-shadow:var(--shadow)}
+.category{min-height:380px}.category:after{background:linear-gradient(0deg,rgba(5,10,17,.95),rgba(5,10,17,.35) 45%,transparent 80%)}
+.cat-link{background:linear-gradient(135deg,#F2DDAA,#D7B56D);color:#17130C;border:0}
+.spots-section,.weather-section{background:linear-gradient(180deg,#062A24,#0C4A40 52%,#062A24)}.shop-section{background:linear-gradient(180deg,#062A24,#2a2213 50%,#062A24)}
+.contact{background:linear-gradient(135deg,#0C4A40,#0A332B 60%,#2a2213)}
+.spot-card,.shop-card,.form-card,.weather-panel,.step{background:linear-gradient(145deg,rgba(32,48,68,.85),rgba(15,25,38,.92))}
+.weather-day.today{background:linear-gradient(160deg,rgba(215,181,109,.2),rgba(63,182,168,.1))}
+.btn{position:relative;overflow:hidden}.btn:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.45) 50%,transparent 65%);transform:translateX(-120%);transition:transform .7s}.btn:hover:after{transform:translateX(120%)}
+.about-badge{font-family:Manrope,sans-serif;font-size:13px}
+@media(max-width:900px){.strip-row{grid-template-columns:1fr}.strip-row>div{border-right:0;border-bottom:1px solid var(--line)}.strip{margin-top:-40px}}
+@media(max-width:600px){.hero{min-height:600px}.category{min-height:320px}.about-visual .scene{height:280px}}
+
+html{scroll-behavior:smooth}section[id]{scroll-margin-top:84px}
+h1{font-family:'Noto Serif Bengali','Hind Siliguri',serif;font-weight:800;letter-spacing:0;font-size:clamp(40px,7.4vw,86px);line-height:1.18}
+.brand b{background:linear-gradient(90deg,#F2DDAA,#D7B56D);-webkit-background-clip:text;background-clip:text;color:transparent;font-family:'Noto Serif Bengali',serif;letter-spacing:0;font-size:18px}.brand small{letter-spacing:1.5px}
+.strip-row>a{display:block;padding:18px 22px;border-right:1px solid var(--line);color:inherit;transition:background .3s}.strip-row>a:last-child{border:0}.strip-row>a:hover{background:rgba(215,181,109,.12)}.strip-row>a b{display:block;color:var(--gold2);font-size:16px}.strip-row>a span{color:var(--muted);font-size:13px}
+@media(max-width:900px){.strip-row>a{border-right:0;border-bottom:1px solid var(--line)}}
+.sub-title{font-family:'Noto Serif Bengali',serif;color:var(--gold2);margin:30px 0 14px;font-size:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips label{position:relative;cursor:pointer;margin:0}.chips input{position:absolute;opacity:0;inset:0}.chips span{display:inline-block;padding:8px 15px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.04);color:var(--muted);font-size:14px;transition:.25s}.chips input:checked+span{background:linear-gradient(135deg,#F2DDAA,#D7B56D);color:#17130C;border-color:transparent;font-weight:700}.chips input:focus-visible+span{outline:2px solid var(--gold2)}
+.bite{background:linear-gradient(145deg,rgba(215,181,109,.14),rgba(63,182,168,.1) 55%,rgba(15,25,38,.9));border:1px solid rgba(215,181,109,.45);border-radius:26px;padding:26px;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.bite-main{display:flex;gap:26px;align-items:center;flex-wrap:wrap}.ring{--p:0;width:150px;height:150px;border-radius:50%;background:conic-gradient(var(--c) calc(var(--p)*1%),rgba(255,255,255,.09) 0);display:grid;place-items:center;flex:none;box-shadow:0 0 40px rgba(215,181,109,.2)}.ring>div{width:118px;height:118px;border-radius:50%;background:#0F1926;display:grid;place-content:center;text-align:center}.ring b{font-size:40px;color:var(--gold2);line-height:1}.ring small{color:var(--muted)}
+.bite-info{flex:1;min-width:240px}.bite-tag{font-weight:700;font-size:14px;letter-spacing:.5px}.bite-info h3{font-family:'Noto Serif Bengali',serif;font-size:clamp(20px,3.4vw,28px);margin:6px 0}.bite-info p{color:var(--muted);margin:0 0 12px}.bite-meta{display:flex;flex-wrap:wrap;gap:8px}.bite-meta span{padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line);font-size:13px}
+.bite-days{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:24px}.bd{text-align:center}.bd .bar{height:90px;border-radius:10px;background:rgba(255,255,255,.06);display:flex;align-items:flex-end;overflow:hidden}.bd .bar i{display:block;width:100%;border-radius:10px 10px 0 0}.bd b{display:block;margin-top:6px;color:var(--gold2)}.bd small{color:var(--muted);font-size:11px}
+.bite-note,.bite-load{color:var(--muted);font-size:12.5px;margin-top:16px}
+.dev{padding:70px 0;background:linear-gradient(180deg,#062A24,#0C4A40 60%,#04201C)}.dev-card{max-width:860px;margin:auto;display:flex;gap:34px;align-items:center;padding:34px;border-radius:28px;border:1px solid rgba(215,181,109,.5);background:linear-gradient(145deg,rgba(32,48,68,.9),rgba(12,20,31,.95));box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.dev-photo{flex:none;padding:5px;border-radius:50%;background:linear-gradient(135deg,#F2DDAA,#D7B56D,#3FB6A8);box-shadow:0 0 50px rgba(215,181,109,.3)}.dev-photo img{display:block;width:170px;height:170px;border-radius:50%;object-fit:cover;border:4px solid #0F1926}
+.dev-tag{color:var(--teal);font-size:13px;letter-spacing:1.5px;font-weight:700}.dev-info h2{font-family:'Noto Serif Bengali',serif;font-size:clamp(24px,4vw,34px);margin:6px 0;background:linear-gradient(90deg,#fff,#F2DDAA);-webkit-background-clip:text;background-clip:text;color:transparent;line-height:1.4}.dev-role{color:var(--gold2);font-weight:600}.dev-info p{color:var(--muted)}.dev-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.dev-links a{padding:9px 18px;border-radius:999px;border:1px solid var(--gold);color:var(--gold2);transition:.3s}.dev-links a:hover{background:var(--gold);color:#17130C}
+@media(max-width:700px){.dev-card{flex-direction:column;text-align:center;padding:26px 20px}.dev-links{justify-content:center}.dev-photo img{width:140px;height:140px}.ring{width:130px;height:130px}.ring>div{width:100px;height:100px}.bite-days{gap:4px}}
+
+.tips-section,.faq-section{padding:84px 0}.tips-section{background:linear-gradient(180deg,#04201C,#0C4A40 50%,#04201C)}
+.tips-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}.tip{padding:24px;border-radius:22px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(32,48,68,.85),rgba(15,25,38,.92));transition:transform .35s,border-color .35s}.tip:hover{transform:translateY(-6px);border-color:var(--gold)}.tip-ic{display:grid;place-items:center;width:52px;height:52px;border-radius:16px;background:linear-gradient(135deg,rgba(215,181,109,.25),rgba(63,182,168,.18));font-size:26px;margin-bottom:12px}.tip h3{font-family:'Noto Serif Bengali',serif;color:var(--gold2);margin:0 0 6px}.tip p{color:var(--muted);margin:0;line-height:1.8}
+.faq-list{max-width:820px;margin:auto;display:grid;gap:12px}.faq-list details{border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.04);padding:4px 20px;transition:border-color .3s}.faq-list details[open]{border-color:var(--gold);background:rgba(215,181,109,.07)}.faq-list summary{cursor:pointer;padding:14px 0;font-weight:700;color:var(--gold2);list-style:none;display:flex;justify-content:space-between;gap:12px}.faq-list summary::-webkit-details-marker{display:none}.faq-list summary:after{content:"+";font-size:22px;line-height:1}.faq-list details[open] summary:after{content:"–"}.faq-list p{margin:0 0 14px;color:var(--muted);line-height:1.8}
+.facts{list-style:none;margin:10px 0;padding:0;display:grid;gap:6px}.facts li{display:flex;flex-wrap:wrap;gap:4px 10px;padding:8px 12px;border-radius:12px;background:rgba(255,255,255,.05);font-size:14px}.facts b{color:var(--gold2);font-weight:600}.facts span{color:var(--text,#eee)}
+.spot-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.spot-actions a,.spot-actions button{font:inherit;font-size:13.5px;cursor:pointer;padding:8px 14px;border-radius:999px;border:1px solid var(--gold);background:transparent;color:var(--gold2);transition:.25s}.spot-actions a:hover,.spot-actions button:hover{background:var(--gold);color:#17130C}
+.fab{position:fixed;left:16px;bottom:18px;z-index:40;padding:12px 18px;border-radius:999px;background:linear-gradient(135deg,#F2DDAA,#D7B56D);color:#17130C;font-weight:700;font-size:14px;box-shadow:0 12px 30px rgba(0,0,0,.45);transition:transform .3s}.fab:hover{transform:translateY(-3px)}
+
+/* ===== প্রিমিয়াম ডার্ক থিম: নেভি + গোল্ড + টিল ===== */
+:root{--bg:#04201C;--bg2:#0B1613;--panel:#111D19;--panel2:#0F4A3E;--gold:#D7B56D;--gold2:#F2DDAA;--cream:#F6F2E9;--muted:#A9B6C3;--line:rgba(215,181,109,.22);--shadow:0 20px 50px rgba(0,0,0,.4);--orange:#F2DDAA;--orange2:#D7B56D;--ocean:#F2DDAA;--teal:#38C79A}
+body{background:radial-gradient(900px 520px at 88% -4%,rgba(63,182,168,.14),transparent 60%),radial-gradient(800px 520px at -5% 18%,rgba(215,181,109,.1),transparent 60%),linear-gradient(180deg,#04201C,#0B1613 50%,#04201C);background-attachment:fixed;color:var(--cream);font-size:17px}
+.topline{background:linear-gradient(90deg,#765629,#D7B56D,#F2DDAA,#3FB6A8,#765629)}
+header{background:rgba(9,15,24,.92)}.brand b{color:var(--gold2)}.brand small{color:var(--muted)}.navlinks a:hover{color:var(--gold2)}
+.btn,.nav-cta,.fab{background:linear-gradient(135deg,#F2DDAA,#D7B56D 52%,#B88D4B);color:#17130C;border:1px solid #F4DFAE;box-shadow:0 10px 28px rgba(215,181,109,.22)}.btn:disabled{opacity:.5;cursor:not-allowed}
+.btn-outline{color:var(--gold2);border-color:var(--gold);background:transparent}
+.hero{background:linear-gradient(90deg,rgba(5,10,17,.92),rgba(9,17,27,.55) 55%,rgba(9,17,27,.08)),var(--bg-hero)}.hero,.hero h1,.hero p{color:#fff}.eyebrow,.hero-note{color:var(--gold2)}
+.hero .btn-outline{color:#fff;border-color:rgba(255,255,255,.6);background:rgba(255,255,255,.08)}
+.hero-score{display:inline-block;margin-top:18px;padding:11px 20px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid var(--line);backdrop-filter:blur(10px);color:#fff;font-size:15px}.hero-score b{color:var(--gold2);font-size:18px}
+.strip-row{background:rgba(16,26,40,.9)}.strip-row>a b{color:var(--gold2)}.strip-row>a span{color:var(--muted)}.strip-row>a:hover{background:rgba(215,181,109,.08)}
+.category,.category h3,.category p{color:#fff}.category:after{background:linear-gradient(0deg,rgba(5,10,17,.95),rgba(5,10,17,.08) 75%)}.cat-tag{background:rgba(10,16,25,.7);color:var(--gold2);border-color:var(--gold)}
+.spots-section,.weather-section,.shop-section{background:linear-gradient(180deg,#04201C,#0E1D19 52%,#04201C);border-block:1px solid var(--line)}.tips-section{background:linear-gradient(180deg,#04201C,#0D1C18 50%,#04201C)}.dev{background:linear-gradient(180deg,#04201C,#0E1D19)}
+.step,.form-card,.spot-card,.shop-card,.weather-panel,.tip,.faq-list details,.dev-card,.product{background:linear-gradient(145deg,#0B3A31,#072A24);border:1px solid var(--line);box-shadow:var(--shadow)}
+.bite{background:linear-gradient(145deg,rgba(215,181,109,.12),rgba(63,182,168,.08) 55%,#072A24);border-color:rgba(215,181,109,.4)}
+.ring>div{background:#072A24}.ring b,.bd b{color:var(--gold2)}.bd .bar{background:rgba(255,255,255,.07)}
+.bite-meta span,.facts li{background:rgba(215,181,109,.08);border-color:var(--line)}.facts b{color:var(--gold2)}.facts span{color:var(--cream)}
+.weather-day{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1)}.weather-day.today{background:rgba(215,181,109,.12);border-color:var(--gold)}
+.weather-link,.weather-refresh{background:rgba(215,181,109,.08);color:var(--gold2);border:1px solid var(--gold)}
+.spot-card img,.p-img{background:#031A16}.spot-meta span,.p-cat{background:rgba(215,181,109,.12);color:var(--gold2)}
+.spot-actions a,.spot-actions button{color:var(--gold2);border-color:var(--gold);background:rgba(215,181,109,.06)}.spot-actions a:hover,.spot-actions button:hover{background:var(--gold);color:#17130C}
+.field input,.field select,.field textarea,.spot-search input,.spot-search select{background:#031A16;border:1px solid rgba(215,181,109,.28);color:var(--cream)}.field select option{background:#111D19;color:var(--cream)}
+.chips span{background:#031A16;color:var(--muted);border-color:rgba(215,181,109,.28)}.chips input:checked+span{background:linear-gradient(135deg,#F2DDAA,#D7B56D);color:#17130C;border-color:#F2DDAA}
+.empty{background:rgba(255,255,255,.03);border-color:rgba(215,181,109,.4)}.note{background:rgba(215,181,109,.09);color:#E8DFCF}
+.tip h3,.faq-list summary,.sub-title{color:var(--gold2)}.tip-ic{background:rgba(215,181,109,.14)}.faq-list details[open]{background:rgba(215,181,109,.07);border-color:var(--gold)}
+.about-badge{background:linear-gradient(135deg,#F2DDAA,#B88D4B);color:#17130C}
+.contact{background:linear-gradient(135deg,#0A3A30,#07302A)}.contact h2{color:#fff}.contact p{color:var(--muted)}.contact .kicker{color:var(--teal)}.contact-links a{color:var(--gold2);background:rgba(255,255,255,.04);border-color:rgba(215,181,109,.35)}
+.dev-photo{background:linear-gradient(135deg,#F2DDAA,#D7B56D,#3FB6A8)}.dev-photo img{border-color:#04201C}.dev-info h2{background:linear-gradient(90deg,#F2DDAA,#D7B56D);-webkit-background-clip:text;background-clip:text;color:transparent}.dev-tag{color:var(--teal)}.dev-role{color:var(--gold2)}.dev-links a{color:var(--gold2);border-color:var(--gold)}.dev-links a:hover{background:var(--gold);color:#17130C}
+footer{background:#021512;color:var(--muted)}.footer-links a,.footer-brand b{color:#E3DCCB}.footer-links a:hover{color:var(--gold2)}.copyright{color:#8996A5}
+.admin-area{background:#0A332B}#admin{display:none}#admin:target{display:block}
+#toTop{background:rgba(11,17,27,.92);color:var(--gold2);border-color:var(--gold)}::selection{background:var(--gold);color:#17130C}
+@media(max-width:700px){body{font-size:16.5px}.hero-score{font-size:14px}.btn,.nav-cta{padding:13px 22px}}
+
+.product-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}.shop-filter{margin-bottom:22px;display:flex;justify-content:center}
+.product{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--shadow);transition:transform .35s,box-shadow .35s}.product:hover{transform:translateY(-6px);box-shadow:0 22px 50px rgba(14,60,90,.2)}
+.p-img{position:relative;aspect-ratio:4/3;background:#DFF1F4;overflow:hidden}.p-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.product:hover .p-img img{transform:scale(1.06)}.p-out{position:absolute;inset:auto 10px 10px auto;background:#C0392B;color:#fff;padding:4px 12px;border-radius:999px;font-size:12px;font-weight:700}
+.p-body{padding:16px 18px 18px}.p-cat{display:inline-block;font-size:12px;font-weight:700;color:var(--gold2);background:rgba(14,154,167,.12);padding:3px 11px;border-radius:999px}.p-body h3{font-family:'Noto Serif Bengali',serif;margin:8px 0 4px;font-size:18px;color:var(--ocean)}.p-body p{color:var(--muted);font-size:14px;margin:0 0 10px;line-height:1.7;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.p-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.p-price{font-size:21px;color:var(--orange);font-weight:800}.p-foot .btn{padding:10px 16px;font-size:14px}.p-foot .btn:disabled{background:#B7C4CC;box-shadow:none;cursor:not-allowed}
+.order-dialog{border:1px solid var(--line);border-radius:24px;padding:0;width:min(560px,calc(100% - 20px));max-height:92vh;background:linear-gradient(145deg,#0B3A31,#0F1926);color:var(--cream);box-shadow:0 30px 90px rgba(0,0,0,.7)}.order-dialog::backdrop{background:rgba(4,8,14,.78);backdrop-filter:blur(5px)}.order-dialog form{padding:22px}
+.od-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.od-head h3{margin:0;font-family:'Noto Serif Bengali',serif;color:var(--gold2)}.od-x{border:1px solid var(--line);background:rgba(255,255,255,.06);width:36px;height:36px;border-radius:50%;font-size:16px;color:var(--gold2)}
+.od-prod{display:flex;gap:12px;align-items:center;padding:10px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid var(--line);margin-bottom:14px}.od-prod img{width:64px;height:64px;border-radius:12px;object-fit:cover}
+.paybox{margin:14px 0;padding:14px 16px;border-radius:14px;background:rgba(215,181,109,.09);border:1px dashed var(--gold);line-height:1.8}.paybox b{font-size:21px;color:var(--gold2);letter-spacing:1px}.copy-btn{border:1px solid var(--gold);background:rgba(215,181,109,.1);color:var(--gold2);border-radius:999px;padding:3px 12px;margin-left:6px}
+.od-total{display:flex;justify-content:space-between;align-items:center;margin:14px 0;padding:12px 16px;border-radius:14px;background:linear-gradient(135deg,#12303F,#0E1F2E);border:1px solid var(--line);color:#fff;font-size:17px}.od-total b{font-size:22px;color:var(--gold2)}
+.admin-tabs button.on{background:var(--gold);color:#17130C}.order-item{border-left:5px solid var(--gold)}.order-item.st-new{border-left-color:#F2DDAA}.order-item.st-delivered{border-left-color:#2E9E5B}.order-item.st-cancelled{opacity:.6;border-left-color:#C0392B}
+
+/* ===== প্রিমিয়াম ফিশিং স্কোর + শপ ছবি ===== */
+.bite{position:relative;overflow:hidden;padding:34px;border-radius:30px;background:radial-gradient(600px 300px at 0 0,rgba(215,181,109,.18),transparent 60%),linear-gradient(160deg,#14221E,#09100E);border:1px solid rgba(215,181,109,.4);box-shadow:0 40px 90px rgba(0,0,0,.55),inset 0 1px 0 rgba(242,221,170,.2)}.bite:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,transparent,#F2DDAA,transparent)}
+.ring{width:190px;height:190px;padding:9px;background:conic-gradient(from -90deg,var(--c) calc(var(--p)*1%),rgba(255,255,255,.07) 0);box-shadow:0 0 0 1px rgba(215,181,109,.35),0 0 60px color-mix(in srgb,var(--c) 30%,transparent)}.ring>div{width:100%;height:100%;background:radial-gradient(circle at 50% 30%,#16251F,#070C0A);box-shadow:inset 0 0 0 1px rgba(215,181,109,.25)}.ring b{font:700 64px 'Cormorant Garamond','Noto Serif Bengali',serif;background:linear-gradient(180deg,#FFF3D2,#D7B56D);-webkit-background-clip:text;background-clip:text;color:transparent}
+.bite-tag{display:inline-block;padding:5px 14px;border:1px solid currentColor;border-radius:999px;font-size:13px;background:rgba(255,255,255,.04)}.bite-info h3{font-size:clamp(22px,3.6vw,32px);color:var(--gold2)}
+.bite-meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}.bite-meta span{border-radius:14px;padding:10px 12px;background:rgba(255,255,255,.04);border:1px solid rgba(215,181,109,.2);font-size:13.5px}
+.bite-days{padding:18px;border-radius:20px;background:rgba(0,0,0,.3);border:1px solid rgba(215,181,109,.15);gap:12px}.bd .bar{height:110px;max-width:34px;margin:auto;border-radius:999px;background:rgba(255,255,255,.06)}.bd .bar i{border-radius:999px;box-shadow:0 0 14px rgba(215,181,109,.3)}
+.shop-art{position:relative;height:230px;overflow:hidden;background:linear-gradient(145deg,#0B3A31,#04201C)}.shop-art:before{content:attr(data-ic);position:absolute;inset:0;display:grid;place-items:center;font-size:64px;opacity:.35}.shop-art img{position:relative;width:100%;height:100%;object-fit:cover;transition:transform .6s}.shop-card:hover .shop-art img{transform:scale(1.07)}
+@media(max-width:600px){.bite{padding:22px}.ring{width:160px;height:160px;margin:auto}.ring b{font-size:52px}.bite-days{gap:5px;padding:12px}.bd .bar{max-width:24px;height:90px}}
+
+/* ===== নতুন প্রিমিয়াম থিম ===== */
+:root{--gold:#F5C84B;--gold2:#FFE08A;--teal:#34E0C4;--cream:#FFFDF6;--muted:#B9D4CC;--line:rgba(245,200,75,.28)}
+body{font-weight:500}
+h2,.section-head h2,.shop-intro h2{font-weight:800!important;background:linear-gradient(90deg,#FFE08A,#34E0C4);-webkit-background-clip:text;background-clip:text;color:transparent}
+.kicker{font-weight:800;color:var(--teal)!important}.spot-card h3,.product h3,.tip h3{font-weight:800;color:var(--gold2)}
+section{padding:60px 0}
+.fx{padding:56px 0 34px;background:radial-gradient(700px 360px at 85% 0,rgba(52,224,196,.18),transparent 60%),linear-gradient(180deg,#04201C,#072F28)}
+.bite{border-radius:32px!important;border:1px solid rgba(245,200,75,.5)!important;box-shadow:0 30px 80px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.12)}
+.ring b{font-size:64px;font-weight:800}
+.bite-days{margin-top:22px}
+.wk{display:flex;gap:12px;overflow-x:auto;padding:6px 2px 14px;scroll-snap-type:x mandatory}
+.wk .weather-day{flex:0 0 138px;scroll-snap-align:start;border-radius:22px;padding:18px 12px;text-align:center;background:linear-gradient(170deg,rgba(255,255,255,.09),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(8px)}
+.wk .weather-day.today{background:linear-gradient(170deg,rgba(245,200,75,.28),rgba(52,224,196,.12));border-color:var(--gold);box-shadow:0 14px 40px rgba(245,200,75,.18)}
+.wk .day-name{font-weight:800;color:var(--gold2)}.wk .weather-icon{font-size:40px;margin:8px 0}.wk .weather-temps{font-size:22px;font-weight:800;display:flex;gap:8px;justify-content:center}
+.rb{height:6px;border-radius:6px;background:rgba(255,255,255,.12);margin:10px 0 4px;overflow:hidden}.rb i{display:block;height:100%;background:linear-gradient(90deg,#34E0C4,#5AA9FF)}
+.wk .weather-rain,.wk .weather-wind,.wk .weather-desc{font-size:12.5px;color:var(--muted)}
+.tips-section{padding:48px 0}.tip{padding:18px!important}.tip p{font-size:14px}
+.sec-sub{margin:0 0 12px;font-weight:800;color:var(--gold2);font-size:20px}
+.mini-dev{display:flex;gap:10px;align-items:center;justify-content:center;margin-top:14px;font-size:13px;color:var(--muted)}.mini-dev img{width:34px;height:34px;border-radius:50%;border:2px solid var(--gold);object-fit:cover}.mini-dev a{color:var(--gold2)}
+.p-vars{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.p-vars span{font-size:12.5px;font-weight:700;padding:4px 10px;border-radius:999px;border:1px solid var(--gold);color:var(--gold2)}
+.product{background:linear-gradient(160deg,#0C4A40,#072A24)!important;color:var(--cream)}.product h3,.product p{color:var(--cream)}.p-price{color:var(--gold)!important}
+.spot-grid{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))!important}
+
+.how{padding:48px 0}
+.shop-section{background:radial-gradient(800px 420px at 50% -5%,rgba(245,200,75,.2),transparent 65%),linear-gradient(180deg,#04201C,#08342C 50%,#04201C)!important}
+.shop-hero{margin:0 auto 34px;border-radius:32px;padding:2px;background:linear-gradient(135deg,#FFE08A,#34E0C4,#F5C84B);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.shop-hero-in{border-radius:30px;text-align:center;padding:44px 24px;background:radial-gradient(500px 240px at 20% 0,rgba(245,200,75,.22),transparent 70%),linear-gradient(160deg,#0C4A40,#04201C)}
+.shop-hero h2{font-size:clamp(32px,6vw,54px);margin:8px 0}.shop-hero p{max-width:620px;margin:0 auto 20px;color:var(--cream);font-size:17px}
+.trust{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}.trust span{padding:8px 16px;border-radius:999px;font-weight:700;font-size:13.5px;color:var(--gold2);background:rgba(245,200,75,.1);border:1px solid var(--line)}
+.shop-filter{margin-bottom:28px}.shop-filter .chips{justify-content:center;gap:10px}.shop-filter .chips span{padding:11px 22px;font-weight:800;font-size:15px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--cream)}
+.shop-filter .chips input:checked+span{background:linear-gradient(135deg,#FFE08A,#F5C84B);color:#2A1D00;box-shadow:0 10px 26px rgba(245,200,75,.35)}
+.product-grid{gap:24px!important;grid-template-columns:repeat(auto-fill,minmax(270px,1fr))!important}
+.product{border-radius:26px!important;border:1px solid rgba(245,200,75,.4)!important;position:relative;box-shadow:0 20px 50px rgba(0,0,0,.4)!important}
+.product:hover{transform:translateY(-8px);border-color:var(--gold)!important;box-shadow:0 30px 70px rgba(245,200,75,.18)!important}
+.p-img{aspect-ratio:1/1!important;background:radial-gradient(circle,#0F4A3E,#031A16)!important}.p-img:after{content:"";position:absolute;inset:auto 0 0;height:45%;background:linear-gradient(0deg,#072A24,transparent)}
+.product:hover .p-img img{transform:scale(1.08)}
+.p-body{padding:20px 22px 24px!important}.p-cat{background:linear-gradient(135deg,#FFE08A,#F5C84B)!important;color:#2A1D00!important;font-weight:800!important}
+.product h3{font-size:22px;margin:10px 0 6px}.p-price{font-size:28px!important;font-weight:800}.p-foot{margin-top:12px;padding-top:14px;border-top:1px solid var(--line)}
+.p-foot .btn{border-radius:999px;font-weight:800;padding:12px 20px}
+.shop-card{border-radius:26px;border-color:rgba(245,200,75,.4)}
+.order-dialog{background:linear-gradient(160deg,#0C4A40,#04201C)!important;border-color:var(--gold)!important}
+
+/* ===== v2: কম্প্যাক্ট প্রিমিয়াম ফোরকাস্ট, মোবাইল-ফার্স্ট ===== */
+.menu{display:none;flex-direction:column;justify-content:center;gap:4px;align-items:center;width:42px;height:42px;padding:0;border-radius:12px;background:rgba(245,200,75,.08);border:1px solid var(--gold)}
+.menu i{width:4px;height:4px;border-radius:50%;background:var(--gold2);display:block}
+.section-head h2{font-size:clamp(24px,3.4vw,34px)}
+.fx{padding:40px 0 26px}.fx .section-head{margin-bottom:16px}
+.bite{padding:20px!important;border-radius:24px!important}
+.bite-main{gap:20px}.ring{width:132px!important;height:132px!important;padding:7px!important}.ring b{font-size:44px!important}.ring small{font-size:11px}
+.bite-info h3{font-size:clamp(17px,2.6vw,22px)!important;margin:4px 0}.bite-info p{font-size:14px;margin:0 0 8px}.bite-meta span{padding:5px 10px!important;font-size:12.5px}
+.bite-days{margin-top:14px!important;padding:12px!important;gap:6px!important}.bd .bar{height:54px!important}.bd b{font-size:14px;margin-top:4px}.bd small{font-size:10.5px}.bite-note{margin-top:10px;font-size:11.5px}
+.sec-sub{font-size:17px;margin:20px 0 10px}
+.weather-panel{padding:14px!important;border-radius:22px}.weather-top{margin-bottom:10px}.weather-place{font-size:14px}.weather-link,.weather-refresh{padding:6px 12px!important;font-size:12.5px!important}
+.wk{display:grid!important;grid-template-columns:repeat(7,1fr);gap:8px;overflow:visible;padding:0}
+.wk .weather-day{flex:none;padding:12px 6px;border-radius:16px;min-width:0}
+.wk .weather-icon{font-size:28px;margin:4px 0}.wk .weather-temps{font-size:17px}.wk .weather-desc{font-size:11px}.wk .day-name{font-size:12.5px}
+.faq-mini{padding:26px 0}.faq-card{max-width:760px;margin:auto;padding:16px 18px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,#0B3A31,#072A24)}
+.mini-h{margin:0 0 8px;font-size:18px;color:var(--gold2);font-family:'Noto Serif Bengali',serif;background:none!important;-webkit-text-fill-color:var(--gold2)!important}
+.faq-card details{border:0!important;border-bottom:1px solid rgba(245,200,75,.15)!important;border-radius:0!important;background:none!important;padding:0!important}.faq-card details:last-child{border:0!important}
+.faq-card summary{padding:11px 0;font-size:14.5px;font-weight:700;cursor:pointer}.faq-card details p{margin:0 0 11px;font-size:13.5px;color:var(--muted)}
+.safety-mini{padding:18px 0;background:#031613;border-top:1px solid var(--line)}
+.safety-row{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12.5px;color:var(--muted);line-height:1.6}.safety-row b{color:var(--gold2);width:100%;font-size:13px}
+#typeChips span{padding:10px 18px;font-weight:800}
+#spotForm [data-for][hidden]{display:none!important}
+/* শপ: আরও প্রিমিয়াম */
+.shop-hero{background:linear-gradient(135deg,#FFE08A,#34E0C4,#F5C84B,#FFE08A);background-size:240% 240%;animation:shine 9s ease infinite}
+@keyframes shine{50%{background-position:100% 50%}}
+.shop-hero-in{position:relative;overflow:hidden}.shop-hero-in:after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.07) 50%,transparent 60%);pointer-events:none}
+.product{backdrop-filter:blur(6px)}.p-price{background:linear-gradient(90deg,#FFE08A,#F5C84B);-webkit-background-clip:text;background-clip:text;color:transparent!important}
+.p-foot .btn{box-shadow:0 10px 26px rgba(245,200,75,.3)}
+.shop-card{background:linear-gradient(160deg,#0C4A40,#072A24)!important;box-shadow:0 20px 50px rgba(0,0,0,.4)}
+@media(prefers-reduced-motion:reduce){.shop-hero{animation:none}}
+/* ===== মোবাইল ===== */
+@media(max-width:900px){
+ .menu{display:flex}.nav-cta{display:none!important}
+ .navlinks{position:fixed!important;top:calc(68px + 4px)!important;left:10px!important;right:10px!important;display:none!important;grid-template-columns:1fr 1fr;gap:8px;padding:12px!important;border:1px solid var(--gold)!important;border-radius:20px;background:rgba(4,32,28,.97)!important;backdrop-filter:blur(18px);box-shadow:0 24px 60px rgba(0,0,0,.6);max-height:calc(100dvh - 90px);overflow:auto}
+ .navlinks.open{display:grid!important}
+ .navlinks a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:46px;padding:8px 10px;border-radius:14px;background:rgba(245,200,75,.07);border:1px solid rgba(245,200,75,.18);font-weight:700;font-size:14px}
+ .navlinks a:first-child{grid-column:1/-1;background:linear-gradient(135deg,#FFE08A,#F5C84B);color:#2A1D00}
+}
+@media(max-width:700px){
+ .fx .section-head .kicker{font-size:10px}.fx .section-head h2{font-size:23px}
+ .bite{padding:14px!important}.bite-main{flex-wrap:nowrap;gap:14px;align-items:center}
+ .ring{width:96px!important;height:96px!important;padding:5px!important;margin:0!important}.ring b{font-size:34px!important}.ring small{font-size:9px}
+ .bite-info{min-width:0}.bite-tag{font-size:11px!important;padding:2px 9px!important}.bite-info h3{font-size:15px!important;line-height:1.4}.bite-info p{display:none}
+ .bite-meta{gap:5px}.bite-meta span{font-size:11px!important;padding:3px 8px!important}.bite-meta span:nth-child(n+4){display:none}
+ .bite-days{padding:8px!important;gap:3px!important;margin-top:10px!important}.bd .bar{height:40px!important}.bd b{font-size:12px}.bd small{font-size:9px}
+ .weather-panel{padding:10px!important}.weather-top{flex-direction:row;align-items:center;gap:8px}.weather-place{font-size:12.5px}.weather-actions{gap:6px}.weather-link{display:none}
+ /* ৭ দিন: এক স্ক্রিনে, সোয়াইপ ছাড়া */
+ .wk{grid-template-columns:1fr!important;gap:6px}
+ .wk .weather-day{display:grid;grid-template-columns:58px 30px 1fr auto 50px;align-items:center;gap:6px;text-align:left;padding:7px 12px!important;border-radius:14px}
+ .wk .day-name{font-size:12.5px;white-space:nowrap}.wk .weather-icon{font-size:20px;margin:0;text-align:center}.wk .weather-desc{font-size:11.5px;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .wk .weather-temps{font-size:14px;margin:0;gap:6px}.wk .weather-rain{font-size:11.5px;text-align:right}.wk .rb,.wk .weather-wind{display:none}
+ .weather-status{font-size:11px;margin:8px 0 0}
+ section{padding:44px 0}.shop-hero-in{padding:28px 16px}.shop-hero h2{font-size:28px}.shop-hero p{font-size:14px}.trust span{font-size:11.5px;padding:6px 11px}
+ .product-grid{grid-template-columns:1fr 1fr!important;gap:12px!important}.product{border-radius:20px!important}.p-img{aspect-ratio:1/1!important}.p-body{padding:12px 12px 14px!important}.product h3{font-size:15px!important}.p-price{font-size:19px!important}.p-foot{padding-top:10px}.p-foot .btn{padding:9px 14px;font-size:13px;width:100%;text-align:center}.p-vars span{font-size:11px;padding:3px 8px}
+ .shop-filter .chips{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding-bottom:6px}.shop-filter .chips span{padding:8px 15px;font-size:13px;white-space:nowrap}
+ .shop-grid{grid-template-columns:1fr!important}
+ .spot-grid{grid-template-columns:1fr!important}
+ .order-dialog{width:calc(100% - 14px)}
+}
+
+/* ===== v3: লাইভ ফিচার ===== */
+.hero .wrap{position:relative;z-index:2}
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s;z-index:0}.hero-video.on{opacity:.9}
+.sky{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(5,10,17,.82),rgba(9,17,27,.42) 55%,rgba(9,17,27,.05)),linear-gradient(180deg,var(--tint,transparent),transparent 65%);transition:background 2s}
+.sky[data-tod=dawn]{--tint:rgba(255,160,90,.34)}.sky[data-tod=day]{--tint:rgba(90,200,255,.10)}.sky[data-tod=dusk]{--tint:rgba(255,110,60,.36)}.sky[data-tod=night]{--tint:rgba(10,25,80,.5)}
+.hero-fx{position:absolute;left:0;right:0;bottom:0;height:130px;z-index:1;pointer-events:none;overflow:hidden}
+.wv{position:absolute;left:0;bottom:0;width:200%;height:64px}.w1{fill:rgba(52,224,196,.16);animation:wave 11s linear infinite}.w2{fill:rgba(245,200,75,.12);bottom:-8px;height:58px;animation:wave 17s linear infinite reverse}
+@keyframes wave{to{transform:translateX(-50%)}}
+.bobber{position:absolute;right:14%;bottom:34px;width:20px;height:40px;animation:bob 3.2s ease-in-out infinite}
+.bobber b{position:absolute;left:3px;top:0;width:14px;height:24px;border-radius:9px;background:linear-gradient(180deg,#fff 0 42%,#ff4d3d 42%);box-shadow:0 4px 10px rgba(0,0,0,.4)}
+.rip{position:absolute;left:-14px;bottom:2px;width:48px;height:12px;border:2px solid rgba(255,255,255,.45);border-radius:50%;animation:rip 3.2s ease-out infinite}.rip.r2{animation-delay:1.6s}
+@keyframes bob{50%{transform:translateY(5px) rotate(4deg)}}
+@keyframes rip{0%{transform:scale(.3);opacity:.9}100%{transform:scale(1.8);opacity:0}}
+.fish{position:absolute;left:-70px;bottom:6px;font-style:normal;font-size:26px;opacity:0;animation:jump 11s ease-in-out infinite 3s}
+@keyframes jump{0%,86%{opacity:0;transform:translate(0,0) rotate(-40deg)}88%{opacity:1}93%{opacity:1;transform:translate(-26px,-58px) rotate(10deg)}98%{opacity:1;transform:translate(-52px,0) rotate(70deg)}100%{opacity:0;transform:translate(-56px,10px) rotate(80deg)}}
+.live-row{display:grid;grid-template-columns:repeat(3,1fr);background:rgba(4,32,28,.9);backdrop-filter:blur(14px);border:1px solid rgba(245,200,75,.4);border-radius:22px;box-shadow:0 20px 60px rgba(0,0,0,.5);overflow:hidden}
+.lv{display:block;padding:14px 18px;border-right:1px solid var(--line);color:inherit;min-width:0}.lv:last-child{border:0}.lv small{display:block;color:var(--muted);font-size:12px;font-weight:700}.lv b{display:block;font-size:21px;color:var(--gold2);line-height:1.3;margin:2px 0;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.lv span{display:block;color:var(--muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lv.hot b{color:var(--teal)}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#4ADE80;margin-right:4px;animation:pulse 1.6s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(74,222,128,.7)}100%{box-shadow:0 0 0 10px rgba(74,222,128,0)}}
+/* বাইট স্কোর: পরিষ্কার তালিকা */
+.bite-days{display:none!important}
+.bite-list{display:grid;gap:7px;margin-top:14px;padding:14px;border-radius:20px;background:rgba(0,0,0,.28);border:1px solid rgba(245,200,75,.18)}
+.bl-h{font-size:12.5px;color:var(--muted);font-weight:700;margin-bottom:2px}
+.br{display:grid;grid-template-columns:88px 1fr 30px 70px;align-items:center;gap:10px;font-size:13.5px;padding:3px 0}
+.br .bn{font-weight:700;color:var(--cream);white-space:nowrap}.br .bt{height:13px;border-radius:99px;background:rgba(255,255,255,.1);overflow:hidden}.br .bt i{display:block;height:100%;border-radius:99px;box-shadow:0 0 12px rgba(255,255,255,.18)}.br b{text-align:right;color:var(--gold2);font-size:15px}.br em{font-style:normal;font-size:12px;font-weight:800;white-space:nowrap}
+.br.best{background:rgba(245,200,75,.12);border-radius:12px;padding:5px 8px;margin:0 -8px}
+@media(max-width:900px){.live-row{grid-template-columns:1fr 1fr}.lv:nth-child(2){border-right:0}.lv:nth-child(3){grid-column:1/-1;border-top:1px solid var(--line)}}
+@media(max-width:700px){
+ .hero-fx{height:96px}.bobber{right:10%;transform:scale(.8)}
+ .lv{padding:10px 12px}.lv b{font-size:16px}.lv small,.lv span{font-size:11px}
+ .br{grid-template-columns:74px 1fr 26px 58px;gap:7px;font-size:12.5px}.br b{font-size:13.5px}.br em{font-size:11px}.bite-list{padding:10px}.br.best{margin:0 -6px;padding:4px 6px}
+ .bite-info p{display:block!important}.bite-meta span:nth-child(n+4){display:none}
+}
+@media(prefers-reduced-motion:reduce){.dot{animation:none!important}}
+#toast{position:fixed;left:50%;top:80px;transform:translate(-50%,-30px);z-index:60;padding:11px 18px;border-radius:999px;background:linear-gradient(135deg,#FFE08A,#F5C84B);color:#2A1D00;font-weight:800;font-size:14px;opacity:0;pointer-events:none;transition:.4s;max-width:92vw;text-align:center}#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== v4: শপের লাইভ ব্যাকগ্রাউন্ড + ছোট বাইট টাইল ===== */
+.shop-section{position:relative;overflow:hidden;background:linear-gradient(180deg,#04201C,#06352E 45%,#031a17)!important}
+.shop-section>.wrap{position:relative;z-index:2}
+.shop-fx{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.rays{position:absolute;inset:0;background:repeating-linear-gradient(105deg,transparent 0 70px,rgba(52,224,196,.07) 70px 120px);-webkit-mask:linear-gradient(180deg,#000,transparent 75%);mask:linear-gradient(180deg,#000,transparent 75%);animation:rays 16s ease-in-out infinite alternate}
+.rays.r2{background:repeating-linear-gradient(100deg,transparent 0 130px,rgba(245,200,75,.05) 130px 170px);animation-duration:22s;animation-direction:alternate-reverse}
+@keyframes rays{from{transform:translateX(-60px)}to{transform:translateX(60px)}}
+.sf{position:absolute;left:0;fill:rgba(245,200,75,.32);animation:swimL linear infinite}
+.sf.rev{fill:rgba(52,224,196,.3);animation-name:swimR}
+.f1{top:14%;width:46px;animation-duration:26s}.f2{top:30%;width:34px;animation-duration:20s;animation-delay:-6s}.f3{top:52%;width:58px;animation-duration:34s;animation-delay:-14s}.f4{top:70%;width:40px;animation-duration:24s;animation-delay:-3s}.f5{top:86%;width:30px;animation-duration:18s;animation-delay:-10s}
+@keyframes swimL{from{transform:translateX(-120px)}to{transform:translateX(calc(100vw + 120px))}}
+@keyframes swimR{from{transform:translateX(calc(100vw + 120px)) scaleX(-1)}to{transform:translateX(-120px) scaleX(-1)}}
+.rodline{position:absolute;top:0;width:2px;transform-origin:top center;animation:sway 6s ease-in-out infinite}
+.rodline.l1{right:11%;height:150px}.rodline.l2{left:7%;height:100px;animation-delay:-2.5s;animation-duration:7.5s}
+.rodline .ln{position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.4))}
+.rodline .hk{position:absolute;left:-10px;bottom:-24px;font-style:normal;font-size:22px;filter:drop-shadow(0 0 8px rgba(245,200,75,.6))}
+@keyframes sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(6deg)}}
+.bub{position:absolute;top:100%;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.4),rgba(255,255,255,.03));animation:rise linear infinite}
+@keyframes rise{0%{transform:translate(0,0);opacity:0}10%{opacity:.9}100%{transform:translate(14px,calc(-1 * var(--rise,900px)));opacity:0}}
+.bite-list{display:grid!important;grid-template-columns:repeat(7,1fr);gap:6px!important;padding:10px!important}
+.bl-h{grid-column:1/-1;font-size:12.5px;color:var(--muted);font-weight:700;margin:0 0 2px}
+.bk{position:relative;text-align:center;padding:8px 2px 9px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid transparent}
+.bk.best{border-color:var(--gold);background:rgba(245,200,75,.12)}.bk s{position:absolute;top:-9px;left:50%;transform:translateX(-50%);text-decoration:none;font-size:13px}
+.bk .d{display:block;font-size:11.5px;font-weight:700;color:var(--cream);white-space:nowrap}
+.bk .rg{width:38px;height:38px;border-radius:50%;margin:6px auto 0;display:grid;place-items:center;background:conic-gradient(from 0deg,var(--c) calc(var(--p)*1%),rgba(255,255,255,.12) 0)}
+.bk .rg i{width:29px;height:29px;border-radius:50%;background:#0A1F1A;display:grid;place-items:center;font-style:normal;font-size:12.5px;font-weight:800;color:var(--gold2)}
+.bl-k{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:center;font-size:11px;color:var(--muted);margin-top:4px}.bl-k u{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:4px}
+@media(max-width:700px){.bite-list{gap:4px!important;padding:8px!important}.bk{padding:7px 0 8px;border-radius:12px}.bk .d{font-size:10.5px}.bk .rg{width:32px;height:32px;margin-top:5px}.bk .rg i{width:24px;height:24px;font-size:11px}.rodline.l1{right:6%;height:110px}.rodline.l2{display:none}.f3{width:44px}}
+@media(prefers-reduced-motion:reduce){.sf,.rodline,.bub,.rays{animation:none!important}}
+.shop-filter[hidden],#shopSoon[hidden],.shop-notice[hidden]{display:none!important}
+#lvSun{white-space:normal;font-size:15px;line-height:1.35}
+.hero-fx{bottom:64px!important}
+@media(max-width:900px){.lv:nth-child(3){display:flex;align-items:center;flex-wrap:nowrap;gap:8px;padding:10px 14px}.lv:nth-child(3) small,.lv:nth-child(3) b{margin:0;white-space:nowrap}.lv:nth-child(3) span{margin-left:auto;text-align:right}}
+
+/* ===== v5: হিরোর পানির দৃশ্য আরও স্পষ্ট (ফোনেও) ===== */
+.hero-fx{height:210px;bottom:64px!important}
+.w1{fill:rgba(52,224,196,.34)!important;height:84px!important}.w2{fill:rgba(245,200,75,.26)!important;height:72px!important}
+.hf{position:absolute;left:0;fill:rgba(255,224,138,.55);animation:swimL linear infinite}.hf.rev{fill:rgba(52,224,196,.6);animation-name:swimR}
+.hf1{bottom:46px;width:44px;animation-duration:15s}.hf2{bottom:20px;width:34px;animation-duration:12s;animation-delay:-5s}.hf3{bottom:68px;width:28px;animation-duration:19s;animation-delay:-9s}
+.bobber{right:17%!important;bottom:50px!important;width:26px!important;height:52px!important}
+.bobber b{left:4px!important;width:18px!important;height:32px!important;border-radius:11px!important;box-shadow:0 0 18px rgba(255,255,255,.35),0 5px 12px rgba(0,0,0,.5)!important}
+.rip{left:-20px!important;width:66px!important;height:16px!important;bottom:-2px!important;border-color:rgba(255,255,255,.7)!important}
+.fish{font-size:42px!important;left:-96px!important;bottom:6px!important;filter:drop-shadow(0 0 12px rgba(255,224,138,.9));animation:jump 6s ease-in-out infinite 1s!important}
+@keyframes jump{0%,70%{opacity:0;transform:translate(0,0) rotate(-55deg)}72%{opacity:1}82%{opacity:1;transform:translate(-34px,-110px) rotate(-5deg)}93%{opacity:1;transform:translate(-70px,-8px) rotate(60deg)}96%,100%{opacity:0;transform:translate(-74px,6px) rotate(70deg)}}
+.splash{position:absolute;left:-150px;bottom:2px;width:70px;height:18px;border:3px solid rgba(255,255,255,.8);border-radius:50%;opacity:0;animation:splash 6s ease-out infinite 1s}
+@keyframes splash{0%,90%{opacity:0;transform:scale(.2)}92%{opacity:1;transform:scale(.5)}100%{opacity:0;transform:scale(1.7)}}
+@media(max-width:700px){.hero-fx{height:190px}.bobber{right:14%!important;transform:scale(1.15)!important}.fish{font-size:38px!important}}
+
+/* ===== v6: হিরো আকাশ, আবহাওয়া ব্যাকগ্রাউন্ড, ক্যাটাগরি কার্ড অ্যানিমেশন ===== */
+.sky-fx{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.cl{position:absolute;border-radius:50%;filter:blur(20px);background:rgba(255,255,255,.14);animation:drift linear infinite}
+.sky-fx .c1{top:7%;left:0;width:260px;height:60px;animation-duration:95s}.sky-fx .c2{top:19%;left:0;width:200px;height:48px;animation-duration:130s;animation-delay:-60s}.sky-fx .c3{top:30%;left:0;width:300px;height:70px;animation-duration:110s;animation-delay:-30s;opacity:.7}
+@keyframes drift{from{transform:translateX(-320px)}to{transform:translateX(calc(100vw + 320px))}}
+.bw{position:absolute;left:0;animation:swimL linear infinite;transition:opacity 2s}.bw1{top:12%;animation-duration:32s}.bw2{top:20%;animation-duration:42s;animation-delay:-14s;transform:scale(.7)}.bw3{top:9%;animation-duration:52s;animation-delay:-30s;transform:scale(.55)}
+.bird{width:30px;height:12px;fill:none;stroke:rgba(255,255,255,.75);stroke-width:2;stroke-linecap:round;animation:flap .7s ease-in-out infinite alternate;transform-origin:center}
+@keyframes flap{from{transform:scaleY(1)}to{transform:scaleY(.25)}}
+.sky[data-tod=night]~.sky-fx .bw{opacity:0}
+.stars{position:absolute;inset:0 0 45% 0;opacity:0;transition:opacity 2.5s;background-image:radial-gradient(1.6px 1.6px at 8% 18%,#fff,transparent),radial-gradient(1.2px 1.2px at 22% 42%,#fff,transparent),radial-gradient(1.8px 1.8px at 35% 12%,#fff,transparent),radial-gradient(1.2px 1.2px at 48% 30%,#fff,transparent),radial-gradient(1.6px 1.6px at 61% 14%,#fff,transparent),radial-gradient(1.2px 1.2px at 74% 38%,#fff,transparent),radial-gradient(1.8px 1.8px at 88% 22%,#fff,transparent),radial-gradient(1.2px 1.2px at 94% 48%,#fff,transparent),radial-gradient(1.4px 1.4px at 14% 60%,#fff,transparent),radial-gradient(1.4px 1.4px at 68% 62%,#fff,transparent);animation:twk 3.5s ease-in-out infinite alternate}
+@keyframes twk{from{filter:brightness(.6)}to{filter:brightness(1.5)}}
+.sky[data-tod=night]~.sky-fx .stars,.sky[data-tod=dusk]~.sky-fx .stars{opacity:.9}
+.ff{position:absolute;width:6px;height:6px;border-radius:50%;background:#FFE08A;box-shadow:0 0 12px 4px rgba(255,224,138,.8);opacity:0;animation:fly 7s ease-in-out infinite}
+.sky[data-tod=night]~.sky-fx .ff,.sky[data-tod=dusk]~.sky-fx .ff{opacity:.9}
+.ff1{left:12%;bottom:30%}.ff2{left:28%;bottom:40%;animation-delay:-2s}.ff3{left:45%;bottom:26%;animation-delay:-4s}.ff4{left:60%;bottom:44%;animation-delay:-1s}.ff5{left:76%;bottom:32%;animation-delay:-5s}.ff6{left:90%;bottom:38%;animation-delay:-3s}.ff7{left:5%;bottom:46%;animation-delay:-6s}
+@keyframes fly{0%,100%{transform:translate(0,0);filter:brightness(.5)}25%{transform:translate(18px,-14px);filter:brightness(1.4)}50%{transform:translate(-10px,-26px);filter:brightness(.6)}75%{transform:translate(14px,-8px);filter:brightness(1.5)}}
+/* সাধারণ মাছ-লাফ */
+.jf{position:absolute;font-style:normal;font-size:34px;opacity:0;filter:drop-shadow(0 0 10px rgba(255,224,138,.85));animation:fj var(--t,8s) ease-in-out infinite var(--d,0s)}
+@keyframes fj{0%,70%{opacity:0;transform:translate(0,0) rotate(-50deg)}72%{opacity:1}82%{opacity:1;transform:translate(calc(var(--dx)*.5),var(--dy)) rotate(-4deg)}93%{opacity:1;transform:translate(var(--dx),-6px) rotate(55deg)}96%,100%{opacity:0;transform:translate(calc(var(--dx)*1.05),6px) rotate(65deg)}}
+.sp{position:absolute;width:66px;height:16px;border:3px solid rgba(255,255,255,.8);border-radius:50%;opacity:0;animation:sp2 var(--t,8s) ease-out infinite var(--d,0s)}
+@keyframes sp2{0%,91%{opacity:0;transform:scale(.2)}93%{opacity:1;transform:scale(.5)}100%{opacity:0;transform:scale(1.7)}}
+/* আবহাওয়া ব্যাকগ্রাউন্ড */
+.weather-section.fx{position:relative;overflow:hidden}.fx>.wrap{position:relative;z-index:2}
+.wx-fx{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.sunglow{position:absolute;top:-90px;right:-60px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(255,224,138,.5),rgba(245,200,75,.16) 45%,transparent 70%);animation:glow 5s ease-in-out infinite alternate;transition:opacity 1.5s}
+@keyframes glow{from{transform:scale(.92);opacity:.7}to{transform:scale(1.08);opacity:1}}
+.wx-fx .cl{background:rgba(255,255,255,.1);transition:background 1.5s,opacity 1.5s}
+.wx-fx .w1{top:8%;left:0;width:300px;height:70px;animation-duration:70s}.wx-fx .w2{top:34%;left:0;width:240px;height:56px;animation-duration:95s;animation-delay:-40s}.wx-fx .w3{top:60%;left:0;width:320px;height:70px;animation-duration:85s;animation-delay:-20s}
+[data-wx=cloud] .sunglow{opacity:.25}[data-wx=cloud] .wx-fx .cl{background:rgba(220,235,245,.17)}
+[data-wx=rain] .sunglow,[data-wx=storm] .sunglow{opacity:0}[data-wx=rain] .wx-fx .cl,[data-wx=storm] .wx-fx .cl{background:rgba(120,150,170,.28)}
+.rain{position:absolute;inset:0;opacity:0;transition:opacity 1.2s}[data-wx=rain] .rain,[data-wx=storm] .rain{opacity:1}
+.rain i{position:absolute;top:-30px;width:1.6px;background:linear-gradient(180deg,transparent,rgba(190,230,255,.9));transform:rotate(12deg);animation:fall linear infinite}
+@keyframes fall{to{transform:translate(70px,115vh) rotate(12deg)}}
+.flash{position:absolute;inset:0;background:rgba(255,255,255,.22);opacity:0}[data-wx=storm] .flash{animation:flash 6s infinite}
+@keyframes flash{0%,92%,100%{opacity:0}93%{opacity:.9}95%{opacity:.1}96%{opacity:.7}98%{opacity:0}}
+/* ক্যাটাগরি কার্ড */
+.cat-fx{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.shim{position:absolute;left:0;right:0;bottom:0;height:46%;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.16) 50%,transparent 70%);background-size:220% 100%;animation:shim 6s linear infinite;-webkit-mask:linear-gradient(0deg,#000,transparent);mask:linear-gradient(0deg,#000,transparent)}
+@keyframes shim{from{background-position:120% 0}to{background-position:-120% 0}}
+.rod{position:absolute;right:-16px;top:150px;width:150px;height:0;transform-origin:100% 50%;transform:rotate(-30deg);animation:cast 8s ease-in-out infinite}
+.rod .rb{position:absolute;left:0;right:0;top:-1.5px;height:3px;border-radius:3px;background:linear-gradient(90deg,#F2DDAA,#8a6a2d);box-shadow:0 2px 6px rgba(0,0,0,.4)}
+.ln2{position:absolute;left:0;top:0;transform:rotate(30deg);transform-origin:top left}
+.sw{position:relative;width:1.5px;height:118px;background:rgba(255,255,255,.65);transform-origin:top;animation:sway 5s ease-in-out infinite}
+.fl{position:absolute;left:-6px;bottom:-6px;width:13px;height:13px;border-radius:50%;background:linear-gradient(180deg,#fff 45%,#ff4d3d 45%);box-shadow:0 3px 8px rgba(0,0,0,.5);animation:bob 3s ease-in-out infinite}
+.rp{position:absolute;left:-22px;bottom:-10px;width:46px;height:11px;border:2px solid rgba(255,255,255,.65);border-radius:50%;animation:rip 3s ease-out infinite}.rp.r2{animation-delay:1.5s}
+@keyframes cast{0%,52%,100%{transform:rotate(-30deg)}60%{transform:rotate(-50deg)}68%{transform:rotate(-6deg)}78%{transform:rotate(-34deg)}88%{transform:rotate(-28deg)}}
+@media(max-width:700px){.rod{width:120px;top:128px}.sw{height:96px}.hero .jf{font-size:30px}.sky-fx .c3{display:none}}
+
+/* ===== v7: সেকশন-ভিত্তিক ব্যাকগ্রাউন্ড অ্যানিমেশন ===== */
+section,footer{position:relative}.bgfx{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}section>.wrap,footer>.wrap{position:relative;z-index:2}
+.bg-dust i{position:absolute;bottom:-10px;width:4px;height:4px;border-radius:50%;background:#FFE08A;box-shadow:0 0 10px 2px rgba(255,224,138,.5);opacity:0;animation:dust 15s linear infinite}
+@keyframes dust{0%{transform:translate(0,0);opacity:0}15%{opacity:.8}100%{transform:translate(26px,-620px);opacity:0}}
+.bg-rip i{position:absolute;width:280px;height:280px;border-radius:50%;border:1.5px solid rgba(52,224,196,.3);opacity:0;animation:ripple 9s ease-out infinite}
+.bg-rip i:after{content:"";position:absolute;inset:0;border-radius:50%;border:1.5px solid rgba(245,200,75,.24);animation:ripple 9s 1.8s ease-out infinite;opacity:0}
+@keyframes ripple{0%{transform:scale(.2);opacity:.8}100%{transform:scale(1.7);opacity:0}}
+.bg-caus i{position:absolute;left:-100px;top:-60px;width:440px;height:440px;border-radius:50%;filter:blur(60px);background:radial-gradient(circle,rgba(52,224,196,.17),transparent 65%);animation:caus 16s ease-in-out infinite alternate}
+.bg-caus i.g{left:auto;right:-120px;top:auto;bottom:-100px;background:radial-gradient(circle,rgba(245,200,75,.14),transparent 65%);animation-duration:20s}
+@keyframes caus{to{transform:translate(120px,70px) scale(1.2)}}
+.about-visual{overflow:hidden;border-radius:22px}.about-visual:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.13) 50%,transparent 65%);background-size:250% 100%;animation:sweep 7s ease-in-out infinite}
+@keyframes sweep{from{background-position:150% 0}to{background-position:-150% 0}}
+.bg-aur{background:linear-gradient(100deg,rgba(52,224,196,.1),rgba(245,200,75,.08),rgba(52,224,196,.1));background-size:300% 100%;animation:aur 14s ease-in-out infinite alternate}@keyframes aur{to{background-position:100% 0}}
+.ww{position:absolute;left:0;bottom:0;width:200%;height:38px;fill:rgba(52,224,196,.12);animation:cw 14s linear infinite}.ww.b{fill:rgba(245,200,75,.09);animation-duration:21s;animation-direction:reverse;height:30px}.ww.t{top:0;bottom:auto;height:30px}
+@keyframes cw{to{transform:translateX(-50%)}}
+@media(max-width:700px){.bg-rip i:nth-child(3),.bg-dust i:nth-child(n+8){display:none}.bg-rip i{width:200px;height:200px}}
+@media(prefers-reduced-motion:reduce){.bgfx *,.bg-aur,.ww,.about-visual:after{animation:none!important}}
+/* ===== যোগাযোগ: ছোট ===== */
+.contact{padding:24px 0!important;overflow:hidden}.contact-box{align-items:center!important;gap:14px!important;flex-wrap:wrap}.contact-box h2{font-size:20px!important;margin:2px 0!important}.contact-box p{font-size:13px;margin:0}.contact .kicker{font-size:10px}.contact-links{gap:8px}.contact-links a{padding:8px 15px!important;font-size:13px;border-radius:999px!important}
+@media(max-width:600px){.contact-box{flex-direction:column!important;align-items:flex-start!important}}
+/* ===== শিষ্টাচার ===== */
+.safety-mini{padding:38px 0!important;overflow:hidden}.eti-h{text-align:center;font-size:21px!important;margin:0 0 18px!important}
+.eti-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.eti{padding:16px 16px 18px;border-radius:18px;border:1px solid var(--line);background:linear-gradient(160deg,rgba(15,74,62,.72),rgba(7,42,36,.72));backdrop-filter:blur(4px);transition:transform .3s,border-color .3s}.eti:hover{transform:translateY(-4px);border-color:var(--gold)}
+.eti i{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;font-style:normal;font-size:19px;background:rgba(245,200,75,.14);border:1px solid var(--line)}.eti b{display:block;color:var(--gold2);font-size:15px;margin:9px 0 3px}.eti p{margin:0;font-size:13px;color:var(--muted);line-height:1.75}
+@media(max-width:900px){.eti-grid{grid-template-columns:1fr 1fr}}@media(max-width:520px){.eti-grid{grid-template-columns:1fr}}
+/* ===== শপ: প্রিমিয়াম দাম ===== */
+.p-vars{display:none!important}
+.pv{display:grid;grid-template-columns:repeat(auto-fit,minmax(88px,1fr));gap:8px;margin:12px 0 0}.pv span{display:flex;flex-direction:column;padding:8px 11px;border-radius:12px;background:rgba(255,255,255,.04);border:1px solid rgba(245,200,75,.22)}.pv em{font-style:normal;font-size:11.5px;color:var(--muted)}.pv b{font-size:14.5px;font-weight:800;color:var(--gold2)}
+.pr{position:relative;align-items:flex-end!important;margin-top:16px!important;padding-top:16px!important;border-top:1px solid rgba(245,200,75,.18)!important}.pr:before{content:"";position:absolute;top:-1px;left:0;width:70px;height:2px;background:linear-gradient(90deg,#FFE08A,transparent)}
+.pr-l small{display:block;font-size:11px;letter-spacing:1.5px;font-weight:700;color:var(--muted)}.pr-amt{display:flex;align-items:flex-start;gap:3px;line-height:1.05}.pr-amt sup{font-size:17px;font-weight:800;color:var(--gold);margin-top:5px}
+.pr-amt b{font:800 34px 'Noto Serif Bengali',serif;background:linear-gradient(180deg,#FFF1BE,#F5C84B 58%,#C9962E);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 14px rgba(245,200,75,.28))}.pr-amt i{align-self:flex-end;font-style:normal;font-size:12px;color:var(--muted);margin:0 0 5px 4px}
+@media(max-width:700px){.pr{flex-direction:column;align-items:stretch!important;gap:10px}.pr-amt b{font-size:26px}.pr .btn{width:100%;text-align:center;padding:10px 12px!important;font-size:13.5px}.pv{grid-template-columns:1fr 1fr}}
+/* ===== অর্ডার ডায়ালগ ===== */
+.od-prod b{display:block;font-size:16px;color:var(--gold2)}.od-prod small{color:var(--muted)}
+.paybox{border-style:solid!important;border-color:rgba(245,200,75,.45)!important;background:linear-gradient(145deg,rgba(245,200,75,.12),rgba(52,224,196,.06))!important}.pb-amt{margin:8px 0 4px;padding:8px 12px;border-radius:12px;background:rgba(0,0,0,.28);display:flex;justify-content:space-between;align-items:center;font-size:14px}.pb-amt b{font-size:22px;color:var(--gold2)}.paybox small{color:var(--muted)}
+.od-total{padding:14px 18px!important;border-radius:18px!important;background:linear-gradient(135deg,rgba(245,200,75,.2),rgba(52,224,196,.1))!important;border:1px solid var(--gold)!important;box-shadow:0 14px 36px rgba(245,200,75,.12)}.ot-l small{display:block;font-size:11px;letter-spacing:1.5px;color:var(--muted);font-weight:700}.ot-l span{font-size:13.5px;color:var(--cream)}
+.ot-amt{display:flex;align-items:flex-start;gap:3px}.ot-amt sup{font-size:17px;font-weight:800;color:var(--gold);margin-top:5px}.ot-amt b{font:800 36px/1 'Noto Serif Bengali',serif!important;background:linear-gradient(180deg,#FFF1BE,#F5C84B 60%,#C9962E);-webkit-background-clip:text;background-clip:text;color:transparent!important}
+.rcpt{margin-top:12px;padding:18px;border-radius:20px;text-align:center;border:1px solid var(--gold);background:linear-gradient(160deg,rgba(245,200,75,.16),rgba(52,224,196,.08));animation:pop .5s ease}@keyframes pop{from{transform:scale(.94);opacity:0}}
+.rc-ic{width:44px;height:44px;margin:0 auto 6px;border-radius:50%;display:grid;place-items:center;font-size:22px;color:#2A1D00;background:linear-gradient(135deg,#FFE08A,#F5C84B)}.rcpt>b{display:block;color:var(--gold2);font-size:17px;margin-bottom:10px}
+.rc-row{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px dashed rgba(245,200,75,.25);font-size:14px;text-align:left}.rc-row span{color:var(--muted)}.rc-row em{font-style:normal;text-align:right}.rc-tot{display:flex;justify-content:space-between;align-items:center;padding:12px 0 6px}.rc-tot b{font-size:26px;color:var(--gold2)}.rcpt small{color:var(--muted)}
+/* শিষ্টাচার: কমপ্যাক্ট */
+.safety-mini{padding:20px 0!important}.eti-h{font-size:16px!important;margin:0 0 10px!important}.eti-grid{grid-template-columns:1fr 1fr!important;gap:8px!important}.eti{display:flex;align-items:center;gap:10px;padding:9px 12px!important;border-radius:14px!important}.eti i{flex:none;width:28px!important;height:28px!important;font-size:15px!important;border-radius:9px!important}.eti span{font-size:13px;line-height:1.5;color:var(--cream)}
+@media(max-width:600px){.eti-grid{grid-template-columns:1fr!important}.eti{padding:8px 11px!important}}
+/* ===== v8: ফাইনাল ছোট করা + হালকা অ্যানিমেশন ===== */
+.safety-mini{padding:14px 0!important}.eti-h{font-size:15px!important;margin:0 0 6px!important}
+.eti-grid{display:block!important;max-width:820px;margin:auto;padding:4px 14px;border:1px solid var(--line);border-radius:16px;background:rgba(7,42,36,.6)}
+.eti{display:flex!important;align-items:flex-start;gap:9px;padding:6px 0!important;border:0!important;border-radius:0!important;background:none!important;backdrop-filter:none;border-bottom:1px solid rgba(245,200,75,.12)!important;transform:none!important}.eti:last-child{border-bottom:0!important}
+.eti i{width:auto!important;height:auto!important;background:none!important;border:0!important;font-size:14px!important;line-height:1.7}.eti span{font-size:12.8px!important;line-height:1.65;color:var(--muted)!important}.eti b{display:inline!important;color:var(--gold2)!important;font-size:12.8px!important;margin:0!important}
+.faq-mini{padding:14px 0!important}.faq-card{max-width:680px!important;padding:8px 14px!important;border-radius:16px!important}.mini-h{font-size:15px!important;margin:2px 0 2px!important}
+.faq-card summary{padding:7px 0!important;font-size:13px!important}.faq-card details p{font-size:12.5px!important;margin:0 0 7px!important;line-height:1.6!important}
+.p-foot .btn,.nav-cta,.hero-actions .btn{position:relative;overflow:hidden}.p-foot .btn:before{content:"";position:absolute;top:0;left:-70%;width:45%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:btnshine 4.5s ease-in-out infinite}
+@keyframes btnshine{0%,60%{left:-70%}100%{left:130%}}
+.product{animation:rise-in .6s ease both}.product:nth-child(2){animation-delay:.08s}.product:nth-child(3){animation-delay:.16s}.product:nth-child(4){animation-delay:.24s}@keyframes rise-in{from{opacity:0;transform:translateY(22px)}}
+@media(prefers-reduced-motion:reduce){.p-foot .btn:before,.product{animation:none!important}}
+</style>
+<style>
+/* স্পট: ছোট কার্ড + বিস্তারিত পপআপ */
+#publicSpotList.spot-grid{grid-template-columns:repeat(auto-fill,minmax(170px,1fr))!important;gap:12px}
+.spot-mini{display:flex;flex-direction:column;text-align:left;padding:0;overflow:hidden;color:var(--cream);background:linear-gradient(145deg,#0B3A31,#072A24);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);transition:transform .25s,border-color .25s}
+.spot-mini:hover,.spot-mini:active{transform:translateY(-3px);border-color:var(--gold)}
+.spot-mini img{width:100%;height:100px;object-fit:cover;display:block;background:#031A16}
+.sm-body{display:flex;flex-direction:column;gap:3px;padding:9px 10px 11px;min-width:0}
+.sm-type{align-self:flex-start;font-size:10.5px;line-height:1.5;padding:1px 8px;border-radius:20px;background:rgba(215,181,109,.14);color:var(--gold2)}
+.sm-title{font-weight:700;font-size:14px;line-height:1.35;color:var(--gold2);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.sm-loc{font-size:11.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.spot-modal{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.72);display:flex;align-items:flex-end;justify-content:center;backdrop-filter:blur(4px)}
+.spot-modal[hidden]{display:none}
+.spot-modal-box{position:relative;width:min(560px,100%);max-height:90vh;overflow-y:auto;border-radius:20px 20px 0 0;animation:smUp .25s ease}
+@keyframes smUp{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+.spot-modal-box .spot-card{transform:none!important;margin:0;border-radius:20px 20px 0 0}
+.spot-modal-box .spot-card img{height:220px}
+.spot-modal-close{position:sticky;top:10px;float:right;margin:10px 10px -46px 0;z-index:2;width:36px;height:36px;border-radius:50%;border:1px solid var(--gold);background:rgba(4,32,28,.92);color:var(--gold2);font-size:16px}
+@media(min-width:700px){.spot-modal{align-items:center;padding:20px}.spot-modal-box{border-radius:20px}.spot-modal-box .spot-card{border-radius:20px}}
+@media(max-width:600px){#publicSpotList.spot-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}.spot-mini img{height:90px}}
+</style>
+<style>
+/* কমপ্যাক্ট বাইট স্কোর ও আবহাওয়া */
+#bite.bite{padding:12px!important;border-radius:20px!important}
+#bite .bite-main{gap:12px!important;flex-wrap:nowrap!important;align-items:center}
+#bite .ring{width:78px!important;height:78px!important;padding:4px!important;margin:0!important;flex:none}
+#bite .ring b{font-size:27px!important}#bite .ring small{font-size:8px!important}
+#bite .bite-info{min-width:0;flex:1}
+#bite .bite-tag{font-size:10.5px!important;padding:1px 8px!important}
+#bite .bite-info h3{font-size:14px!important;margin:3px 0 4px!important;line-height:1.4}
+#bite .bite-info p{display:none!important}
+#bite .bite-meta{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto;gap:5px!important;scrollbar-width:none}
+#bite .bite-meta::-webkit-scrollbar{display:none}
+#bite .bite-meta span,#bite .bite-meta span:nth-child(n+4){display:inline-block!important;flex:none;white-space:nowrap;font-size:10.5px!important;padding:2px 8px!important;border-radius:999px!important}
+#bite .bite-list{margin-top:8px!important;padding:6px!important;gap:3px!important;border-radius:14px}
+#bite .bl-h{font-size:11px;margin:0}
+#bite .bk{padding:5px 0 6px;border-radius:10px}
+#bite .bk .d{font-size:10px}
+#bite .bk .rg{width:28px;height:28px;margin-top:3px}#bite .bk .rg i{width:21px;height:21px;font-size:10px}
+#bite .bl-k,#bite .bite-note{display:none}
+.sec-sub{margin:14px 0 8px!important;font-size:15px!important}
+@media(max-width:700px){
+.weather-panel{padding:8px!important;border-radius:16px!important}
+.weather-top{margin-bottom:6px!important}
+#weatherGrid.wk{display:grid!important;grid-template-columns:repeat(7,minmax(0,1fr))!important;gap:3px!important;padding:0!important;overflow:visible!important}
+#weatherGrid .weather-day{display:flex!important;flex-direction:column;align-items:center;gap:1px;padding:6px 0!important;border-radius:11px!important;min-width:0;text-align:center}
+#weatherGrid .day-name{font-size:10.5px!important}#weatherGrid .dd{display:none}
+#weatherGrid .weather-icon{font-size:17px!important;margin:1px 0!important;line-height:1.3}
+#weatherGrid .weather-temps{flex-direction:column;gap:0!important;font-size:11.5px!important;line-height:1.3;margin:0!important}
+#weatherGrid .weather-rain{font-size:9.5px!important;margin:1px 0 0!important;text-align:center}
+#weatherGrid .weather-desc,#weatherGrid .rb,#weatherGrid .weather-wind{display:none!important}
+}
+</style>
+<style>
+.chip-bar{display:flex;gap:8px;overflow-x:auto;padding:2px 0 12px;scrollbar-width:none}.chip-bar::-webkit-scrollbar{display:none}
+.fchip{flex:none;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--cream);border-radius:999px;padding:7px 14px;font-size:13px}
+.fchip.on{background:linear-gradient(135deg,#FFE08A,#F5C84B);color:#2A1D00;border-color:transparent;font-weight:700}
+.spot-search{grid-template-columns:1fr!important}
+.spot-mini{position:relative}.fav{position:absolute;top:6px;right:6px;z-index:2;width:28px;height:28px;border-radius:50%;background:rgba(4,32,28,.82);color:var(--gold2);display:grid;place-items:center;font-size:15px}.fav.on{color:#ff7b8a}
+.spot-actions .favbtn{cursor:pointer}
+.spot-modal-box .spot-card>img{cursor:zoom-in}
+.lightbox{position:fixed;inset:0;z-index:120;background:rgba(0,0,0,.94);display:flex;align-items:center;justify-content:center;padding:10px}.lightbox[hidden]{display:none}.lightbox img{max-width:100%;max-height:100%;object-fit:contain}
+#fontBtn,#installBtn{position:fixed;z-index:40;border:1px solid var(--gold);background:rgba(11,17,27,.92);color:var(--gold2);border-radius:22px;font-weight:700}
+#fontBtn{left:14px;bottom:18px;height:40px;padding:0 13px;font-size:14px}
+#installBtn{left:14px;bottom:66px;padding:8px 14px;font-size:13px}
+</style>
+<style>
+.catch-section{background:linear-gradient(180deg,#062A24,#0C4A40 52%,#062A24);border-block:1px solid var(--line)}
+.catch-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+.catch-card{overflow:hidden;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#0B3A31,#072A24)}
+.catch-card img,.cc-ph{width:100%;height:110px;object-fit:cover;display:grid;place-items:center;font-size:34px;background:#031A16}
+.cc-b{padding:9px 10px 11px;display:flex;flex-direction:column;gap:2px}.cc-b b{color:var(--gold2);font-size:14px}.cc-b span{font-size:11.5px;color:var(--muted)}.cc-b p{margin:4px 0 0;font-size:12px;color:var(--cream);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.catch-form{margin-top:18px;border:1px solid var(--line);border-radius:16px;padding:14px;background:rgba(255,255,255,.03)}.catch-form summary{cursor:pointer;color:var(--gold2);font-weight:700}
+.catch-form form{display:grid;gap:10px;margin-top:12px}.cf-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.catch-form input,.catch-form textarea{width:100%;background:#031A16;border:1px solid var(--line);border-radius:10px;padding:11px;color:var(--cream)}
+@media(max-width:600px){.cf-grid{grid-template-columns:1fr}}
+</style>
+<style>
+.catch-section{position:relative;overflow:hidden}.catch-section>.wrap{position:relative;z-index:2}
+.catch-fx{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.cf{position:absolute;left:-90px;width:54px;opacity:.22;fill:#5ee0cb;animation:cfSwim linear infinite}
+.cf svg{width:100%;display:block}
+.cf1{top:14%;animation-duration:26s}.cf2{top:42%;width:40px;opacity:.16;fill:#FFE08A;animation-duration:34s;animation-delay:-12s}
+.cf3{top:68%;width:64px;animation-duration:30s;animation-delay:-20s}.cf4{top:86%;width:34px;opacity:.14;fill:#FFE08A;animation-duration:22s;animation-delay:-6s}
+@keyframes cfSwim{from{transform:translateX(0)}to{transform:translateX(calc(100vw + 180px))}}
+.cb{position:absolute;bottom:-20px;width:10px;height:10px;border-radius:50%;border:1px solid rgba(255,255,255,.35);animation:cbUp linear infinite}
+.cb1{left:8%;animation-duration:11s}.cb2{left:19%;width:6px;height:6px;animation-duration:8s;animation-delay:-3s}.cb3{left:31%;animation-duration:13s;animation-delay:-6s}.cb4{left:46%;width:7px;height:7px;animation-duration:9s;animation-delay:-2s}
+.cb5{left:58%;animation-duration:12s;animation-delay:-8s}.cb6{left:70%;width:6px;height:6px;animation-duration:10s;animation-delay:-5s}.cb7{left:82%;animation-duration:14s;animation-delay:-1s}.cb8{left:93%;width:7px;height:7px;animation-duration:9s;animation-delay:-7s}
+@keyframes cbUp{from{transform:translateY(0);opacity:0}15%{opacity:.8}to{transform:translateY(-70vh);opacity:0}}
+.cf-rod{position:absolute;top:0;right:9%;width:2px;height:0;transform-origin:top center;animation:cfSway 5s ease-in-out infinite alternate}
+.cf-line{display:block;width:1px;height:120px;background:rgba(255,224,138,.5);margin-left:0}
+.cf-bob{position:absolute;top:84px;left:-5px;width:11px;height:11px;border-radius:50%;background:linear-gradient(180deg,#e05a47 50%,#fff 50%);opacity:.8;animation:cfBob 3s ease-in-out infinite}
+@keyframes cfSway{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+@keyframes cfBob{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+@media(prefers-reduced-motion:reduce){.cf,.cb,.cf-rod,.cf-bob{animation:none!important}.cf{left:10%}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><img src="logo.jpeg.PNG" alt="ভেড়ামারা ফিশিং গ্যালারি লোগো"><span><b>ভেড়ামারা ফিশিং গ্যালারি</b><small>Fishing Community</small></span></a>
+<nav class="navlinks" id="navLinks"><a href="#home">হোম</a><a href="#categories">স্পটের ধরন</a><a href="#spots">স্পট খুঁজুন</a><a href="#weather">ফিশিং ফোরকাস্ট</a><a href="#catches">আজকের ক্যাচ</a><a href="#submit">স্পট জমা দিন</a><a href="#shop">শপ</a><a href="#about">আমাদের সম্পর্কে</a><a href="#contact">যোগাযোগ</a></nav>
+<a class="nav-cta" href="#submit">নতুন স্পট যোগ করুন ↗️</a><button class="menu" id="menuBtn" aria-label="মেনু" aria-expanded="false"><i></i><i></i><i></i></button>
+</div></header>
+<main>
+<section class="hero" id="home">
+<!-- ভিডিও চাইলে বাদ দিতে: নিচের <video ...></video> লাইনটি মুছুন (অথবা images/hero.mp4 ফাইলটি মুছুন) -->
+<video class="hero-video" muted loop playsinline preload="none" data-src="images/hero.mp4" aria-hidden="true"></video>
+<div class="sky" id="sky" aria-hidden="true"></div>
+<div class="sky-fx" aria-hidden="true"><div class="stars"></div><i class="cl c1"></i><i class="cl c2"></i><i class="cl c3"></i><div class="bw bw1"><svg class="bird" viewBox="0 0 30 12"><path d="M1 10Q8 0 15 8Q22 0 29 10"/></svg></div><div class="bw bw2"><svg class="bird" viewBox="0 0 30 12"><path d="M1 10Q8 0 15 8Q22 0 29 10"/></svg></div><div class="bw bw3"><svg class="bird" viewBox="0 0 30 12"><path d="M1 10Q8 0 15 8Q22 0 29 10"/></svg></div><i class="ff ff1"></i><i class="ff ff2"></i><i class="ff ff3"></i><i class="ff ff4"></i><i class="ff ff5"></i><i class="ff ff6"></i><i class="ff ff7"></i></div>
+<div class="hero-fx" aria-hidden="true"><span class="jf" style="left:22%;bottom:30px;--t:8s;--d:1.5s;--dx:-46px;--dy:-95px">🐟</span><span class="sp" style="left:calc(22% - 60px);bottom:26px;--t:8s;--d:1.5s"></span><span class="jf" style="left:52%;bottom:52px;--t:10s;--d:4s;--dx:50px;--dy:-80px;font-size:30px">🐠</span><span class="sp" style="left:calc(52% + 40px);bottom:48px;--t:10s;--d:4s"></span><span class="jf" style="left:70%;bottom:20px;--t:12s;--d:7s;--dx:-40px;--dy:-110px;font-size:38px">🐟</span><span class="sp" style="left:calc(70% - 52px);bottom:16px;--t:12s;--d:7s"></span><svg class="hf hf1" viewBox="0 0 40 20"><use href="#fsh"/></svg><svg class="hf hf2 rev" viewBox="0 0 40 20"><use href="#fsh"/></svg><svg class="hf hf3" viewBox="0 0 40 20"><use href="#fsh"/></svg><svg class="wv w1" viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0 30Q150 0 300 30T600 30T900 30T1200 30V60H0Z"/></svg><svg class="wv w2" viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0 28Q150 58 300 28T600 28T900 28T1200 28V60H0Z"/></svg><div class="bobber"><i class="fish">🐟</i><span class="splash"></span><span class="rip"></span><span class="rip r2"></span><b></b></div></div>
+<div class="wrap"><div class="hero-content">
+<div class="eyebrow">ভেড়ামারার মাছ শিকারিদের ঠিকানা</div>
+<h1><span>ভেড়ামারা</span><br>ফিশিং গ্যালারি</h1>
+<p>নদীর তীর থেকে গ্রামের টিকিট পুকুর — ভেড়ামারা ও আশপাশের সেরা ফিশিং স্পটের যাচাই করা তথ্য, ছবি আর ৭ দিনের আবহাওয়া এখন এক ঠিকানায় — সাথে ফিশিং শপ, যেখানে ঘরে বসেই অর্ডার।</p>
+<div class="hero-actions"><a class="btn" href="#weather">ফিশিং ফোরকাস্ট দেখুন ↗️</a><a class="btn-outline" href="#submit">নতুন স্পট জমা দিন</a></div>
+<div class="hero-note">✦ সবার জন্য উন্মুক্ত &nbsp;·&nbsp; ✦ সম্পূর্ণ বিনামূল্যে &nbsp;·&nbsp; ✦ অ্যাডমিন-যাচাইকৃত তথ্য</div>
+<a class="hero-score" id="heroScore" href="#weather">🎣 আজকের ফিশিং স্কোর হিসাব হচ্ছে…</a>
+</div></div></section>
+
+<div class="strip"><div class="wrap live-row">
+<div class="lv"><small>🕐 এখন ভেড়ামারায়</small><b id="lvClock">—</b><span id="lvDate">&nbsp;</span></div>
+<div class="lv"><small>🌅 সূর্যোদয় · 🌇 সূর্যাস্ত</small><b id="lvSun">—</b><span>আজকের সময়</span></div>
+<a class="lv" href="#spots"><small><i class="dot"></i> এখন অনলাইনে</small><b id="lvOnline">লাইভ</b><span id="spotCount">স্পট লোড হচ্ছে…</span></a>
+</div></div>
+
+<section class="weather-section fx" id="weather" data-wx="clear"><div class="wx-fx" aria-hidden="true"><i class="sunglow"></i><i class="cl w1"></i><i class="cl w2"></i><i class="cl w3"></i><div class="rain" id="rain"></div><i class="flash"></i></div><div class="wrap">
+<div class="section-head"><div><div class="kicker">ফোরকাস্ট ও বাইট প্রেডিকশন</div><h2>আজ কি মাছ ধরার দিন?</h2></div></div>
+<div class="bite" id="bite"><div class="bite-load">ফিশিং স্কোর হিসাব করা হচ্ছে…</div></div>
+<h3 class="sec-sub">📅 ৭ দিনের আবহাওয়া</h3>
+<div class="weather-panel">
+<div class="weather-top"><div class="weather-place"><span aria-hidden="true">📍</span><span>ভেড়ামারা, কুষ্টিয়া, বাংলাদেশ</span></div><div class="weather-actions"><a class="weather-link" href="https://www.google.com/search?q=weather+in+Bheramara+Bangladesh" target="_blank" rel="noopener noreferrer">Google Weather ↗</a><button class="weather-refresh" id="weatherRefresh" type="button">↻</button></div></div>
+<div class="weather-grid wk" id="weatherGrid" aria-live="polite"><div class="weather-error" style="grid-column:1/-1">আগামী ৭ দিনের আবহাওয়া লোড হচ্ছে…</div></div>
+<div class="weather-status" id="weatherStatus">আবহাওয়ার তথ্য ইন্টারনেট থেকে স্বয়ংক্রিয়ভাবে আপডেট হবে।</div>
+</div><p class="weather-status">পূর্বাভাসের উৎস: Open-Meteo · আবহাওয়ার পূর্বাভাস পরিবর্তিত হতে পারে।</p>
+</div></section>
+<section id="categories"><div class="bgfx bg-dust" aria-hidden="true"><i style="left:44%;animation-delay:-2s;animation-duration:18s"></i><i style="left:86%;animation-delay:-0s;animation-duration:13s"></i><i style="left:71%;animation-delay:-1s;animation-duration:17s"></i><i style="left:77%;animation-delay:-0s;animation-duration:20s"></i><i style="left:30%;animation-delay:-0s;animation-duration:13s"></i><i style="left:58%;animation-delay:-6s;animation-duration:13s"></i><i style="left:33%;animation-delay:-1s;animation-duration:20s"></i><i style="left:57%;animation-delay:-0s;animation-duration:13s"></i><i style="left:31%;animation-delay:-10s;animation-duration:12s"></i><i style="left:76%;animation-delay:-9s;animation-duration:18s"></i><i style="left:9%;animation-delay:-3s;animation-duration:12s"></i><i style="left:74%;animation-delay:-13s;animation-duration:14s"></i></div><div class="wrap">
+<div class="section-head"><div><div class="kicker">স্পট আবিষ্কার</div><h2>আপনার পছন্দের স্পট বেছে নিন</h2></div><p>নদী আর টিকিট পুকুর — দুই ধরনের স্পট আলাদা করে সাজানো, যাতে আপনার পছন্দের জায়গাটি খুঁজে নিতে একটুও সময় না লাগে।</p></div>
+<div class="categories">
+<a class="category" href="#categories" data-category="river"><div class="scene scene-river" role="img" aria-label="নদীর প্রাকৃতিক দৃশ্য"></div><div class="cat-fx fx-river"><i class="shim"></i><span class="jf" style="right:18%;bottom:40%;--t:7s;--d:.8s;--dx:-44px;--dy:-80px;font-size:34px">🐟</span><span class="sp" style="right:calc(18% + 44px);bottom:calc(40% - 4px);--t:7s;--d:.8s"></span><span class="jf" style="right:46%;bottom:34%;--t:9s;--d:4s;--dx:40px;--dy:-64px;font-size:26px">🐟</span><span class="sp" style="right:calc(46% - 40px);bottom:calc(34% - 4px);--t:9s;--d:4s"></span></div><div class="cat-content"><span class="cat-tag">ক্যাটাগরি ০১</span><h3>নদীর স্পট</h3><p>খোলা জলের রোমাঞ্চ — নদী, ঘাট আর চরের সেরা জায়গা</p><span class="cat-link">নদীর স্পটের তথ্য দিন ↗️</span></div></a>
+<a class="category" href="#categories" data-category="ticket"><div class="scene scene-pond" role="img" aria-label="গ্রামীণ পুকুর ও প্রকৃতি"></div><div class="cat-fx fx-pond"><div class="rod"><i class="rb"></i><div class="ln2"><div class="sw"><i class="fl"></i><span class="rp"></span><span class="rp r2"></span></div></div></div><span class="jf" style="right:26%;bottom:44%;--t:9s;--d:3s;--dx:-36px;--dy:-60px;font-size:28px">🐠</span><span class="sp" style="right:calc(26% + 36px);bottom:calc(44% - 4px);--t:9s;--d:3s"></span></div><div class="cat-content"><span class="cat-tag">ক্যাটাগরি ০২</span><h3>টিকিট পুকুরের স্পট</h3><p>টিকিটের দাম, তারিখ, মাছের ধরন ও পুকুরের নিয়ম — সব এক নজরে</p><span class="cat-link">টিকিট পুকুরের তথ্য দিন ↗️</span></div></a>
+</div></div></section>
+
+<section class="spots-section" id="spots"><div class="bgfx bg-rip" aria-hidden="true"><i style="left:-60px;top:8%"></i><i style="right:-70px;top:38%;animation-delay:-3s"></i><i style="left:30%;bottom:-120px;animation-delay:-6s"></i></div><div class="wrap">
+<div class="section-head"><div><div class="kicker">যাচাইকৃত ফিশিং স্পট</div><h2>ভেড়ামারার ফিশিং স্পট খুঁজুন</h2></div><p>অ্যাডমিনের যাচাই শেষে অনুমোদিত স্পটগুলোই শুধু এখানে প্রকাশ পায় — তাই তথ্যে ভরসা রাখতে পারেন।</p></div>
+<div class="spot-search"><input id="spotSearch" type="search" placeholder="স্পটের নাম বা এলাকার নাম লিখুন…" aria-label="স্পট খুঁজুন"><select id="spotFilter" aria-label="স্পটের ধরন"><option value="all">সব ধরনের স্পট</option><option value="river">নদীর স্পট</option><option value="ticket">টিকিট পুকুর</option></select></div>
+<div class="spot-grid" id="publicSpotList"><div class="empty"><strong>স্পটের তথ্য লোড হচ্ছে…</strong>অনুগ্রহ করে অপেক্ষা করুন।</div></div>
+</div></section>
+<section class="catch-section" id="catches"><div class="catch-fx" aria-hidden="true"><span class="cf cf1"><svg viewBox="0 0 60 28" aria-hidden="true"><path d="M2 14c10-12 28-12 40 0-12 12-30 12-40 0zM42 14l16-10v20z"/><circle cx="12" cy="12" r="1.8" fill="#04201C"/></svg></span><span class="cf cf2"><svg viewBox="0 0 60 28" aria-hidden="true"><path d="M2 14c10-12 28-12 40 0-12 12-30 12-40 0zM42 14l16-10v20z"/><circle cx="12" cy="12" r="1.8" fill="#04201C"/></svg></span><span class="cf cf3"><svg viewBox="0 0 60 28" aria-hidden="true"><path d="M2 14c10-12 28-12 40 0-12 12-30 12-40 0zM42 14l16-10v20z"/><circle cx="12" cy="12" r="1.8" fill="#04201C"/></svg></span><span class="cf cf4"><svg viewBox="0 0 60 28" aria-hidden="true"><path d="M2 14c10-12 28-12 40 0-12 12-30 12-40 0zM42 14l16-10v20z"/><circle cx="12" cy="12" r="1.8" fill="#04201C"/></svg></span><i class="cb cb1"></i><i class="cb cb2"></i><i class="cb cb3"></i><i class="cb cb4"></i><i class="cb cb5"></i><i class="cb cb6"></i><i class="cb cb7"></i><i class="cb cb8"></i><div class="cf-rod"><span class="cf-line"></span><span class="cf-bob"></span></div></div><div class="wrap">
+<div class="section-head"><div><div class="kicker">কমিউনিটি</div><h2>🎣 আজ কী ধরলাম</h2></div><p>আপনার ধরা মাছের ছবি ও তথ্য জমা দিন। যাচাইয়ের পর এখানে প্রকাশ হবে।</p></div>
+<div class="catch-grid" id="catchList"><div class="empty"><strong>লোড হচ্ছে…</strong></div></div>
+<details class="catch-form"><summary>➕ আমার ক্যাচ জমা দিন</summary>
+<form id="catchForm" autocomplete="off"><input type="text" id="cWebsite" tabindex="-1" style="display:none">
+<div class="cf-grid"><input id="cName" placeholder="আপনার নাম" maxlength="60" required><input id="cSpot" placeholder="কোন স্পটে ধরলেন" maxlength="80" required><input id="cFish" placeholder="মাছের নাম (যেমন: রুই)" maxlength="60" required><input id="cWeight" type="number" step="0.01" min="0" max="200" placeholder="ওজন (কেজি)"></div>
+<textarea id="cCaption" placeholder="ছোট একটা বর্ণনা (ঐচ্ছিক)" maxlength="300" rows="2"></textarea>
+<input id="cImage" type="file" accept="image/jpeg,image/png,image/webp"><button class="btn" id="cBtn" type="submit">জমা দিন</button><div class="status-msg" id="cMsg"></div></form></details>
+</div></section>
+
+
+
+
+
+
+<section class="shop-section" id="shop"><div class="shop-fx" aria-hidden="true">
+<svg width="0" height="0" style="position:absolute"><defs><symbol id="fsh" viewBox="0 0 40 20"><path d="M1 10C8 0 20 0 27 10C20 20 8 20 1 10Z"/><path d="M26 10L39 2V18Z"/><circle cx="8" cy="8" r="1.4" fill="#04201C"/></symbol></defs></svg>
+<div class="rays"></div><div class="rays r2"></div>
+<svg class="sf f1" viewBox="0 0 40 20"><use href="#fsh"/></svg><svg class="sf f2 rev" viewBox="0 0 40 20"><use href="#fsh"/></svg><svg class="sf f3" viewBox="0 0 40 20"><use href="#fsh"/></svg><svg class="sf f4 rev" viewBox="0 0 40 20"><use href="#fsh"/></svg><svg class="sf f5" viewBox="0 0 40 20"><use href="#fsh"/></svg>
+<div class="rodline l1"><i class="ln"></i><i class="hk">🪝</i></div><div class="rodline l2"><i class="ln"></i><i class="hk">🪝</i></div>
+<div class="bubs" id="shopBubs"></div></div><div class="wrap">
+<div class="shop-hero"><div class="shop-hero-in"><div class="kicker">প্রিমিয়াম ফিশিং শপ</div><h2>ফিশিং শপ কর্নার</h2><p>শিকারির দরকারি সব পণ্য এক জায়গায় — ঘরে বসেই অর্ডার।</p><div class="trust"><span>✅ আসল ও বাছাই করা পণ্য</span><span>🚚 বাড়িতে ডেলিভারি</span><span>📱 বিকাশ · নগদ · ক্যাশ অন ডেলিভারি</span></div></div></div>
+<div class="shop-filter" id="shopFilter" hidden><div class="chips" id="shopCats"><label><input type="radio" name="scat" value="all" checked><span>সব পণ্য</span></label><label><input type="radio" name="scat" value="rod"><span>🎣 রড</span></label><label><input type="radio" name="scat" value="reel"><span>⚙️ রিল</span></label><label><input type="radio" name="scat" value="accessories"><span>🪝 এক্সেসরিজ</span></label><label><input type="radio" name="scat" value="sattu"><span>🌾 ছাতু</span></label><label><input type="radio" name="scat" value="other"><span>অন্যান্য</span></label></div></div>
+<div class="product-grid" id="productGrid"></div>
+<div id="shopSoon" hidden></div><div class="shop-notice" id="shopNotice">🛍️ নতুন পণ্য শীঘ্রই যোগ হচ্ছে — সঙ্গে থাকুন।</div>
+</div></section>
+
+<section class="about" id="about"><div class="bgfx bg-caus" aria-hidden="true"><i></i><i class="g"></i></div><div class="wrap about-grid">
+<div class="about-visual"><div class="scene scene-fish" role="img" aria-label="নদী ও পানির প্রাকৃতিক দৃশ্য"></div><div class="about-badge">মাছ ধরা • কমিউনিটি • জ্ঞান</div></div>
+<div class="about-copy"><div class="kicker">আমাদের গল্প</div><h2>মাছ শিকারিদের জন্য, মাছ শিকারিদের হাতেই</h2><p>ভেড়ামারা ফিশিং গ্যালারি মাছ-পাগল মানুষদের একটি কমিউনিটি উদ্যোগ। আমাদের স্বপ্ন — ভেড়ামারা ও আশপাশের নদী, ঘাট, চর আর টিকিট পুকুরের ভরসাযোগ্য তথ্য এক ছাতার নিচে আনা।</p><p>যে কেউ স্পট দেখতে পারেন, আবার নিজের জানা স্পটের তথ্য ও ছবিও জমা দিতে পারেন। প্রতিটি তথ্য অ্যাডমিনের যাচাই পেরিয়ে তবেই প্রকাশিত হয়।</p></div>
+</div></section>
+
+
+
+
+<section class="contact" id="contact"><div class="bgfx" aria-hidden="true"><svg class="ww " viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0 30Q150 0 300 30T600 30T900 30T1200 30V60H0Z"/></svg><svg class="ww b" viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0 30Q150 0 300 30T600 30T900 30T1200 30V60H0Z"/></svg></div><div class="wrap contact-box"><div><div class="kicker">যোগাযোগ</div><h2>আমাদের সাথে কথা বলুন</h2><p>নতুন স্পট, ভুল তথ্য বা যেকোনো পরামর্শ জানান।</p></div><div class="contact-links"><a href="https://www.facebook.com/share/1A2aCou89q/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">↗️ Facebook</a><a href="mailto:rakiburtomal@gmail.com">✉ ইমেইল করুন</a></div></div></section>
+<section class="faq-section faq-mini" id="faq"><div class="wrap"><div class="faq-card"><h2 class="mini-h">❓ প্রশ্ন ও উত্তর</h2><details><summary>স্পট জমা দিতে অ্যাকাউন্ট লাগে?</summary><p>না, ফর্ম পূরণ করে জমা দিলেই হবে।</p></details><details><summary>জমা দিলে কখন প্রকাশ হবে?</summary><p>অ্যাডমিন যাচাই করে অনুমোদন দিলেই প্রকাশ হয়।</p></details><details><summary>ফিশিং স্কোর কীভাবে হয়?</summary><p>আবহাওয়া, বাতাস, বৃষ্টি ও চাঁদের দশা মিলিয়ে একটি অনুমান। এটা নিশ্চিত পূর্বাভাস নয়।</p></details><details><summary>ছবি দেওয়া যাবে?</summary><p>হ্যাঁ, JPG, PNG বা WebP, সর্বোচ্চ ১০ MB।</p></details><details><summary>ভুল তথ্য দেখলে কী করব?</summary><p>যোগাযোগ অংশ থেকে জানান, আমরা দ্রুত ঠিক করে দেব।</p></details></div></div></section>
+
+
+<dialog id="spotDialog" class="order-dialog"><div style="padding:22px"><div class="od-head"><h3 id="spotDlgTitle">📍 স্পটের তথ্য দিন</h3><button type="button" class="od-x" id="spotClose" aria-label="বন্ধ করুন">✕</button></div><div class="note" style="margin-bottom:14px">✔ জমা দেওয়ার পর অ্যাডমিন যাচাই করবেন। অনুমোদনের পর প্রকাশিত হবে।</div><form class="form-card" id="spotForm">
+<div class="form-grid">
+<div class="field full"><label>স্পটের ধরন *</label><div class="chips" id="typeChips"><label><input type="radio" name="stype" value="river"><span>🌊 নদীর স্পট</span></label><label><input type="radio" name="stype" value="ticket"><span>🎫 টিকিট পুকুর</span></label></div><select id="spotType" required hidden><option value=""></option><option value="river">river</option><option value="ticket">ticket</option></select></div>
+<div class="field"><label for="spotTitle" id="lblTitle">স্পটের নাম *</label><input id="spotTitle" required maxlength="150" placeholder="স্পটের পরিচিত নাম"></div>
+
+<div class="field"><label for="spotLocation">এলাকা ও জেলা *</label><input id="spotLocation" required placeholder="এলাকা, উপজেলা, জেলা"></div><div class="field" data-for="river"><label for="rGhat">ঘাট / পৌঁছানোর রাস্তা</label><input id="rGhat" placeholder="যেমন: পদ্মা ব্রিজের নিচের ঘাট"></div><div class="field" data-for="river"><label for="rSeason">সেরা সময় / মৌসুম</label><input id="rSeason" placeholder="যেমন: বর্ষার শেষ, ভোর ও সন্ধ্যা"></div><div class="field" data-for="river"><label for="rFlow">স্রোত ও গভীরতা</label><select id="rFlow"><option value="">নির্বাচন করুন</option><option>শান্ত ও কম গভীর</option><option>মাঝারি স্রোত</option><option>তীব্র স্রোত / গভীর</option></select></div><div class="field" data-for="river"><label for="rRisk">ঝুঁকি / সতর্কতা</label><input id="rRisk" placeholder="যেমন: ভাঙনপ্রবণ পাড়, পিচ্ছিল ঢাল"></div><div class="field" data-for="ticket"><label for="ticketPrice">টিকিটের মূল্য *</label><input id="ticketPrice" placeholder="যেমন: ৫০০ টাকা"></div><div class="field" data-for="ticket"><label for="fishingDate">মাছ ধরার তারিখ *</label><input id="fishingDate" type="date"></div><div class="field" data-for="ticket"><label for="tTime">সময় / শিফট</label><input id="tTime" placeholder="যেমন: সকাল ৭টা–বিকেল ৪টা"></div><div class="field" data-for="ticket"><label for="tPond">পুকুরের আকার</label><input id="tPond" placeholder="যেমন: ২ বিঘা"></div><div class="field" data-for="ticket"><label for="tSeat">সিট / স্টক</label><input id="tSeat" placeholder="যেমন: ৩০ সিট, রুই ৫–১০ কেজি"></div><div class="field" data-for="ticket"><label for="tFacility">সুবিধা</label><input id="tFacility" placeholder="যেমন: ছাউনি, টয়লেট, খাবার"></div>
+
+
+
+<div class="field"><label for="contactInfo">যোগাযোগ নম্বর</label><input id="contactInfo" inputmode="tel" placeholder="মালিক / দায়িত্বশীল ব্যক্তির নম্বর"></div>
+<div class="field"><label for="mapLink">Google Maps লিংক (ঐচ্ছিক)</label><input id="mapLink" type="url" placeholder="https://maps.google.com/..."></div>
+
+<div class="field full"><label for="fishText">কোন কোন মাছ পাওয়া যায়</label><input id="fishText" maxlength="200" placeholder="যেমন: রুই, কাতলা, বোয়াল"></div><div class="field full"><label for="spotImage">স্পটের ছবি আপলোড করুন (ঐচ্ছিক)</label><input id="spotImage" type="file" accept="image/jpeg,image/png,image/webp"><div class="upload-hint">JPG, PNG অথবা WebP ছবি দিন। সর্বোচ্চ ১০ MB।</div></div>
+<div class="field full"><label for="spotDescription">রাস্তার নির্দেশনা, নিয়ম ও বিস্তারিত</label><textarea id="spotDescription" maxlength="2000" placeholder="পানির অবস্থা, মাছ ধরার সময়, টিকিটের নিয়ম, অনুমতি বা বিশেষ সতর্কতা লিখুন"></textarea></div>
+<div class="field full"><label for="submitterName">আপনার নাম (ঐচ্ছিক)</label><input id="submitterName" placeholder="নাম"></div>
+</div>
+<input id="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0"><button class="btn" type="submit" id="submitBtn">স্পট জমা দিন ↗️</button><div class="status-msg" id="formMessage" role="status" aria-live="polite"></div>
+</form></div></dialog>
+<dialog id="orderDialog" class="order-dialog"><form id="orderForm" novalidate>
+<div class="od-head"><h3>🛒 অর্ডার করুন</h3><button type="button" class="od-x" id="orderClose" aria-label="বন্ধ করুন">✕</button></div>
+<div class="od-prod" id="odProd"></div>
+<div class="form-grid">
+<div class="field full" id="varField"><label for="oVar">কত কেজি / কোনটি নিবেন *</label><select id="oVar"></select></div><div class="field"><label for="oQty">পরিমাণ</label><input id="oQty" type="number" min="1" max="20" value="1" inputmode="numeric"></div>
+<div class="field"><label for="oName">আপনার নাম *</label><input id="oName" maxlength="100" autocomplete="name" placeholder="পুরো নাম"></div>
+<div class="field"><label for="oPhone">মোবাইল নম্বর *</label><input id="oPhone" inputmode="tel" autocomplete="tel" placeholder="01XXXXXXXXX"></div>
+<div class="field full"><label for="oAddress">ডেলিভারির ঠিকানা *</label><textarea id="oAddress" maxlength="400" placeholder="গ্রাম/মহল্লা, থানা, জেলা"></textarea></div>
+<div class="field full"><label>পেমেন্ট পদ্ধতি *</label><div class="chips" id="payChips"><label><input type="radio" name="pay" value="bkash" checked><span>📱 বিকাশ</span></label><label><input type="radio" name="pay" value="nagad"><span>📲 নগদ</span></label><label><input type="radio" name="pay" value="cod"><span>💵 ক্যাশ অন ডেলিভারি</span></label></div></div>
+</div>
+<div class="paybox" id="payBox"></div>
+<div class="form-grid" id="payExtra"><div class="field"><label for="oSender">যে নম্বর থেকে পাঠিয়েছেন *</label><input id="oSender" inputmode="tel" placeholder="01XXXXXXXXX"></div><div class="field"><label for="oTrx">TrxID *</label><input id="oTrx" maxlength="40" placeholder="যেমন: 9A7B3C2D1E"></div></div>
+<div class="field"><label for="oNote">অতিরিক্ত নির্দেশনা (ঐচ্ছিক)</label><input id="oNote" maxlength="500" placeholder="যেকোনো বিশেষ কথা"></div>
+<div class="od-total"><div class="ot-l"><small>মোট প্রদেয়</small><span id="oBreak">—</span></div><div class="ot-amt"><sup>৳</sup><b id="oTotal">০</b></div></div>
+<button class="btn" type="submit" id="orderBtn" style="width:100%">অর্ডার নিশ্চিত করুন ↗️</button><div class="status-msg" id="orderMsg" role="status" aria-live="polite"></div>
+</form></dialog>
+
+</main>
+
+<section class="safety-mini" id="tips"><div class="bgfx bg-aur" aria-hidden="true"></div><div class="wrap"><h2 class="mini-h eti-h">🛡️ নিরাপত্তা ও শিষ্টাচার</h2><div class="eti-grid"><div class="eti"><i>⏰</i><span><b>সেরা সময়:</b> ভোর আর বিকেলে মাছ বেশি সক্রিয় থাকে, তাই এই সময়ে বড়শি ফেলুন।</span></div><div class="eti"><i>🌊</i><span><b>নিরাপত্তা:</b> ভাঙনপ্রবণ পাড়ে দাঁড়াবেন না, বজ্রবৃষ্টি শুরু হলে সঙ্গে সঙ্গে নিরাপদ জায়গায় সরে আসুন।</span></div><div class="eti"><i>🤝</i><span><b>নিয়ম ও সৌজন্য:</b> টিকিটের নিয়ম মানুন, অন্য শিকারিদের জায়গা ও শান্তি বজায় রাখুন, আবর্জনা ফেলবেন না।</span></div><div class="eti"><i>🌿</i><span><b>প্রকৃতির যত্ন:</b> ছোট মাছ পানিতে ছেড়ে দিন, ছেঁড়া সুতা বা বড়শি পানিতে ফেলে যাবেন না।</span></div></div></div></section>
+<section id="admin" style="padding-top:40px;padding-bottom:40px"><div class="wrap"><details class="admin-area"><summary>অ্যাডমিন প্যানেল (শুধু ওয়েবসাইট পরিচালকের জন্য)</summary>
+<div id="adminLogin"><p style="color:var(--muted)">অ্যাডমিন ইমেইল ও পাসওয়ার্ড দিয়ে প্রবেশ করুন। সাধারণ ভিজিটরদের লগইন প্রয়োজন নেই।</p><div class="form-grid"><div class="field"><label for="adminEmail">ইমেইল</label><input id="adminEmail" type="email" autocomplete="username"></div><div class="field"><label for="adminPassword">পাসওয়ার্ড</label><input id="adminPassword" type="password" autocomplete="current-password"></div></div><button class="btn" id="adminLoginBtn" style="margin-top:14px">অ্যাডমিন লগইন</button><div class="status-msg" id="adminMessage"></div></div>
+<div id="adminPanel" hidden><div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><h3>অ্যাডমিন ম্যানেজমেন্ট</h3><button class="btn-outline" id="adminLogoutBtn">লগআউট</button></div><div class="admin-tabs"><button type="button" data-admin-tab="spots" class="on">📍 স্পট</button><button type="button" data-admin-tab="orders">🛒 অর্ডার <span id="orderBadge"></span></button><button type="button" data-admin-tab="products">📦 পণ্য</button><button type="button" data-admin-tab="catches">🎣 ক্যাচ <span id="catchBadge"></span></button><button type="button" id="adminReloadBtn">রিফ্রেশ</button></div><div id="adminList">লোড হচ্ছে…</div>
+<div id="adminOrders" hidden>লোড হচ্ছে…</div>
+<div id="adminCatches" hidden>লোড হচ্ছে…</div>
+<div id="adminProducts" hidden><form id="productForm"><div class="form-grid"><div class="field"><label for="pName">পণ্যের নাম *</label><input id="pName" maxlength="150" required></div><div class="field"><label for="pCat">ক্যাটাগরি</label><select id="pCat"><option value="rod">রড</option><option value="reel">রিল</option><option value="accessories">এক্সেসরিজ</option><option value="sattu">ছাতু</option><option value="other">অন্যান্য</option></select></div><div class="field"><label for="pPrice">দাম (টাকা) — অপশন থাকলে খালি রাখুন</label><input id="pPrice" type="number" min="0" step="1" inputmode="numeric"></div><div class="field"><label for="pImage">ছবি</label><input id="pImage" type="file" accept="image/jpeg,image/png,image/webp"></div><div class="field full"><label for="pVar">ওজন/সাইজ ও দাম (প্রতি লাইনে একটি: নাম=দাম) *</label><textarea id="pVar" required placeholder="আধা কেজি=১৫০&#10;১ কেজি=২৮০&#10;২ কেজি=৫২০"></textarea></div><div class="field full"><label for="pDesc">বিবরণ</label><textarea id="pDesc" maxlength="1500"></textarea></div></div><button class="btn" type="submit" id="pBtn" style="margin-top:12px">পণ্য পোস্ট করুন</button><div class="status-msg" id="pMsg"></div></form><div id="adminProductList"></div></div></div>
+</details></div></section>
+<footer><div class="bgfx" aria-hidden="true"><svg class="ww t" viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0 30Q150 0 300 30T600 30T900 30T1200 30V60H0Z"/></svg></div><div class="wrap"><div class="footer-row"><a class="footer-brand" href="#home"><img src="logo.jpeg.PNG" alt="লোগো"><b>ভেড়ামারা ফিশিং গ্যালারি</b></a><div class="footer-links"><a href="#categories">স্পটের ধরন</a><a href="#spots">স্পট খুঁজুন</a><a href="#weather">ফিশিং ফোরকাস্ট</a><a href="#submit">স্পট জমা দিন</a><a href="#shop">শপ</a><a href="#contact">যোগাযোগ</a><a href="https://www.facebook.com/share/1A2aCou89q/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Facebook</a><a href="#admin">🔒 অ্যাডমিন</a></div></div><div class="mini-dev"><img loading="lazy" decoding="async" src="tomal.jpeg.jpeg" alt="তমাল"><span>ওয়েবসাইট নির্মাতা: <b>মোঃ রাকিবুর রহমান তমাল</b> · <a href="https://www.facebook.com/share/1A2aCou89q/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">Facebook</a></span></div><div class="copyright">©️ <span id="year"></span> ভেড়ামারা ফিশিং গ্যালারি। সর্বস্বত্ব সংরক্ষিত। · ছবি: Pexels · Created by মোঃ রাকিবুর রহমান তমাল</div></div></footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<a class="fab" href="https://www.facebook.com/share/1A2aCou89q/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook-এ মেসেজ করুন">💬 মেসেজ করুন</a>
+<button id="toTop" type="button" aria-label="উপরে যান">↑</button>
+<script>
+(() => {
+ 'use strict';
+ const SUPABASE_URL='https://onuaxegnzfyxzdwwoxvp.supabase.co';
+ // এটি Supabase-এর publishable/anon key; কখনো service_role key এখানে বসাবেন না।
+ const SUPABASE_ANON_KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9udWF4ZWduemZ5eHpkd3dveHZwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU1Mjk2NDgsImV4cCI6MjExMTEwNTY0OH0.BzhKqwj3E1AR8yaPDeVjp5_GZI7XkJUIMoHvMYTAp8U';
+ const db=window.supabase?.createClient(SUPABASE_URL,SUPABASE_ANON_KEY);
+ const $=id=>document.getElementById(id);
+ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const typeLabel=t=>t==='ticket'?'টিকিট পুকুর':'নদীর স্পট';
+ const fallback='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MDAgNTAwIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJ4TWlkWU1pZCBzbGljZSI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJzIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMGMxYzJhIi8+PHN0b3Agb2Zmc2V0PSIwLjU1IiBzdG9wLWNvbG9yPSIjMmQ2YTY4Ii8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZDljMDhhIi8+PC9saW5lYXJHcmFkaWVudD48bGluZWFyR3JhZGllbnQgaWQ9InciIHgxPSIwIiB5MT0iMCIgeDI9IjAiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiMzYjdmNzgiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiMwYTFkMjIiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0iODAwIiBoZWlnaHQ9IjUwMCIgZmlsbD0idXJsKCNzKSIvPjxjaXJjbGUgY3g9IjY0MCIgY3k9IjE3MCIgcj0iMzQiIGZpbGw9IiNmZmYzY2YiIG9wYWNpdHk9Ii45Ii8+PHBhdGggZD0iTTcwIDMwMFE5MCAyMTAgMTIwIDEzME0xMjAgMTMwcS01MC0xMC04MCAyME0xMjAgMTMwcTQwLTMwIDg1LTEwTTEyMCAxMzBxLTEwLTQwIDIwLTYwTTEyMCAxMzBxNDAtOCA3MCAyNCIgc3Ryb2tlPSIjMDUwYTEyIiBzdHJva2Utd2lkdGg9IjUiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik02OTAgMzAwUTcwMCAyMzAgNzIwIDE3ME03MjAgMTcwcS00MC0xMC02NSAxNE03MjAgMTcwcTM1LTI2IDcwLTRNNzIwIDE3MHEtNi0zNCAxNi01MCIgc3Ryb2tlPSIjMDUwYTEyIiBzdHJva2Utd2lkdGg9IjQiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxyZWN0IHk9IjI5MCIgd2lkdGg9IjgwMCIgaGVpZ2h0PSIyMTAiIGZpbGw9InVybCgjdykiLz48ZyBmaWxsPSIjMmY4YTViIiBvcGFjaXR5PSIuOSI+PGVsbGlwc2UgY3g9IjE3MCIgY3k9IjM4MCIgcng9IjQ0IiByeT0iMTIiLz48ZWxsaXBzZSBjeD0iNjIwIiBjeT0iMzUwIiByeD0iMzgiIHJ5PSIxMCIvPjxlbGxpcHNlIGN4PSI1MjAiIGN5PSI0NDAiIHJ4PSI1NCIgcnk9IjE0Ii8+PGVsbGlwc2UgY3g9IjI2MCIgY3k9IjQ1MCIgcng9IjM2IiByeT0iOSIvPjwvZz48cGF0aCBkPSJNNTAwIDQzMnExMC0yNCAyMC00cTEwLTIyIDIwIDRxLTIwIDgtNDAgMHoiIGZpbGw9IiNmNGE5YzAiLz48cGF0aCBkPSJNMCA0MEw0MzAgMzQ1IiBzdHJva2U9IiMwNTBhMTIiIHN0cm9rZS13aWR0aD0iMy41IiBmaWxsPSJub25lIi8+PHBhdGggZD0iTTQzMCAzNDVRNDQwIDM4MCA0MzYgNDAyIiBzdHJva2U9IiNmN2RjYTAiIHN0cm9rZS13aWR0aD0iMS40IiBmaWxsPSJub25lIi8+PGVsbGlwc2UgY3g9IjQzNiIgY3k9IjM5NCIgcng9IjUiIHJ5PSI5IiBmaWxsPSIjZTA1NTNmIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjdkY2EwIiBvcGFjaXR5PSIuNiI+PGVsbGlwc2UgY3g9IjQzNiIgY3k9IjQwOCIgcng9IjIyIiByeT0iNSIvPjxlbGxpcHNlIGN4PSI0MzYiIGN5PSI0MDgiIHJ4PSI0MCIgcnk9IjkiIG9wYWNpdHk9Ii41Ii8+PC9nPjwvc3ZnPg==';
+ let publicSpots=[],lastSubmit=0,products=[],shopCat='all',cur=null;
+ // ⚠️ নিচের দুটি নম্বর আপনার আসল বিকাশ ও নগদ নম্বর দিয়ে বদলান
+ const SHOP={bkash:'01775634547',nagad:'01775634547'};
+ $('year').textContent=new Date().getFullYear();
+ $('menuBtn').addEventListener('click',e=>{e.stopPropagation();const o=$('navLinks').classList.toggle('open');$('menuBtn').setAttribute('aria-expanded',o)});document.addEventListener('click',e=>{if(!e.target.closest('#navLinks'))$('navLinks').classList.remove('open')});
+ document.querySelectorAll('#navLinks a').forEach(a=>a.addEventListener('click',()=>$('navLinks').classList.remove('open')));
+ const spotDlg=$('spotDialog');
+ const TYPE_TXT={river:['🌊 নদীর স্পটের তথ্য দিন','নদী / ঘাটের নাম *'],ticket:['🎫 টিকিট পুকুরের তথ্য দিন','পুকুরের নাম *']};
+ function applyType(t){
+  $('spotType').value=t||'';
+  document.querySelectorAll('#typeChips input').forEach(i=>i.checked=i.value===t);
+  document.querySelectorAll('#spotForm [data-for]').forEach(f=>{const on=f.dataset.for===t;f.hidden=!on;f.querySelectorAll('input,select').forEach(i=>i.disabled=!on)});
+  $('fishingDate').required=t==='ticket';$('ticketPrice').required=t==='ticket';
+  $('spotDlgTitle').textContent=t?TYPE_TXT[t][0]:'📍 স্পটের তথ্য দিন';
+  $('lblTitle').textContent=t?TYPE_TXT[t][1]:'স্পটের নাম *';
+ }
+ function openSpot(t){applyType(t||'');$('formMessage').textContent='';spotDlg.showModal()}
+ document.querySelectorAll('[data-category]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();openSpot(a.dataset.category)}));
+ document.querySelectorAll('a[href="#submit"]').forEach(a=>a.addEventListener('click',e=>{if(a.closest('.how'))return;e.preventDefault();openSpot('')}));
+ $('spotClose').addEventListener('click',()=>spotDlg.close());spotDlg.addEventListener('click',e=>{if(e.target===spotDlg)spotDlg.close()});
+
+ const weekdays=['রবিবার','সোমবার','মঙ্গলবার','বুধবার','বৃহস্পতিবার','শুক্রবার','শনিবার'];
+ function dateLabel(value){if(!value)return '';const [y,m,d]=value.split('-').map(Number);const dt=new Date(y,m-1,d);return `${d.toString().padStart(2,'0')}-${m.toString().padStart(2,'0')}-${y} (${weekdays[dt.getDay()]})`}
+
+ // আবহাওয়ার পূর্বাভাস
+ const weatherGrid=$('weatherGrid'),weatherStatus=$('weatherStatus'),weatherRefresh=$('weatherRefresh');
+ function weatherInfo(code){
+  if(code===0)return ['☀️','পরিষ্কার আকাশ'];
+  if([1,2].includes(code))return ['🌤️','আংশিক মেঘলা'];
+  if(code===3)return ['☁️','মেঘলা'];
+  if([45,48].includes(code))return ['🌫️','কুয়াশা'];
+  if([51,53,55,56,57].includes(code))return ['🌦️','গুঁড়ি গুঁড়ি বৃষ্টি'];
+  if([61,63,65,66,67,80,81,82].includes(code))return ['🌧️','বৃষ্টি'];
+  if([71,73,75,77,85,86].includes(code))return ['🌨️','তুষারপাত'];
+  if([95,96,99].includes(code))return ['⛈️','বজ্রবৃষ্টি'];
+  return ['🌥️','পরিবর্তনশীল আবহাওয়া'];
+ }
+ function bnDate(iso){return new Intl.DateTimeFormat('bn-BD',{weekday:'short',day:'numeric',month:'short',timeZone:'Asia/Dhaka'}).format(new Date(iso+'T12:00:00+06:00'))}
+ 
+const SD=['রবি','সোম','মঙ্গল','বুধ','বৃহ','শুক্র','শনি'];
+const bnWd=iso=>new Intl.DateTimeFormat('bn-BD',{weekday:'long',timeZone:'Asia/Dhaka'}).format(new Date(iso+'T12:00:00+06:00'));
+const toBn=n=>String(n).replace(/\d/g,x=>'০১২৩৪৫৬৭৮৯'[x]);
+function renderBite(d){
+ const sc=d.time.map((day,i)=>{
+  const t=(d.temperature_2m_max[i]+d.temperature_2m_min[i])/2,r=d.precipitation_probability_max?.[i]??30,w=d.wind_speed_10m_max[i],c=Number(d.weather_code[i]);
+  let p=60;
+  p+=(t>=22&&t<=30)?15:(t>=15&&t<22)||(t>30&&t<=34)?5:(t<12||t>36)?-15:0;
+  p+=r<30?10:r<60?0:r<80?-10:-18;
+  p+=(w>=5&&w<=15)?10:w<5?3:w<=25?0:-15;
+  if(c>=95)p-=25;
+  const age=(((Date.parse(day+'T12:00:00Z')/86400000-10962.76)%29.53)+29.53)%29.53;
+  if(age<2||age>27.5||Math.abs(age-14.77)<2)p+=5;
+  return {p:Math.max(5,Math.min(98,Math.round(p))),t,r,w};
+ });
+ const lab=p=>p>=80?['চমৎকার','#4ADE80']:p>=65?['ভালো','#D7B56D']:p>=50?['মোটামুটি','#F2B35C']:['কম','#F27B6B'];
+ const x=sc[0],[l,col]=lab(x.p);
+ const win=x.t>=30?'ভোর ৫:০০–৮:০০ ও সন্ধ্যা ৫:০০–৭:০০':x.t<=18?'সকাল ৯:০০–১১:৩০ ও বিকেল ৩:৩০–৫:৩০':'ভোর ৫:৩০–৯:০০ ও বিকেল ৪:৩০–৬:৩০';
+ const tip=x.r>=70?'বৃষ্টির সম্ভাবনা বেশি — নিরাপত্তা ও ছাতা সঙ্গে রাখুন।':x.w>25?'বাতাস জোরালো — নদীতে সাবধানে থাকুন।':x.p>=80?'আজ মাছ ধরার জন্য দারুণ দিন, দেরি না করে বেরিয়ে পড়ুন!':x.p>=65?'পরিবেশ মোটামুটি অনুকূল — সেরা সময়ে ছিপ ফেলুন।':'আজ ধৈর্য লাগবে — হালকা টোপে চেষ্টা করে দেখতে পারেন।';
+ const best=sc.reduce((a,b,i)=>b.p>sc[a].p?i:a,0);
+ const ma=(((Date.parse(d.time[0]+'T12:00:00Z')/86400000-10962.76)%29.53)+29.53)%29.53;const moon=(ma<1.85||ma>27.7)?'🌑 অমাবস্যার কাছাকাছি':(ma>13.3&&ma<16.2)?'🌕 পূর্ণিমার কাছাকাছি':ma<14.77?'🌔 শুক্লপক্ষ':'🌖 কৃষ্ণপক্ষ';
+ const hs=$('heroScore');if(hs)hs.innerHTML='🎣 আজকের ফিশিং স্কোর <b>'+toBn(x.p)+'/১০০</b> · '+l+' →';
+ $('bite').innerHTML=`<div class="bite-main"><div class="ring" style="--p:${x.p};--c:${col}"><div><b>${toBn(x.p)}</b><small>/ ১০০</small></div></div><div class="bite-info"><span class="bite-tag" style="color:${col}">আজকের ফিশিং স্কোর · ${l}</span><h3>সেরা সময়: ${win}</h3><p>${tip}</p><div class="bite-meta"><span>🌡️ ${toBn(Math.round(x.t))}°C</span><span>💨 ${toBn(Math.round(x.w))} কিমি/ঘণ্টা</span><span>💧 ${toBn(Math.round(x.r))}%</span><span>${moon}</span><span>⭐ সেরা দিন: ${best===0?'আজ':bnDate(d.time[best])}</span></div></div></div><div class="bite-list"><div class="bl-h">📊 ৭ দিনের বাইট স্কোর</div>${sc.map((v,i)=>{const [lb,c]=lab(v.p);return `<div class="bk${i===best?' best':''}" title="${lb}">${i===best?'<s>⭐</s>':''}<span class="d">${i===0?'আজ':SD[new Date(d.time[i]+'T12:00:00+06:00').getUTCDay()]}</span><div class="rg" style="--p:${v.p};--c:${c}"><i>${toBn(v.p)}</i></div></div>`}).join('')}<div class="bl-k"><span><u style="background:#4ADE80"></u>চমৎকার</span><span><u style="background:#D7B56D"></u>ভালো</span><span><u style="background:#F2B35C"></u>মোটামুটি</span><span><u style="background:#F27B6B"></u>কম</span></div></div><div class="bite-note">* আবহাওয়া ও চাঁদের দশা ভিত্তিক অনুমান।</div>`;
+}
+async function loadWeather(){
+  weatherRefresh.disabled=true;weatherRefresh.textContent='লোড হচ্ছে…';
+  weatherGrid.innerHTML='<div class="weather-error" style="grid-column:1/-1">ভেড়ামারার আবহাওয়ার তথ্য আনা হচ্ছে…</div>';
+  try{
+   const url='https://api.open-meteo.com/v1/forecast?latitude=24.025&longitude=88.992&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_speed_10m_max,sunrise,sunset&timezone=Asia%2FDhaka&forecast_days=7';
+   const response=await fetch(url);
+   if(!response.ok)throw new Error('আবহাওয়ার সার্ভার থেকে তথ্য পাওয়া যায়নি (HTTP '+response.status+')');
+   const d=(await response.json()).daily;
+   if(!d||!Array.isArray(d.time)||d.time.length!==7)throw new Error('সম্পূর্ণ ৭ দিনের পূর্বাভাস পাওয়া যায়নি।');
+   weatherGrid.innerHTML=d.time.map((day,i)=>{
+    const [icon,label]=weatherInfo(Number(d.weather_code[i]));
+    const rain=d.precipitation_probability_max?.[i];
+    return `<article class="weather-day ${i===0?'today':''}"><div class="day-name">${i===0?'আজ':(p=>p[0]+'<span class="dd">'+(p[1]?', '+p[1].trim():'')+'</span>')(bnDate(day).split(','))}</div><div class="weather-icon">${icon}</div><div class="weather-desc">${label}</div><div class="weather-temps"><span>${Math.round(d.temperature_2m_max[i])}°</span><span style="color:var(--muted)">${Math.round(d.temperature_2m_min[i])}°</span></div><div class="rb"><i style="width:${rain||0}%"></i></div><div class="weather-rain">💧 ${rain==null?'—':toBn(Math.round(rain))+'%'}</div><div class="weather-wind">💨 বাতাস ${Math.round(d.wind_speed_10m_max[i])} কিমি/ঘণ্টা</div></article>`;
+   }).join('');
+   renderBite(d);setSun(d);setWx(d);
+   weatherStatus.textContent='সর্বশেষ আপডেট: '+new Intl.DateTimeFormat('bn-BD',{hour:'numeric',minute:'2-digit',timeZone:'Asia/Dhaka'}).format(new Date())+' · তাপমাত্রা °C';
+  }catch(error){
+   console.error(error);
+   weatherGrid.innerHTML=`<div class="weather-error" style="grid-column:1/-1"><strong>আবহাওয়ার তথ্য লোড করা যায়নি</strong><p>${esc(error.message)}</p></div>`;
+   weatherStatus.textContent='ইন্টারনেট সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।';
+  }finally{weatherRefresh.disabled=false;weatherRefresh.textContent='↻'}
+ }
+ weatherRefresh.addEventListener('click',loadWeather);
+
+ document.querySelectorAll('#typeChips input').forEach(i=>i.addEventListener('change',()=>applyType(i.value)));
+ applyType('');
+
+ // প্রকাশিত স্পট: কেবল approved পোস্ট দেখানো হবে
+
+ // স্পটের ছোট কার্ডে চাপ দিলে বিস্তারিত পপআপ
+ let spotDetails=[],spotIds=[],favOnly=false,curSpot=null;const baseTitle=document.title;
+ const favs=()=>{try{return JSON.parse(localStorage.getItem('bgFav')||'[]')}catch{return[]}};
+ const saveFavs=a=>{try{localStorage.setItem('bgFav',JSON.stringify(a))}catch{}};
+ const spotModal=document.createElement('div');
+ spotModal.className='spot-modal';spotModal.hidden=true;
+ spotModal.innerHTML='<div class="spot-modal-box" role="dialog" aria-modal="true"><button type="button" class="spot-modal-close" aria-label="বন্ধ করুন">✕</button><div class="spot-modal-body"></div></div>';
+ document.body.appendChild(spotModal);
+ const lb=document.createElement('div');lb.className='lightbox';lb.hidden=true;lb.innerHTML='<img alt="">';document.body.appendChild(lb);
+ function openSpot(idx){
+  const html=spotDetails[idx];if(!html)return;curSpot=idx;
+  spotModal.querySelector('.spot-modal-body').innerHTML=html;spotModal.hidden=false;document.body.style.overflow='hidden';spotModal.querySelector('.spot-modal-box').scrollTop=0;
+  const sp=publicSpots.find(x=>String(x.id)===String(spotIds[idx]));
+  if(sp){document.title=sp.title+' — ভেড়ামারা ফিশিং গ্যালারি';history.replaceState(null,'','#spot-'+sp.id)}
+ }
+ function closeSpot(){spotModal.hidden=true;lb.hidden=true;document.body.style.overflow='';document.title=baseTitle;if(location.hash.startsWith('#spot-'))history.replaceState(null,'','#spots')}
+ document.addEventListener('click',e=>{
+  const f=e.target.closest('[data-fav]');
+  if(f){e.preventDefault();e.stopPropagation();const id=String(f.dataset.fav);let a=favs();a=a.includes(id)?a.filter(x=>x!==id):[...a,id];saveFavs(a);const on=a.includes(id);
+   document.querySelectorAll('[data-fav="'+id+'"]').forEach(el=>{if(el.classList.contains('fav')){el.textContent=on?'♥':'♡';el.classList.toggle('on',on)}else el.textContent=on?'♥ সেভ করা':'♡ সেভ'});
+   const sc=document.querySelector('.chip-fav');if(sc)sc.textContent='♥ সেভ করা ('+toBn(a.length)+')';
+   if(favOnly&&!on){const keep=curSpot;renderPublicSpots();curSpot=keep}return}
+  const m=e.target.closest('.spot-mini');
+  if(m){openSpot(+m.dataset.spot);return}
+  if(e.target.closest('.spot-modal-box .spot-card>img')){lb.querySelector('img').src=e.target.closest('img').src;lb.hidden=false;return}
+  if(e.target===lb||e.target.closest('.lightbox')){lb.hidden=true;return}
+  if(e.target===spotModal||e.target.closest('.spot-modal-close'))closeSpot();
+ },true);
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'){if(!lb.hidden)lb.hidden=true;else if(!spotModal.hidden)closeSpot()}});
+ // ফিল্টার চিপ
+ (function(){
+  const sel=$('spotFilter'),list=$('publicSpotList');if(!sel||!list)return;
+  const bar=document.createElement('div');bar.className='chip-bar';
+  const defs=[['all','সব'],['river','🌊 নদী'],['ticket','🎫 টিকিট পুকুর'],['fav','♥ সেভ করা ('+toBn(favs().length)+')']];
+  bar.innerHTML=defs.map(d=>`<button type="button" class="fchip${d[0]==='all'?' on':''}${d[0]==='fav'?' chip-fav':''}" data-f="${d[0]}">${d[1]}</button>`).join('');
+  list.parentNode.insertBefore(bar,list);
+  bar.addEventListener('click',e=>{const b=e.target.closest('.fchip');if(!b)return;
+   bar.querySelectorAll('.fchip').forEach(x=>x.classList.toggle('on',x===b));
+   favOnly=b.dataset.f==='fav';sel.value=favOnly?'all':b.dataset.f;renderPublicSpots()});
+  sel.style.display='none';
+ })();
+ // লিংক খুললে নির্দিষ্ট স্পট
+ function openFromHash(){const m=location.hash.match(/^#spot-(.+)$/);if(!m)return;const i=spotIds.findIndex(x=>String(x)===decodeURIComponent(m[1]));if(i>=0)openSpot(i)}
+ function renderPublicSpots(){
+  const q=$('spotSearch').value.trim().toLocaleLowerCase('bn-BD');
+  const filter=$('spotFilter').value;
+  const items=publicSpots.filter(s=>{
+   const matchesType=filter==='all'||s.spot_type===filter;
+   const text=[s.title,s.location,s.description].join(' ').toLocaleLowerCase('bn-BD');
+   return matchesType&&(!favOnly||favs().includes(String(s.id)))&&(!q||text.includes(q));
+  });
+  const box=$('publicSpotList');
+  if(!items.length){
+   box.innerHTML='<div class="empty"><strong>কোনো অনুমোদিত স্পট পাওয়া যায়নি</strong>নতুন স্পট জমা দিন অথবা অন্য নামে খুঁজে দেখুন।</div>';
+   return;
+  }
+  spotDetails=[];spotIds=[];
+  box.innerHTML=items.map((s,idx)=>{
+   spotIds[idx]=s.id;const fav=favs().includes(String(s.id));
+   const image=s.image_url||fallback;
+   const mapMatch=(s.description||'').match(/Google Maps:\s*(https?:\/\/\S+)/i);
+   const mapLink=mapMatch?mapMatch[1]:'';
+   const raw=(s.description||'').replace(/Google Maps:\s*https?:\/\/\S+/i,'').trim();
+   const facts=[],notes=[];
+   raw.split('\n').forEach(l=>{const m=l.match(/^(নদী \/ পুকুর|ঘাট|স্রোত|সতর্কতা|সময়|পুকুরের আকার|সিট ও স্টক|পাওয়া যায় এমন মাছ|সেরা সময়|মৌসুম|সুবিধা|টিকিট মূল্য|মাছ ধরার তারিখ|যোগাযোগ|জমাদানকারী):\s*(.+)$/);m?facts.push([m[1],m[2]]):l.trim()&&notes.push(l.trim())});
+   const icon={'নদী / পুকুর':'💧','পাওয়া যায় এমন মাছ':'🐟','সেরা সময়':'⏰','মৌসুম':'🍂','সুবিধা':'✅','টিকিট মূল্য':'🎫','মাছ ধরার তারিখ':'📅','যোগাযোগ':'📞','জমাদানকারী':'👤','ঘাট':'⚓','স্রোত':'🌊','সতর্কতা':'⚠️','সময়':'🕘','পুকুরের আকার':'📐','সিট ও স্টক':'🪑'};
+   const phone=((facts.find(f=>f[0]==='যোগাযোগ')||[])[1]||'').replace(/[০-৯]/g,d=>'০১২৩৪৫৬৭৮৯'.indexOf(d));
+   const tel=phone.replace(/[^\d+]/g,'');
+   const detail=`<article class="spot-card"><img src="${esc(image)}" alt="${esc(s.title)}" loading="lazy" onerror="this.onerror=null;this.src='${fallback}'"><div class="spot-card-body"><div class="spot-meta"><span>${typeLabel(s.spot_type)}</span></div><h3>${esc(s.title)}</h3><p>📍 ${esc(s.location||'')}</p>${facts.length?`<ul class="facts">${facts.map(f=>`<li><b>${icon[f[0]]} ${f[0]}</b><span>${esc(f[1])}</span></li>`).join('')}</ul>`:''}${notes.length?`<p>${esc(notes.join(' '))}</p>`:''}<div class="spot-actions">${tel.length>=8?`<a href="tel:${tel}">📞 কল করুন</a>`:''}${mapLink?`<a href="${esc(mapLink)}" target="_blank" rel="noopener noreferrer">🗺️ ম্যাপ</a>`:''}<a href="https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(s.title+' '+(s.location||'')+' ভেড়ামারা')}" target="_blank" rel="noopener noreferrer">🧭 রুট</a><button type="button" data-fav="${s.id}" class="favbtn">${fav?'♥ সেভ করা':'♡ সেভ'}</button><button type="button" data-share="${esc(s.title)}" data-sid="${s.id}">🔗 শেয়ার</button></div></div></article>`;
+   spotDetails[idx]=detail;
+   return `<button type="button" class="spot-mini" data-spot="${idx}" aria-label="${esc(s.title)} — বিস্তারিত দেখুন"><span class="fav ${fav?'on':''}" role="button" aria-label="সেভ" data-fav="${s.id}">${fav?'♥':'♡'}</span><img src="${esc(image)}" alt="" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${fallback}'"><span class="sm-body"><span class="sm-type">${typeLabel(s.spot_type)}</span><span class="sm-title">${esc(s.title)}</span><span class="sm-loc">📍 ${esc(s.location||'')}</span></span></button>`;
+  }).join('');
+ }
+ document.addEventListener('click',e=>{const b=e.target.closest('[data-share]');if(!b)return;const data={title:b.dataset.share+' — ভেড়ামারা ফিশিং গ্যালারি',url:location.href.split('#')[0]+(b.dataset.sid?'#spot-'+b.dataset.sid:'#spots')};if(navigator.share){navigator.share(data).catch(()=>{})}else if(navigator.clipboard){navigator.clipboard.writeText(data.url).then(()=>{b.textContent='✔ লিংক কপি হয়েছে'})}});
+ $('spotSearch').addEventListener('input',renderPublicSpots);
+ $('spotFilter').addEventListener('change',renderPublicSpots);
+ async function loadPublicSpots(){
+  const box=$('publicSpotList');
+  if(!db){box.innerHTML='<div class="empty"><strong>ডেটাবেস সংযোগ করা যায়নি</strong>Supabase সেটিংস পরীক্ষা করুন।</div>';return}
+  const {data,error}=await db.from('fishing_posts').select('id,title,location,spot_type,description,image_url,status,created_at').eq('status','approved').order('created_at',{ascending:false});
+  if(error){
+   console.error('Public spots:',error);
+   box.innerHTML=`<div class="empty"><strong>স্পটের তথ্য লোড করা যায়নি</strong>${esc(error.message)}</div>`;
+   return;
+  }
+  publicSpots=data||[];const sc=$('spotCount');if(sc)sc.textContent=toBn(publicSpots.length)+'টি স্পট প্রকাশিত';
+  renderPublicSpots();openFromHash();
+  try{let ld=document.getElementById('spotLD');if(!ld){ld=document.createElement('script');ld.type='application/ld+json';ld.id='spotLD';document.head.appendChild(ld)}
+   ld.textContent=JSON.stringify({'@context':'https://schema.org','@type':'ItemList',itemListElement:publicSpots.map((p,i)=>({'@type':'ListItem',position:i+1,item:{'@type':'TouristAttraction',name:p.title,image:p.image_url||undefined,url:location.href.split('#')[0]+'#spot-'+p.id,address:{'@type':'PostalAddress',addressLocality:p.location||'ভেড়ামারা',addressRegion:'কুষ্টিয়া',addressCountry:'BD'}}}))})}catch{}
+ }
+
+ // নতুন স্পট জমা: pending থাকবে, সরাসরি প্রকাশ হবে না
+ const pick=id=>[...document.querySelectorAll('#'+id+' input:checked')].map(i=>i.value).join(', ');
+$('spotForm').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const msg=$('formMessage'),btn=$('submitBtn');
+  if($('website').value)return;
+  if(Date.now()-lastSubmit<30000){msg.textContent='একটু অপেক্ষা করে আবার চেষ্টা করুন।';return}
+  if(!db){msg.textContent='ডেটাবেস সংযোগ করা যায়নি।';return}
+  const type=$('spotType').value,title=$('spotTitle').value.trim(),location=$('spotLocation').value.trim(),file=$('spotImage').files[0];
+  if(!type||!title||!location){msg.textContent='স্পটের ধরন, নাম ও এলাকা পূরণ করুন।';return}
+  if(file&&file.size>10*1024*1024){msg.textContent='ছবির সাইজ ১০ MB-এর বেশি হতে পারবে না।';return}
+  if(file&&!['image/jpeg','image/png','image/webp'].includes(file.type)){msg.textContent='শুধু JPG, PNG অথবা WebP ছবি আপলোড করুন।';return}
+  btn.disabled=true;btn.textContent='জমা হচ্ছে…';msg.textContent='তথ্য পাঠানো হচ্ছে…';
+  let uploadedPath=null;
+  try{
+   let imageUrl=null;
+   if(file){
+    const ext=file.type==='image/png'?'png':file.type==='image/webp'?'webp':'jpg';
+    uploadedPath=`spots/${Date.now()}-${crypto.randomUUID?crypto.randomUUID():Math.random().toString(36).slice(2)}.${ext}`;
+    const {error:uploadError}=await db.storage.from('fishing-media').upload(uploadedPath,file,{upsert:false,contentType:file.type});
+    if(uploadError)throw new Error('ছবি আপলোড হয়নি: '+uploadError.message);
+    imageUrl=db.storage.from('fishing-media').getPublicUrl(uploadedPath).data.publicUrl;
+   }
+   const v=id=>($(id)?.value||'').trim();const kv=(k,id)=>v(id)?k+': '+v(id):'';
+    const common=[kv('পাওয়া যায় এমন মাছ','fishText'),kv('যোগাযোগ','contactInfo'),v('mapLink')?'Google Maps: '+v('mapLink'):'',kv('জমাদানকারী','submitterName')];
+    const byType=type==='river'?[kv('ঘাট','rGhat'),kv('সেরা সময়','rSeason'),kv('স্রোত','rFlow'),kv('সতর্কতা','rRisk')]:[kv('টিকিট মূল্য','ticketPrice'),$('fishingDate').value?'মাছ ধরার তারিখ: '+dateLabel($('fishingDate').value):'',kv('সময়','tTime'),kv('পুকুরের আকার','tPond'),kv('সিট ও স্টক','tSeat'),kv('সুবিধা','tFacility')];
+    const details=[...byType,...common,v('spotDescription')].filter(Boolean).join('\n');
+   const {error}=await db.from('fishing_posts').insert({title,location,spot_type:type,description:details,image_url:imageUrl,status:'pending'});
+    if(error)throw error;
+   lastSubmit=Date.now();$('spotForm').reset();applyType('');
+   msg.textContent='আপনার স্পট সফলভাবে জমা হয়েছে। অ্যাডমিন যাচাই ও অনুমোদন করলে ওয়েবসাইটে প্রকাশিত হবে।';
+  }catch(error){
+   console.error('Spot submission:',error);
+   msg.textContent='স্পট জমা দেওয়া যায়নি: '+(error.message||'অজানা সমস্যা');
+   // ডেটাবেসে পোস্ট না হলে আপলোড হওয়া ছবিটি সরিয়ে ফেলার চেষ্টা
+   if(uploadedPath){const {error:removeError}=await db.storage.from('fishing-media').remove([uploadedPath]);if(removeError)console.warn(removeError)}
+  }finally{btn.disabled=false;btn.textContent='স্পট জমা দিন ↗️'}
+ });
+
+
+ // ===== শপ: পণ্য ও অর্ডার =====
+ const bnPrice=n=>'৳ '+toBn(Number(n||0).toLocaleString('en-US'));
+  const bnAmt=n=>toBn(Number(n||0).toLocaleString('en-US'));
+ const catL={rod:'🎣 রড',reel:'⚙️ রিল',accessories:'🪝 এক্সেসরিজ',sattu:'🌾 ছাতু',other:'অন্যান্য'};
+ const payL={bkash:'বিকাশ',nagad:'নগদ',cod:'ক্যাশ অন ডেলিভারি'};
+ const stL={new:'নতুন',confirmed:'নিশ্চিত',delivered:'ডেলিভারি হয়েছে',cancelled:'বাতিল'};
+ const normPhone=v=>String(v||'').replace(/[০-৯]/g,d=>'০১২৩৪৫৬৭৮৯'.indexOf(d)).replace(/[\s-]/g,'');
+ const okPhone=v=>/^(?:\+?88)?01[3-9]\d{8}$/.test(normPhone(v));
+ const bnN=v=>String(v).replace(/[০-৯]/g,d=>'০১২৩৪৫৬৭৮৯'.indexOf(d));
+ const vars=p=>{let v=p.variants;if(typeof v==='string'){try{v=JSON.parse(v)}catch{v=null}}return Array.isArray(v)&&v.length?v:[{l:'১ পিস',p:Number(p.price)}]};
+ async function loadProducts(){
+  if(!db)return;
+  const {data,error}=await db.from('shop_products').select('*').order('created_at',{ascending:false});
+  if(error){console.error(error);$('shopNotice').hidden=false;$('shopNotice').textContent='⚠️ পণ্য লোড হয়নি: '+error.message+' (সমাধান: SQL ফাইলটি Supabase-এ চালান)';return}
+  if(!data?.length){$('productGrid').innerHTML='';$('shopFilter').hidden=true;$('shopSoon').hidden=true;$('shopNotice').hidden=false;return}
+  products=data;$('shopSoon').hidden=true;$('shopNotice').hidden=true;$('shopFilter').hidden=false;renderProducts();
+ }
+ function renderProducts(){
+  const list=products.filter(p=>shopCat==='all'||p.category===shopCat);
+  $('productGrid').innerHTML=list.length?list.map(p=>`<article class="product reveal in"><div class="p-img"><img src="${esc(p.image_url||fallback)}" alt="${esc(p.name)}" loading="lazy" onerror="this.onerror=null;this.src='${fallback}'">${p.in_stock?'':'<span class="p-out">স্টক শেষ</span>'}</div><div class="p-body"><span class="p-cat">${catL[p.category]||''}</span><h3>${esc(p.name)}</h3>${p.description?`<p>${esc(p.description)}</p>`:''}${vars(p).length>1?`<div class="pv">${vars(p).map(x=>`<span><em>${esc(x.l)}</em><b>${bnPrice(x.p)}</b></span>`).join('')}</div>`:''}<div class="p-foot pr"><div class="pr-l"><small>${vars(p).length>1?'শুরু':'মূল্য'}</small><div class="pr-amt"><sup>৳</sup><b>${bnAmt(Math.min(...vars(p).map(x=>x.p)))}</b>${vars(p).length>1?'<i>থেকে</i>':''}</div></div><button type="button" class="btn" data-order="${esc(p.id)}" ${p.in_stock?'':'disabled'}>🛒 অর্ডার করুন</button></div></div></article>`).join(''):'<div class="empty"><strong>এই বিভাগে এখনো পণ্য নেই</strong>অন্য বিভাগ দেখুন।</div>';
+ }
+ document.querySelectorAll('#shopCats input').forEach(i=>i.addEventListener('change',()=>{shopCat=i.value;renderProducts()}));
+ document.addEventListener('click',e=>{const b=e.target.closest('[data-order]');if(b)openOrder(b.dataset.order);const c=e.target.closest('[data-copy]');if(c){navigator.clipboard?.writeText(c.dataset.copy).then(()=>{c.textContent='✔ কপি হয়েছে'})}});
+ const payMethod=()=>document.querySelector('input[name=pay]:checked').value;
+ function curVar(){return vars(cur)[+$('oVar').value||0]}
+function orderTotal(){const q=Math.max(1,Math.min(20,parseInt($('oQty').value)||1));const u=cur?curVar().p:0;$('oTotal').textContent=bnAmt(u*q);$('oBreak').textContent=cur?bnPrice(u)+' × '+toBn(q)+' টি':'—';const pa=$('payAmt');if(pa)pa.textContent=bnPrice(u*q)}
+$('oVar').addEventListener('change',orderTotal);
+ function payUi(){
+  const m=payMethod();$('payExtra').hidden=m==='cod';
+  $('payBox').innerHTML=m==='cod'?'💵 পণ্য হাতে পেয়ে ডেলিভারির সময় টাকা দিন।':`${m==='bkash'?'📱 বিকাশ':'📲 নগদ'} (সেন্ড মানি) নম্বর: <b>${esc(SHOP[m])}</b> <button type="button" class="copy-btn" data-copy="${esc(SHOP[m])}">কপি</button><div class="pb-amt">পাঠাতে হবে <b id="payAmt"></b></div><small>এই নম্বরে টাকা পাঠিয়ে নিচে আপনার নম্বর ও TrxID লিখুন।</small>`;orderTotal();
+ }
+ function openOrder(id){
+  cur=products.find(p=>p.id===id);if(!cur)return;
+  $('odProd').innerHTML=`<img loading="lazy" decoding="async" src="${esc(cur.image_url||fallback)}" alt=""><div><b>${esc(cur.name)}</b><small>${catL[cur.category]||''}</small></div>`;
+  $('oVar').innerHTML=vars(cur).map((x,i)=>`<option value="${i}">${esc(x.l)} — ${bnPrice(x.p)}</option>`).join('');$('orderMsg').textContent='';$('oQty').value=1;orderTotal();payUi();$('orderDialog').showModal();
+ }
+ $('oQty').addEventListener('input',orderTotal);
+ document.querySelectorAll('#payChips input').forEach(i=>i.addEventListener('change',payUi));
+ $('orderClose').addEventListener('click',()=>$('orderDialog').close());
+ $('orderDialog').addEventListener('click',e=>{if(e.target===$('orderDialog'))$('orderDialog').close()});
+ $('orderForm').addEventListener('submit',async e=>{
+  e.preventDefault();const msg=$('orderMsg'),btn=$('orderBtn'),m=payMethod();
+  const name=$('oName').value.trim(),phone=normPhone($('oPhone').value),addr=$('oAddress').value.trim(),qty=parseInt($('oQty').value),sender=normPhone($('oSender').value),trx=$('oTrx').value.trim();
+  if(!cur||!db){msg.textContent='পণ্য বা ডেটাবেস পাওয়া যায়নি।';return}
+  if(name.length<2||addr.length<5){msg.textContent='নাম ও সম্পূর্ণ ঠিকানা দিন।';return}
+  if(!okPhone(phone)){msg.textContent='সঠিক মোবাইল নম্বর দিন (যেমন 01XXXXXXXXX)।';return}
+  if(!(qty>=1&&qty<=20)){msg.textContent='পরিমাণ ১ থেকে ২০-এর মধ্যে হতে হবে।';return}
+  if(m!=='cod'&&(!okPhone(sender)||trx.length<6)){msg.textContent='যে নম্বর থেকে টাকা পাঠিয়েছেন এবং TrxID সঠিকভাবে দিন।';return}
+  btn.disabled=true;btn.textContent='পাঠানো হচ্ছে…';
+  const {error}=await db.from('shop_orders').insert({product_id:cur.id,quantity:qty,customer_name:name,phone,address:addr,payment_method:m,payment_number:m==='cod'?null:sender,trx_id:m==='cod'?null:trx,note:('['+curVar().l+' × '+qty+' = '+bnPrice(curVar().p*qty)+'] '+$('oNote').value.trim())});
+  btn.disabled=false;btn.textContent='অর্ডার নিশ্চিত করুন ↗️';
+  if(error){msg.textContent='অর্ডার করা যায়নি: '+(error.message||'অজানা সমস্যা');return}
+  const rv=curVar(),tot=rv.p*qty,pm=payL[m],pn=cur.name;$('orderForm').reset();payUi();orderTotal();msg.innerHTML=`<div class="rcpt"><div class="rc-ic">✔</div><b>অর্ডার সফলভাবে জমা হয়েছে</b><div class="rc-row"><span>পণ্য</span><em>${esc(pn)} · ${esc(rv.l)}</em></div><div class="rc-row"><span>পরিমাণ</span><em>${toBn(qty)} টি</em></div><div class="rc-row"><span>পেমেন্ট</span><em>${pm}</em></div><div class="rc-tot"><span>মোট</span><b>${bnPrice(tot)}</b></div><small>আমরা শীঘ্রই ফোনে যোগাযোগ করে নিশ্চিত করব। ধন্যবাদ!</small></div>`;
+ });
+ // ===== অ্যাডমিন: অর্ডার ও পণ্য =====
+ document.querySelectorAll('[data-admin-tab]').forEach(b=>b.addEventListener('click',()=>{const t=b.dataset.adminTab;$('adminList').hidden=t!=='spots';$('adminOrders').hidden=t!=='orders';$('adminProducts').hidden=t!=='products';$('adminCatches').hidden=t!=='catches';document.querySelectorAll('[data-admin-tab]').forEach(x=>x.classList.toggle('on',x===b))}));
+ $('adminReloadBtn').addEventListener('click',()=>{loadAdminOrders();loadAdminProducts();loadAdminCatches()});
+ async function loadAdminOrders(){
+  const box=$('adminOrders');
+  const {data,error}=await db.from('shop_orders').select('*').order('created_at',{ascending:false});
+  if(error){box.textContent='অর্ডার আনা যায়নি: '+error.message;return}
+  const n=(data||[]).filter(o=>o.status==='new').length;$('orderBadge').textContent=n?'('+toBn(n)+' নতুন)':'';
+  if(!data?.length){box.textContent='এখনো কোনো অর্ডার আসেনি।';return}
+  box.innerHTML=data.map(o=>`<div class="admin-item order-item st-${esc(o.status)}"><b>${esc(o.product_name||'পণ্য মোছা হয়েছে')} × ${toBn(o.quantity)} = ${bnPrice(o.total)}</b><small>🕒 ${esc(new Date(o.created_at).toLocaleString('bn-BD',{timeZone:'Asia/Dhaka'}))}</small><p>👤 ${esc(o.customer_name)}<br>📞 <a href="tel:${esc(o.phone)}" style="color:var(--gold2)">${esc(o.phone)}</a><br>📍 ${esc(o.address)}<br>💳 ${esc(payL[o.payment_method]||o.payment_method)}${o.payment_method!=='cod'?` · প্রেরক: ${esc(o.payment_number||'')} · TrxID: <b>${esc(o.trx_id||'')}</b>`:''}${o.note?`<br>📝 ${esc(o.note)}`:''}</p><div class="admin-actions"><select data-ost="${esc(o.id)}">${Object.keys(stL).map(k=>`<option value="${k}" ${k===o.status?'selected':''}>${stL[k]}</option>`).join('')}</select><button type="button" class="delete" data-odel="${esc(o.id)}">মুছুন</button></div></div>`).join('');
+  box.querySelectorAll('[data-ost]').forEach(x=>x.addEventListener('change',async()=>{const {error}=await db.from('shop_orders').update({status:x.value}).eq('id',x.dataset.ost);if(error)alert(error.message);loadAdminOrders()}));
+  box.querySelectorAll('[data-odel]').forEach(x=>x.addEventListener('click',async()=>{if(!confirm('অর্ডারটি স্থায়ীভাবে মুছবেন?'))return;const {error}=await db.from('shop_orders').delete().eq('id',x.dataset.odel);if(error)alert(error.message);loadAdminOrders()}));
+ }
+ async function loadAdminProducts(){
+  const box=$('adminProductList');
+  const {data,error}=await db.from('shop_products').select('*').order('created_at',{ascending:false});
+  if(error){box.textContent='পণ্য আনা যায়নি: '+error.message;return}
+  box.innerHTML=(data||[]).map(p=>`<div class="admin-item"><b>${esc(p.name)} — ${bnPrice(p.price)} <small>(${p.in_stock?'স্টকে আছে':'স্টক শেষ'})</small></b><small>${catL[p.category]||''}</small><div class="admin-actions"><button type="button" data-stock="${esc(p.id)}" data-v="${p.in_stock?'0':'1'}">${p.in_stock?'স্টক শেষ করুন':'স্টকে আনুন'}</button><button type="button" class="delete" data-pdel="${esc(p.id)}">মুছুন</button></div></div>`).join('')||'এখনো কোনো পণ্য নেই।';
+  box.querySelectorAll('[data-stock]').forEach(x=>x.addEventListener('click',async()=>{const {error}=await db.from('shop_products').update({in_stock:x.dataset.v==='1'}).eq('id',x.dataset.stock);if(error)alert(error.message);loadAdminProducts();loadProducts()}));
+  box.querySelectorAll('[data-pdel]').forEach(x=>x.addEventListener('click',async()=>{if(!confirm('পণ্যটি মুছবেন?'))return;const p=data.find(i=>i.id===x.dataset.pdel);const mk='/storage/v1/object/public/fishing-media/';const at=p?.image_url?p.image_url.indexOf(mk):-1;if(at>=0)await db.storage.from('fishing-media').remove([decodeURIComponent(p.image_url.slice(at+mk.length))]);const {error}=await db.from('shop_products').delete().eq('id',x.dataset.pdel);if(error)alert(error.message);loadAdminProducts();loadProducts()}));
+ }
+ $('productForm').addEventListener('submit',async e=>{
+  e.preventDefault();const msg=$('pMsg'),btn=$('pBtn'),f=$('pImage').files[0];
+  if(f&&(f.size>10*1024*1024||!['image/jpeg','image/png','image/webp'].includes(f.type))){msg.textContent='ছবি JPG/PNG/WebP এবং ১০ MB-এর মধ্যে হতে হবে।';return}
+  const pv=$('pVar').value.split('\n').map(l=>l.split('=')).filter(x=>x.length==2).map(x=>({l:x[0].trim(),p:Number(bnN(x[1]).replace(/[^\d.]/g,''))})).filter(x=>x.l&&x.p>0);if(!pv.length){msg.textContent='অন্তত একটি অপশন লিখুন, যেমন: ১ কেজি=২৮০';return}
+  btn.disabled=true;msg.textContent='পোস্ট হচ্ছে…';let path=null;
+  try{
+   let url=null;
+   if(f){const ext=f.type==='image/png'?'png':f.type==='image/webp'?'webp':'jpg';path=`shop/${Date.now()}-${crypto.randomUUID?crypto.randomUUID():Math.random().toString(36).slice(2)}.${ext}`;const {error:ue}=await db.storage.from('fishing-media').upload(path,f,{contentType:f.type});if(ue)throw ue;url=db.storage.from('fishing-media').getPublicUrl(path).data.publicUrl}
+   const {error}=await db.from('shop_products').insert({name:$('pName').value.trim(),category:$('pCat').value,price:pv[0].p,variants:pv,description:$('pDesc').value.trim()||null,image_url:url});
+   if(error)throw error;
+   $('productForm').reset();msg.textContent='✔ পণ্য পোস্ট হয়েছে।';loadAdminProducts();loadProducts();
+  }catch(err){msg.textContent='পোস্ট করা যায়নি: '+(err.message||'অজানা সমস্যা');if(path)db.storage.from('fishing-media').remove([path])}
+  btn.disabled=false;
+ });
+ loadProducts();
+ // অ্যাডমিন যাচাই ও ব্যবস্থাপনা
+ async function checkAdmin(){
+  if(!db)return;
+  const {data:{session},error:sessionError}=await db.auth.getSession();
+  if(sessionError){$('adminMessage').textContent=sessionError.message;return}
+  if(!session){$('adminLogin').hidden=false;$('adminPanel').hidden=true;return}
+  const {data,error}=await db.from('admin_users').select('user_id').eq('user_id',session.user.id).maybeSingle();
+  if(error||!data){
+   $('adminMessage').textContent='এই অ্যাকাউন্টের অ্যাডমিন অনুমতি নেই।';
+   await db.auth.signOut();$('adminLogin').hidden=false;$('adminPanel').hidden=true;return;
+  }
+  $('adminLogin').hidden=true;$('adminPanel').hidden=false;await loadAdminList();loadAdminOrders();loadAdminProducts();loadAdminCatches();
+ }
+ $('adminLoginBtn').addEventListener('click',async()=>{
+  if(!db){$('adminMessage').textContent='ডেটাবেস সংযোগ করা যায়নি।';return}
+  $('adminMessage').textContent='লগইন হচ্ছে…';
+  const {error}=await db.auth.signInWithPassword({email:$('adminEmail').value.trim(),password:$('adminPassword').value});
+  if(error){$('adminMessage').textContent='লগইন হয়নি: '+error.message;return}
+  $('adminMessage').textContent='';await checkAdmin();
+ });
+ $('adminLogoutBtn').addEventListener('click',async()=>{await db.auth.signOut();$('adminPanel').hidden=true;$('adminLogin').hidden=false;$('adminMessage').textContent='আপনি লগআউট করেছেন।'});
+ $('adminReloadBtn').addEventListener('click',loadAdminList);
+ async function loadAdminList(){
+  const box=$('adminList');box.textContent='লোড হচ্ছে…';
+  const {data,error}=await db.from('fishing_posts').select('*').order('created_at',{ascending:false});
+  if(error){box.textContent='স্পট আনা যায়নি: '+error.message;return}
+  if(!data?.length){box.textContent='এখনো কোনো স্পট নেই।';return}
+  box.innerHTML=data.map(s=>`<div class="admin-item"><b>${esc(s.title)} <small>(${s.status==='approved'?'প্রকাশিত':s.status==='pending'?'অনুমোদনের অপেক্ষায়':esc(s.status)})</small></b><small>${esc(s.location||'')} · ${typeLabel(s.spot_type)}</small><p>${esc(s.description||'')}</p>${s.image_url?`<p><a href="${esc(s.image_url)}" target="_blank" rel="noopener noreferrer" style="color:var(--gold2)">ছবি দেখুন ↗️</a></p>`:''}<div class="admin-actions">${s.status==='approved'?'':`<button type="button" data-approve-spot="${esc(s.id)}">অনুমোদন ও প্রকাশ</button>`}<button type="button" class="delete" data-delete-spot="${esc(s.id)}">স্পট মুছুন</button></div></div>`).join('');
+  box.querySelectorAll('[data-approve-spot]').forEach(b=>b.addEventListener('click',()=>approveSpot(b.dataset.approveSpot)));
+  box.querySelectorAll('[data-delete-spot]').forEach(b=>b.addEventListener('click',()=>deleteSpot(b.dataset.deleteSpot)));
+ }
+ async function approveSpot(id){
+  if(!confirm('এই স্পটটি অনুমোদন করে ওয়েবসাইটে প্রকাশ করবেন?'))return;
+  const {error}=await db.from('fishing_posts').update({status:'approved'}).eq('id',id);
+  if(error){alert('অনুমোদন করা যায়নি: '+error.message);return}
+  alert('স্পটটি অনুমোদিত হয়েছে।');
+  await loadAdminList();await loadPublicSpots();
+ }
+
+ // ===== অ্যাডমিন: ক্যাচ রিপোর্ট =====
+ async function loadAdminCatches(){
+  const box=$('adminCatches');if(!box||!db)return;
+  const {data,error}=await db.from('catch_reports').select('*').order('created_at',{ascending:false});
+  if(error){box.textContent='ক্যাচ আনা যায়নি: '+error.message;return}
+  const pend=(data||[]).filter(c=>c.status==='pending').length;const bg=$('catchBadge');if(bg)bg.textContent=pend?'('+toBn(pend)+')':'';
+  if(!data?.length){box.textContent='এখনো কোনো ক্যাচ জমা পড়েনি।';return}
+  const lb={pending:'⏳ অপেক্ষমাণ',approved:'✅ প্রকাশিত',rejected:'🚫 বাতিল'};
+  box.innerHTML=data.map(c=>`<div class="admin-item">${c.image_url?`<img src="${esc(c.image_url)}" alt="" style="width:100%;max-width:220px;height:120px;object-fit:cover;border-radius:10px;margin-bottom:6px">`:''}<b>${esc(c.fish_type)}${c.weight_kg?' · '+toBn(c.weight_kg)+' কেজি':''}</b><small>📍 ${esc(c.spot_name)} · 👤 ${esc(c.angler_name)} · ${lb[c.status]||esc(c.status)}</small>${c.caption?`<small style="display:block">${esc(c.caption)}</small>`:''}<div class="admin-actions" style="margin-top:8px">${c.status!=='approved'?`<button data-cact="approved" data-cid="${c.id}">প্রকাশ করুন</button>`:`<button data-cact="pending" data-cid="${c.id}">লুকান</button>`}${c.status==='pending'?`<button data-cact="rejected" data-cid="${c.id}">বাতিল</button>`:''}<button class="delete" data-cact="delete" data-cid="${c.id}">মুছুন</button></div></div>`).join('');
+ }
+ document.addEventListener('click',async e=>{
+  const b=e.target.closest('[data-cact]');if(!b)return;
+  const id=b.dataset.cid,act=b.dataset.cact;
+  if(act==='delete'){
+   if(!confirm('এই ক্যাচ স্থায়ীভাবে মুছবেন?'))return;
+   const {data:r}=await db.from('catch_reports').select('image_url').eq('id',id).maybeSingle();
+   if(r?.image_url){const mk='/storage/v1/object/public/fishing-media/',at=r.image_url.indexOf(mk);if(at>=0)await db.storage.from('fishing-media').remove([decodeURIComponent(r.image_url.slice(at+mk.length))]).catch(()=>{})}
+   const {error}=await db.from('catch_reports').delete().eq('id',id);
+   if(error){alert('মুছতে সমস্যা: '+error.message);return}
+  }else{
+   const {error}=await db.from('catch_reports').update({status:act}).eq('id',id);
+   if(error){alert('পরিবর্তন করা যায়নি: '+error.message);return}
+  }
+  await loadAdminCatches();
+ });
+ async function deleteSpot(id){
+  if(!confirm('এই স্পটটি স্থায়ীভাবে মুছবেন?'))return;
+  const {data:spot}=await db.from('fishing_posts').select('image_url').eq('id',id).maybeSingle();
+  if(spot?.image_url){
+   const marker='/storage/v1/object/public/fishing-media/';
+   const at=spot.image_url.indexOf(marker);
+   if(at>=0){const path=decodeURIComponent(spot.image_url.slice(at+marker.length));const {error:storageError}=await db.storage.from('fishing-media').remove([path]);if(storageError)console.error(storageError)}
+  }
+  const {error}=await db.from('fishing_posts').delete().eq('id',id);
+  if(error)alert('মুছতে সমস্যা: '+error.message);
+  else{await loadAdminList();await loadPublicSpots()}
+ }
+
+ document.querySelectorAll('main section .wrap > *, .shop-card, .category').forEach(el=>el.classList.add('reveal'));
+ if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{threshold:.08});document.querySelectorAll('.reveal').forEach(el=>io.observe(el))}else document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));
+ const toTop=$('toTop');window.addEventListener('scroll',()=>toTop.classList.toggle('show',scrollY>600),{passive:true});toTop.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+
+// ===== লাইভ: ঘড়ি, কাউন্টডাউন, ম্যাপ, রাডার, অনলাইন, ভিডিও =====
+const pad=n=>String(n).padStart(2,'0');
+function dhakaNow(){const p=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Dhaka',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}).formatToParts(new Date());const g=t=>+p.find(x=>x.type===t).value;return (g('hour')%24)*3600+g('minute')*60+g('second')}
+function bnTime(sec,withSec){sec=((sec%86400)+86400)%86400;const hh=Math.floor(sec/3600),mm=Math.floor(sec%3600/60),ss=sec%60;const per=hh<4?'রাত':hh<6?'ভোর':hh<12?'সকাল':hh<15?'দুপুর':hh<17?'বিকেল':hh<19?'সন্ধ্যা':'রাত';const h12=hh%12||12;return per+' '+toBn(h12+':'+pad(mm)+(withSec?':'+pad(ss):''))}
+let sun={rise:6*3600,set:17.5*3600};
+function setWx(d){const c=Number(d.weather_code[0]);$('weather').dataset.wx=c>=95?'storm':([51,53,55,56,57,61,63,65,66,67,80,81,82].includes(c)?'rain':(c>=2?'cloud':'clear'))}
+function setSun(d){try{const f=s=>{const m=s.split('T')[1].split(':');return +m[0]*3600+ +m[1]*60};sun={rise:f(d.sunrise[0]),set:f(d.sunset[0])}}catch{}$('lvSun').textContent=bnTime(sun.rise)+' · '+bnTime(sun.set);tick()}
+function tick(){
+ const t=dhakaNow();
+ $('lvClock').textContent=bnTime(t,true);
+ $('lvDate').textContent=toBn(new Intl.DateTimeFormat('bn-BD',{weekday:'long',day:'numeric',month:'long',timeZone:'Asia/Dhaka'}).format(new Date()));
+ const h=Math.floor(t/3600),tod=(h>=5&&h<8)?'dawn':(h>=8&&h<16)?'day':(h>=16&&h<19)?'dusk':'night';if($('sky').dataset.tod!==tod)$('sky').dataset.tod=tod;
+}
+tick();setInterval(tick,1000);
+const setOnline=n=>{$('lvOnline').textContent=toBn(Math.max(1,n))+' জন'};
+function toast(msg){const t=$('toast');t.textContent=msg;t.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('show'),6000)}
+if(db){try{
+ const key=crypto.randomUUID?crypto.randomUUID():String(Math.random());
+ const ch=db.channel('online-visitors',{config:{presence:{key}}});
+ ch.on('presence',{event:'sync'},()=>setOnline(Object.keys(ch.presenceState()).length))
+   .on('postgres_changes',{event:'UPDATE',schema:'public',table:'fishing_posts'},pl=>{if(pl.new&&pl.new.status==='approved'){toast('🆕 নতুন স্পট যোগ হয়েছে: '+pl.new.title);loadPublicSpots()}})
+   .subscribe(async st=>{if(st==='SUBSCRIBED')await ch.track({t:Date.now()})});
+}catch(e){console.warn('realtime',e)}}
+// হিরো ভিডিও (images/hero.mp4 থাকলে চলবে; ধীর নেট বা Data Saver-এ চলবে না)
+const hv=document.querySelector('.hero-video');
+if(hv){const c=navigator.connection||{};if(c.saveData||/2g/.test(c.effectiveType||'')||matchMedia('(prefers-reduced-motion:reduce)').matches)hv.remove();else{hv.addEventListener('playing',()=>hv.classList.add('on'));hv.addEventListener('error',()=>hv.remove());hv.src=hv.dataset.src;const pr=hv.play&&hv.play();if(pr)pr.catch(()=>{})}}
+
+ const bb=$('shopBubs');if(bb){for(let i=0;i<16;i++){const s=document.createElement('span'),z=6+Math.random()*16;s.className='bub';s.style.cssText=`left:${Math.random()*100}%;width:${z}px;height:${z}px;animation-duration:${7+Math.random()*9}s;animation-delay:${-Math.random()*14}s`;bb.appendChild(s)}const sh=()=>$('shop').style.setProperty('--rise',($('shop').offsetHeight+60)+'px');sh();addEventListener('resize',sh)}
+const rn=$('rain');if(rn){for(let i=0;i<34;i++){const s=document.createElement('i'),l=14+Math.random()*18;s.style.cssText=`left:${Math.random()*100}%;height:${l}px;animation-duration:${.7+Math.random()*.7}s;animation-delay:${-Math.random()*2}s;opacity:${.25+Math.random()*.4}`;rn.appendChild(s)}}
+ loadWeather();
+ loadPublicSpots();
+ checkAdmin();
+})();
+</script>
+
+<script>
+(function(){
+ var z=['1','1.12','1.25'],k='bgZoom',i=0;try{i=+localStorage.getItem(k)||0}catch(e){}
+ function ap(){document.documentElement.style.zoom=z[i];btn.textContent=['Aa','Aa+','Aa++'][i]}
+ var btn=document.createElement('button');btn.id='fontBtn';btn.type='button';btn.setAttribute('aria-label','লেখার সাইজ');
+ btn.onclick=function(){i=(i+1)%3;try{localStorage.setItem(k,i)}catch(e){}ap()};document.body.appendChild(btn);ap();
+ if('serviceWorker' in navigator)addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});
+ var dp;addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e;var b=document.createElement('button');b.id='installBtn';b.type='button';b.textContent='📲 অ্যাপ ইনস্টল';b.onclick=function(){dp.prompt();b.remove()};document.body.appendChild(b)});
+})();
+</script>
+<script>
+(function(){
+ var SU="https://onuaxegnzfyxzdwwoxvp.supabase.co",SK="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9udWF4ZWduemZ5eHpkd3dveHZwIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU1Mjk2NDgsImV4cCI6MjExMTEwNTY0OH0.BzhKqwj3E1AR8yaPDeVjp5_GZI7XkJUIMoHvMYTAp8U",db=window.supabase&&window.supabase.createClient(SU,SK);
+ var $=function(i){return document.getElementById(i)},last=0;
+ function esc(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+ function bn(n){return String(n).replace(/\d/g,function(d){return'০১২৩৪৫৬৭৮৯'[d]})}
+ async function load(){
+  var box=$('catchList');if(!box)return;
+  if(!db){box.innerHTML='<div class="empty"><strong>ডেটাবেস সংযোগ হয়নি</strong></div>';return}
+  var r=await db.from('catch_reports').select('id,angler_name,spot_name,fish_type,weight_kg,caption,image_url,created_at').eq('status','approved').order('created_at',{ascending:false}).limit(24);
+  if(r.error){box.innerHTML='<div class="empty"><strong>ক্যাচ রিপোর্ট লোড হয়নি</strong></div>';return}
+  if(!r.data.length){box.innerHTML='<div class="empty"><strong>এখনো কোনো ক্যাচ নেই</strong>প্রথম ক্যাচটা আপনিই জমা দিন!</div>';return}
+  box.innerHTML=r.data.map(function(c){return '<article class="catch-card">'+(c.image_url?'<img loading="lazy" decoding="async" src="'+esc(c.image_url)+'" alt="'+esc(c.fish_type)+'">':'<div class="cc-ph">🐟</div>')+'<div class="cc-b"><b>'+esc(c.fish_type)+(c.weight_kg?' · '+bn(c.weight_kg)+' কেজি':'')+'</b><span>📍 '+esc(c.spot_name)+'</span><span>👤 '+esc(c.angler_name)+'</span>'+(c.caption?'<p>'+esc(c.caption)+'</p>':'')+'</div></article>'}).join('')}
+ var f=$('catchForm');
+ if(f)f.addEventListener('submit',async function(e){
+  e.preventDefault();var m=$('cMsg'),b=$('cBtn');if($('cWebsite').value)return;
+  if(!db){m.textContent='ডেটাবেস সংযোগ হয়নি।';return}
+  if(Date.now()-last<30000){m.textContent='একটু অপেক্ষা করে আবার চেষ্টা করুন।';return}
+  var file=$('cImage').files[0];
+  if(file&&file.size>10*1024*1024){m.textContent='ছবি ১০ MB-এর বেশি হতে পারবে না।';return}
+  if(file&&['image/jpeg','image/png','image/webp'].indexOf(file.type)<0){m.textContent='শুধু JPG, PNG বা WebP দিন।';return}
+  b.disabled=true;m.textContent='পাঠানো হচ্ছে…';
+  try{
+   var url=null;
+   if(file){var ext=file.type==='image/png'?'png':file.type==='image/webp'?'webp':'jpg',p='catches/'+Date.now()+'-'+Math.random().toString(36).slice(2)+'.'+ext;
+    var u=await db.storage.from('fishing-media').upload(p,file,{upsert:false,contentType:file.type});if(u.error)throw u.error;
+    url=db.storage.from('fishing-media').getPublicUrl(p).data.publicUrl}
+   var w=parseFloat($('cWeight').value);
+   var r=await db.from('catch_reports').insert({angler_name:$('cName').value.trim(),spot_name:$('cSpot').value.trim(),fish_type:$('cFish').value.trim(),weight_kg:isNaN(w)?null:w,caption:$('cCaption').value.trim()||null,image_url:url,status:'pending'});
+   if(r.error)throw r.error;
+   last=Date.now();f.reset();m.textContent='ধন্যবাদ! যাচাইয়ের পর প্রকাশ হবে।'
+  }catch(err){m.textContent='জমা হয়নি: '+(err.message||err)}
+  b.disabled=false});
+ load();
+})();
+</script>
+</body>
+</html>
